@@ -4,7 +4,7 @@
 - [see config](https://github.com/tanthammar/tall-forms/wiki/Config)
 
 
-# Field styling options example:
+# Field declaration with styling methods, example:
 ```php
 Field::make('City')
    ->input()
@@ -13,7 +13,7 @@ Field::make('City')
    ->class('text-blue-800')
 ```
 
-# Styling field methods
+# Filed styling methods
 
 Pass a view `path.name` to replace the default field view. Useful for more complex field elements not included in the package.
 
