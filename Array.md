@@ -29,10 +29,6 @@ Example:
         ArrayField::make('Full Name')->input()->placeholder('Full Name')->rules('required'),
         ArrayField::make('Phone Number')->input('tel')->placeholder('Phone Number'),
     ]),
-    Field::make(trans('fields.name'), 'upfront_name')->keyval([
-        KeyValField::make(trans('global.english'), 'en')->input(),
-        KeyValField::make(trans('global.swedish'), 'sv')->input(),
-    ])->help(trans('fields.upfront_name_hint')),
 ```
 
 Use the `sortable()` method on the ArrayField to make the array fields sortable:
