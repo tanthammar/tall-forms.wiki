@@ -1,5 +1,7 @@
 # Field views source
-Publish the form components view files if you want full control over the styling. [see config](https://github.com/tanthammar/tall-forms/wiki/Config)
+- Publish the config file for default form classes. 
+- Publish the form components view file if you want full control over the styling.
+- [see config](https://github.com/tanthammar/tall-forms/wiki/Config)
 
 
 Example:
