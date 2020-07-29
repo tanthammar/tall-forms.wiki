@@ -1,5 +1,5 @@
 # Return the form as a view with Route::livewire
-You can use [Livewire route registration](https://laravel-livewire.com/docs/rendering-components#route-registration) to directly return a component and benefit from Laravel route model binding.
+You can use [Livewire route registration](https://laravel-livewire.com/docs/rendering-components#route-registration) to directly return a component and benefit from **Laravel route model binding**.
 Doing so, you can skip the step to create a laravel blade view. **No render method is needed.**
 
 
