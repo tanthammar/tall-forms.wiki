@@ -38,4 +38,4 @@ $this->spaMode = true;
 ```
 
 #### ("spaMode" property name explained:)
-In the early Livewire Docs, Route::livewire was called SPA-routes.
+In the early stages of the Livewire community, Route::livewire was nick-named SPA-routes.
