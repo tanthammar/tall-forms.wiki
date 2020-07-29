@@ -1,10 +1,10 @@
-# Field views source
+# Field views source code
 - Publish the config file for default form classes. 
 - Publish the form components view file if you want full control over the styling.
 - [see config](https://github.com/tanthammar/tall-forms/wiki/Config)
 
 
-Example:
+# Field styling options example:
 ```php
 Field::make('City')
    ->input()
