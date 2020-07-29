@@ -3,7 +3,7 @@ You can use [Livewire route registration](https://laravel-livewire.com/docs/rend
 Doing so, you can skip the step to create a laravel blade view. **No render method is needed.**
 
 
-### For this feature to work;
+### Requirements for this feature
 - Livewire assumes you have a layout stored in `resources/views/layouts/app.blade.php` that yields a "content" section `@yield('content')` 
 - A laravel 7 Blade component: `pages/default.php` with a default `{$slot}`. It will be used as `<x-pages.default />`.
 
