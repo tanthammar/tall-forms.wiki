@@ -24,7 +24,7 @@ Pass a view `path.name` to replace the default field view. Useful for more compl
     }
 
 
-Colspan. Integer. Default 6 of 6 columns
+Colspan. Integer. Default `6` of 6 columns
 
     public function colspan($width)
     {
@@ -33,7 +33,7 @@ Colspan. Integer. Default 6 of 6 columns
     }
 
 
-Field width. Default sm:w-2/3
+Field width. Default `sm:w-2/3`
 
     public function fieldWidth($class)
     {
@@ -42,7 +42,7 @@ Field width. Default sm:w-2/3
     }
 
 
-Label width. Used only in inline form. Default sm:w-1/3
+Label width. Used only in inline form. Default `sm:w-1/3`
 
     public function labelWidth($class)
     {
@@ -60,7 +60,7 @@ Field wrapper classes
     }
 
 
-Applied to the outer wrapper surrounding `Array` and `KeyVal` field groups. Default 'rounded border bg-gray-50';
+Applied to the outer wrapper surrounding `Array` and `KeyVal` field groups. Default `rounded border bg-gray-50` 
 
     public function groupClass($classes)
     {
