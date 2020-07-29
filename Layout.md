@@ -53,16 +53,4 @@ In the early stages of the Livewire community, Route::livewire was nick-named SP
         {{ $slot }}
     </div>
 </main>
-@isset($title)
-@push('scripts')
-<script>
-    {{--document.addEventListener('turbolinks:load', () => {--}}
-    {{--  document.title = '{{ $title }}'--}}
-    {{--})--}}
-    document.addEventListener('DOMContentLoaded', () => {
-        document.title = '{{ $title }}'
-    })
-</script>
-@endpush
-@endisset
 ```
