@@ -8,5 +8,5 @@
 * [Field types](https://github.com/tanthammar/tall-forms/wiki/Field-Types)
 * [Field options](https://github.com/tanthammar/tall-forms/wiki/Field-Options)
 * [Array/Repeater](https://github.com/tanthammar/tall-forms/wiki/Array)
-* KeyVal
+* [KeyVal](https://github.com/tanthammar/tall-forms/wiki/KeyVal)
 * File uploads
