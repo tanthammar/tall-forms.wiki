@@ -48,7 +48,7 @@ In the early stages of the Livewire community, Route::livewire was nick-named SP
     </div>
 </x-layout.topbar>
 <x-session-notifications />
-<main class="flex-1 relative z-0 overflow-y-auto py-6 focus:outline-none" tabindex="0">
+<main class="flex-1 relative z-0 overflow-y-auto py-6 focus:outline-none">
     <div class="w-full mt-4 px-0 sm:px-6 lg:px-8">
         {{ $slot }}
     </div>
