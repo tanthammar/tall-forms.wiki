@@ -39,3 +39,30 @@ $this->spaMode = true;
 
 #### ("spaMode" property name explained:)
 In the early stages of the Livewire community, Route::livewire was nick-named SPA-routes.
+
+### resources/views/components/pages/default.blade.php example
+```html
+<x-layout.topbar>
+    <div class="flex items-center h-full w-full">
+        <h1 class="text-2xl font-semibold text-gray-900">{{ $title ?? '' }}</h1>
+    </div>
+</x-layout.topbar>
+<x-session-notifications />
+<main class="flex-1 relative z-0 overflow-y-auto py-6 focus:outline-none" tabindex="0">
+    <div class="w-full mt-4 px-0 sm:px-6 lg:px-8">
+        {{ $slot }}
+    </div>
+</main>
+@isset($title)
+@push('scripts')
+<script>
+    {{--document.addEventListener('turbolinks:load', () => {--}}
+    {{--  document.title = '{{ $title }}'--}}
+    {{--})--}}
+    document.addEventListener('DOMContentLoaded', () => {
+        document.title = '{{ $title }}'
+    })
+</script>
+@endpush
+@endisset
+```
