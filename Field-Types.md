@@ -50,3 +50,16 @@ Radio
         $this->options($options);
         return $this;
     }
+
+# Important for date inputs
+The browser native date picker for html5 datetime-local input type, requires dateformat `Y-m-d\TH:i`.
+
+You can cast the date field to the correct format with the field `default()` method.
+
+Example
+```php
+Field::make(trans('fields.start_at'), 'start_at')
+->input('datetime-local')
+->default(now()->addDays(10)->format('Y-m-d\TH:i')),
+
+```
