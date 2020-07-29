@@ -5,8 +5,8 @@
 * [Create Form](https://github.com/tanthammar/tall-forms/wiki/Create-Form)
 * [Layout](https://github.com/tanthammar/tall-forms/wiki/Layout)
 * [Styling](https://github.com/tanthammar/tall-forms/wiki/Styling)
-* Field types
-* Field options
+* [Field types](https://github.com/tanthammar/tall-forms/wiki/Field-Types)
+* [Field options](https://github.com/tanthammar/tall-forms/wiki/Field-Options)
 * Array/Repeater
 * KeyVal
 * File uploads
