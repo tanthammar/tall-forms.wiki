@@ -21,7 +21,7 @@ Sets the field to be an array of fields.
 
 ##### `$fields`
 
-An array of `ArrayField`s or `KeyValField`s to use. [Jump to the array field declaration section](#array-field-declaration) to learn more.
+An array of `ArrayField`s to use.
 
 Example:
 ```php 
