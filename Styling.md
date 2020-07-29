@@ -13,7 +13,7 @@ Field::make('City')
    ->class('text-blue-800')
 ```
 
-# Filed styling methods
+# Field styling methods
 
 Pass a view `path.name` to replace the default field view. Useful for more complex field elements not included in the package.
 
