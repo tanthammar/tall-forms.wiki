@@ -7,6 +7,6 @@
 * [Styling](https://github.com/tanthammar/tall-forms/wiki/Styling)
 * [Field types](https://github.com/tanthammar/tall-forms/wiki/Field-Types)
 * [Field options](https://github.com/tanthammar/tall-forms/wiki/Field-Options)
-* Array/Repeater
+* [Array/Repeater](https://github.com/tanthammar/tall-forms/wiki/Array)
 * KeyVal
 * File uploads
