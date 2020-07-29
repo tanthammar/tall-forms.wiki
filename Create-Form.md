@@ -1,0 +1,51 @@
+# Making Form Components
+
+Using the `make` command:
+
+    php artisan make:tall-form UserCreateForm --model=User --path=App/
+
+That command would create a new form component in `app/Http/Livewire/App` folder.
+
+### Path
+You can omit the `--path`. The default path is `app/Http/Livewire/Forms` folder
+
+### Set your actions
+
+After making a component, you may want to edit the `fields`, `success`, `saveAndStayResponse` and `saveAndGoBackResponse` methods:
+
+    class UserCreateForm extends FormComponent
+    {
+        public function fields()
+        {
+            return [
+                Field::make('Name')->input()->rules('required'),
+            ];
+        }
+    
+        public function success()
+        {
+            User::create($this->form_data);
+        }
+    
+        public function saveAndStayResponse()
+        {
+            return redirect()->route('users.create');
+        }
+    
+        public function saveAndGoBackResponse()
+        {
+            return back();
+        }
+    }
+    
+You don't have to use the `render()` method in your form component or worry about a component view, because the package handles that automatically.
+
+**Protip: you can add the `FillsColumns` trait to your model for automatic `$fillable`s via database column names.**
+
+# Using Form Components
+
+You use form components in views just like any other Livewire component:
+
+    @livewire('user-create-form')
+
+Now all you have to do is update your form component class!
