@@ -1,3 +1,17 @@
+# Inline form layout
+```php
+$this->inline = true
+```
+![InlineForm](https://user-images.githubusercontent.com/21239634/88694243-8f251a00-d100-11ea-9cac-561b0e50c0a3.png)
+
+# Stacked form layout
+
+```php
+$this->inline = false
+```
+![StackedForm](https://user-images.githubusercontent.com/21239634/88694247-8fbdb080-d100-11ea-9572-20bee38c7618.png)
+
+
 # Return the form as a view with Route::livewire
 You can use [Livewire route registration](https://laravel-livewire.com/docs/rendering-components#route-registration) to directly return a component and benefit from **Laravel route model binding**.
 Doing so, you can skip the step to create a laravel blade view. **No render method is needed.**
