@@ -4,5 +4,5 @@
 * [Methods](https://github.com/tanthammar/tall-forms/wiki/Methods)
 * [Create Form](https://github.com/tanthammar/tall-forms/wiki/Create-Form)
 * [Layout](https://github.com/tanthammar/tall-forms/wiki/Layout)
-* CSS
+* [Styling](https://github.com/tanthammar/tall-forms/wiki/Styling)
 * Validation
