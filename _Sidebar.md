@@ -1,7 +1,7 @@
-Installation
-Properties
-Methods
-Create Form
-Layout
-CSS
-Validation
+* Installation
+* Properties
+* Methods
+* Create Form
+* Layout
+* CSS
+* Validation
