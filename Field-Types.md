@@ -1,5 +1,8 @@
 Any [html5 input types](https://developer.mozilla.org/en-US/docs/Learn/Forms/HTML5_input_types)
 
+    Field::make(trans('fields.title'), 'title')->input(),
+    Field::make('Email')->input('email'),
+
     public function input($type = 'text')
     {
         $this->type = 'input';
@@ -8,6 +11,8 @@ Any [html5 input types](https://developer.mozilla.org/en-US/docs/Learn/Forms/HTM
     }
 
 Textarea
+
+    Field::make(trans('fields.description'), 'description')->textarea(8),
 
     public function textarea($rows = 2)
     {
