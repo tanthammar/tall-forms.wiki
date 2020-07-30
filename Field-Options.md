@@ -72,3 +72,36 @@ The path to the svg icon.
     Field::make('Url')->input('url')->icon('light/globe'),
 
 
+### `view($view)`
+
+Sets a custom view to use for the field. Useful for more complex field elements not included in the package.
+
+##### `$view`
+
+The custom view.
+
+Example custom view file:
+
+    {{-- fields/custom-field.blade.php --}}
+    <div class="form-group row">
+        <label for="{{ $field->name }}" class="col-md-2 col-form-label text-md-right">
+            {{ $field->label }}
+        </label>
+    
+        <div class="col-md">
+            <input
+                id="{{ $field->name }}"
+                type="text"
+                class="custom-field-class form-control @error($field->key) is-invalid @enderror"
+                wire:model.lazy="{{ $field->key }}">
+    
+            @include('tall-forms::fields.error-help')
+        </div>
+    </div>
+    
+Custom views are passed `$field`, `$form_data`, and `$model` variables, as well as any other public component properties.
+
+Example custom view field declaration:
+
+    Field::make('Custom Field')->view('fields.custom-field');
+
