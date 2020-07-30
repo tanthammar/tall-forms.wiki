@@ -37,3 +37,11 @@ Prefix text
         $this->prefix = $prefix;
         return $this;
     }
+
+Icon, placed before prefix if both are applied
+
+    public function icon(string $icon): BaseField
+    {
+        $this->icon = $icon;
+        return $this;
+    }
