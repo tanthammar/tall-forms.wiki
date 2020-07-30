@@ -39,5 +39,5 @@ Field::make(trans('fields.name'), 'name')->keyval([
                     ->placeholder(trans('fields.name-swedish'))
                     ->rules('required|string|between:5,100')
                     ->colspan(6),
-])->help(trans('fields.upfront_name_hint')),
+])->help(trans('fields.name_hint')),
 ```
