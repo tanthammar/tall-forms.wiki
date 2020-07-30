@@ -12,7 +12,7 @@ A dynamic, responsive [Laravel Livewire](https://laravel-livewire.com) form comp
 * Laravel Nova like syntax to auto generate TALL-stack forms
 
 # Status
-The package is in development, it is being used in a live project without issues but please test thoroughly in your project.
+The package is in active development, it is being used in a live project without issues but please test thoroughly in your project.
 
 # Help wanted
 If you like this package, please help me with the documentation and tests. Send me a PM.
