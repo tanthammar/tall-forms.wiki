@@ -12,10 +12,13 @@ A dynamic, responsive [Laravel Livewire](https://laravel-livewire.com) form comp
 * Laravel Nova like syntax to auto generate TALL-stack forms
 
 # Status
-The package is in active development, it is being used in a live project without issues but please test thoroughly in your project.
+The package is actively maintained and being used in live projects without issues, but please test thoroughly in your project.
 
 # Help wanted
 If you like this package, please help me with the documentation and tests. Send me a PM.
+
+# PR
+I appreciate all PR:s that improves the functionality and usability of the package. Please contribute!
 
 ## Looking for a Bootstrap CSS version?:
 If you want to use Bootstrap CSS you can use the package made by kdion4891, which this package is based on. 
