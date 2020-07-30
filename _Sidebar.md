@@ -7,6 +7,7 @@
 * [Styling](https://github.com/tanthammar/tall-forms/wiki/Styling)
 * [Field types](https://github.com/tanthammar/tall-forms/wiki/Field-Types)
 * [Field options](https://github.com/tanthammar/tall-forms/wiki/Field-Options)
+  * [Field declaration ::make](https://github.com/tanthammar/tall-forms/wiki/Field::make)
   * [Icons](https://github.com/tanthammar/tall-forms/wiki/Icons)
   * [Example form](https://github.com/tanthammar/tall-forms/wiki/Form-Field-Declaration)
 * [Array/Repeater](https://github.com/tanthammar/tall-forms/wiki/Array)
