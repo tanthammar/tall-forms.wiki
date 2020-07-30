@@ -1,5 +1,5 @@
 # Laravel 7 Blade components
-This package includes some form components that you can use anywhere in your project (without making a form).
+This package includes some tall-stack form components that you can use anywhere in your project (without making a form).
 
 Registered blade components in the packages service provider.
 ```php
