@@ -15,9 +15,9 @@ That command would create a new form component in `app/Http/Livewire/App` folder
 * **action**: create or update
 
 
-### Set your actions
+# Set your actions
 
-After making a component, you may want to edit the `fields`, `success`, `saveAndStayResponse` and `saveAndGoBackResponse` methods:
+After making a component, you may want to edit the `fields`, `success`, `create`, `saveAndStayResponse` and `saveAndGoBackResponse` methods:
 
     class UserCreateForm extends FormComponent
     {
@@ -28,9 +28,16 @@ After making a component, you may want to edit the `fields`, `success`, `saveAnd
             ];
         }
     
+        // NOT needed if this is an "update" form
         public function success()
         {
-            User::create($this->form_data);
+            //default: $this->model->update($this->form_data);
+        }
+
+        //MUST add this method if this is a "create" form
+        public function create($form_data)
+        {
+            User::create($form_data);
         }
     
         public function saveAndStayResponse()
