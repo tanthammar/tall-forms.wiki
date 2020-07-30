@@ -97,6 +97,7 @@ You can override the components default method:
 
     public function saveAndGoBackResponse()
     {
+        //default is redirect back()
         return redirect()->route('some.route.name');
     }
 
