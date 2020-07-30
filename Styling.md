@@ -39,19 +39,19 @@ Field::make('City')
 
 
 ### `colspan(int 6)` 
-The component uses grid cols. Default `6` of 6 columns
+The component uses grid cols. **Default** `6` of 6 columns
 
     Field::make('Name')->colspan(3),
 
 
 ### `width(string $width)` 
-Field width. Default `sm:w-2/3`
+Field width. **Default** `sm:w-2/3`
 
     Field::make('Name')->width('md:w-1/3'),
 
 
 ### `labelWidth(string $width)` 
-Label width. Used **only in inline form**. Default `sm:w-1/3`
+Label width. Used **only in inline form**. **Default** `sm:w-1/3`
 
     Field::make('Name')->labelWidth('sm:w-1/4'),
 
