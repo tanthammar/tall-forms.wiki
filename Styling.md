@@ -1,7 +1,9 @@
-# Field views source code
-- Publish the config file for default form classes. 
-- Publish the form components view file if you want full control over the styling.
-- [see config](https://github.com/tanthammar/tall-forms/wiki/Config)
+# Publish the source code
+
+- Publish the form components view file if you want full control over the styling. [see config](https://github.com/tanthammar/tall-forms/wiki/Config)
+
+# Config styling options
+- Publish the config file for default form classes. [see config](https://github.com/tanthammar/tall-forms/wiki/Config) 
 
 
 # Field declaration with styling methods, example:
