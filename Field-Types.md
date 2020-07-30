@@ -1,30 +1,33 @@
 ### `input($type = 'text')`
 
-Sets the field to be an `input` element. Defaults to `text`. 
-Any [html5 input types](https://developer.mozilla.org/en-US/docs/Learn/Forms/HTML5_input_types)
+Sets the field to be an `input` element. Defaults to `text`. **`$type`** = Any [html5 input type](https://developer.mozilla.org/en-US/docs/Learn/Forms/HTML5_input_types)
 
     Field::make(trans('fields.title'), 'title')->input(),
     Field::make('Email')->input('email'),
 
-    public function input($type = 'text')
-    {
-        $this->type = 'input';
-        $this->input_type = $type;
-        return $this;
-    }
 
-Textarea
+### `textarea($rows = 2)`
+
+Sets the field to be a `textarea` element. **`$rows`** = The amount of rows to use for the textarea. Defaults to `2`.
+
+    Field::make('Description')->textarea(5),
 
     Field::make(trans('fields.description'), 'description')->textarea(8),
 
-    public function textarea($rows = 2)
-    {
-        $this->type = 'textarea';
-        $this->textarea_rows = $rows;
-        return $this;
-    }
 
-Select
+### `select($options = [])`
+
+Sets the field to be a `select` dropdown element. **`$options`** = An array of options to use for the select.
+
+Example using a sequential array:
+
+    Field::make('Colors')->select(['Red', 'Green', 'Blue']),
+    
+Example using an associative array:
+
+    Field::make('Colors')->select(['Red' => '#ff0000', 'Green' => '#00ff00', 'Blue' => '#0000ff']),
+
+When using associative arrays, the keys will be used for the option labels, and the values for the option values.
 
     public function select($options = [])
     {
@@ -33,31 +36,52 @@ Select
         return $this;
     }
 
-Checkbox
+### `checkbox()`
 
-    public function checkbox()
-    {
-        $this->type = 'checkbox';
-        return $this;
-    }
+Sets the field to be a `checkbox` element. Checkbox fields should have a nullable `boolean` database column.
 
-Checkboxes
+Example migration:
 
-    public function checkboxes($options = [])
-    {
-        $this->type = 'checkboxes';
-        $this->options($options);
-        return $this;
-    }
+    $table->boolean('accepts_terms')->nullable();
+    
+Example field declaration:
 
-Radio
+    Field::make('Accepts Terms')->checkbox()->placeholder('Do you accept our TOS?')->rules('accepted'),
+    
+If a `placeholder()` is specified, it will be used as the checkbox label.
 
-    public function radio($options = [])
-    {
-        $this->type = 'radio';
-        $this->options($options);
-        return $this;
-    }
+
+
+
+### `checkboxes($options = [])`
+
+Sets the field to be multiple `checkbox` elements. **`$options`** = An array of options to use for the checkboxes. Works the same as the `select()` method.
+
+Checkboxes fields should have a nullable `text` database column, and be cast to `array` in your model.
+
+Example migration:
+
+    $table->text('features')->nullable();
+
+Example model casting:
+
+    protected $casts = ['features' => 'array'];
+
+Example field declaration:
+
+    Field::make('Features')->checkboxes(['Stereo', 'Bluetooth', 'Navigation'])->rules('required|min:2'),
+    
+
+
+
+
+### `radio($options = [])`
+
+Sets the field to be a `radio` element. **`$options`** = An array of options to use for the radio. Works the same as the `select()` method.
+
+    Field::make('Fuel Type')->radio(['Gas', 'Diesel', 'Electric'])->default('Diesel'),
+
+
 
 # Important for date inputs
 The browser native date picker for html5 datetime-local input type, requires dateformat `Y-m-d\TH:i`.
