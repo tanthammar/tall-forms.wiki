@@ -1,10 +1,6 @@
 ### `default($default)`
 
-Sets the default value to use for the field.
-
-##### `$default`
-
-The default value.
+Sets the default value to use for the field. **`$default`** = The default value.
 
 
     Field::make('City')->input()->default('Toronto'),
@@ -13,11 +9,7 @@ The default value.
 
 ### `autocomplete($autocomplete)`
 
-Sets the autocomplete value to use for the field.
-
-##### `$autocomplete`
-
-The autocomplete value.
+Sets the autocomplete value to use for the field. **`$autocomplete`** = The autocomplete value.
 
 
     Field::make('Password')->input('password')->autocomplete('new-password'),
@@ -25,11 +17,7 @@ The autocomplete value.
 
 ### `placeholder($placeholder)`
 
-Sets the placeholder value to use for the field.
-
-##### `$placeholder`
-
-The placeholder value.
+Sets the placeholder value to use for the field. **`$placeholder`** = The placeholder value.
 
 
     Field::make('Country')->input()->placeholder('What country do you live in?'),
@@ -38,11 +26,7 @@ The placeholder value.
 
 ### `help($help)`
 
-Sets the help text to use below the field.
-
-##### `$help`
-
-The help text.
+Sets the help text to use below the field. **`$help`** = The help text.
 
     Field::make('City')->input()->help('Please enter your current city.'),
 
@@ -50,11 +34,7 @@ The help text.
 
 ### `prefix($prefix)`
 
-Sets the prefix text displayed in front of the field, with a gray background.
-
-##### `$prefix`
-
-The prefix text.
+Sets the prefix text displayed in front of the field, with a gray background. **`$prefix`** = The prefix text.
 
     Field::make('Url')->input('url')->prefix('https://'),
 
@@ -63,22 +43,14 @@ The prefix text.
 
 ### `icon($icon)` [see Icons page->](https://github.com/tanthammar/tall-forms/wiki/Icons)
 
-Sets the icon displayed in front of the field, with a gray background. The icon is placed before prefix **if both are applied**.
-
-##### `$icon`
-
-The path to the svg icon.
+Sets the icon displayed in front of the field, with a gray background. **`$icon`** = The path to the svg icon. (The icon is placed before prefix **if both are applied**.)
 
     Field::make('Url')->input('url')->icon('light/globe'),
 
 
 ### `view($view)`
 
-Sets a custom view to use for the field. Useful for more complex field elements not included in the package.
-
-##### `$view`
-
-The custom view.
+Sets a custom view to use for the field. Useful for more complex field elements not included in the package. **`$view`** = The custom view.
 
 Example custom view file:
 
