@@ -8,7 +8,7 @@
 * [Field types](https://github.com/tanthammar/tall-forms/wiki/Field-Types)
 * [Field options](https://github.com/tanthammar/tall-forms/wiki/Field-Options)
   * [Icons](https://github.com/tanthammar/tall-forms/wiki/Icons)
-  * [Field declaration](https://github.com/tanthammar/tall-forms/wiki/Form-Field-Declaration)
+  * [Example form](https://github.com/tanthammar/tall-forms/wiki/Form-Field-Declaration)
 * [Array/Repeater](https://github.com/tanthammar/tall-forms/wiki/Array)
 * [KeyVal](https://github.com/tanthammar/tall-forms/wiki/KeyVal)
 * File uploads
