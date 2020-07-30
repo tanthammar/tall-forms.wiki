@@ -7,8 +7,9 @@ A dynamic, responsive [Laravel Livewire](https://laravel-livewire.com) form comp
 - [Support](https://github.com/tanthammar/tall-forms/issues)
 - [Contributions](https://github.com/tanthammar/tall-forms/pulls)
 
-# WARNING, this documentation is not complete. 
-If you want to use it, please check the source code for all (not yet documented) features.
+# Features
+* Laravel 7 Blade form components
+* Laravel Nova like syntax to auto generate TALL-stack forms
 
 # Status
 The package is in development, it is being used in a live project without issues but please test thoroughly in your project.
