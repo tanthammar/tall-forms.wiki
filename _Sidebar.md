@@ -10,3 +10,4 @@
 * [Array/Repeater](https://github.com/tanthammar/tall-forms/wiki/Array)
 * [KeyVal](https://github.com/tanthammar/tall-forms/wiki/KeyVal)
 * File uploads
+* [Blade components](https://github.com/tanthammar/tall-forms/wiki/Blade)
