@@ -5,6 +5,21 @@
 # Config styling options
 - Publish the config file for default form classes. [see config](https://github.com/tanthammar/tall-forms/wiki/Config) 
 
+# Form wrapper classes
+
+Defaults
+```php
+$form_wrapper = 'max-w-screen-lg mx-auto';
+```
+Set yor own:
+```php
+public function setup() {
+    $this->fill([
+        'formWrapper' => 'space separated css-classes',
+    ]);
+}
+```
+
 
 # Field declaration with styling methods, example:
 ```php
