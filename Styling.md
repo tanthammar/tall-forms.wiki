@@ -32,31 +32,31 @@ Field::make('City')
 
 # Field styling methods
 
-### Custom view
+### `view(string $viewname)` Custom view
 
 [See view field option](https://github.com/tanthammar/tall-forms/wiki/Field-Options#viewview) Pass a view `path.name` to replace the default field view. Useful for more complex field elements not included in the package.
 
 
 
-### Colspan. 
+### `colspan(int 6)` 
 Integer. Default `6` of 6 columns
 
     Field::make('Name')->colspan(3),
 
 
-### Field width. 
+### `width(string $width)` Field width. 
 Default `sm:w-2/3`
 
     Field::make('Name')->width('md:w-1/3'),
 
 
-### Label width. 
+### `labelWidth(string $width)` Label width. 
 Used **only in inline form**. Default `sm:w-1/3`
 
     Field::make('Name')->labelWidth('sm:w-1/4'),
 
 
-### Field wrapper classes
+### `class(string $class)` Field wrapper classes
 Optional classes to add to the field wrapper
 
     Field::make('Name')->class('bg-gray-300'),
