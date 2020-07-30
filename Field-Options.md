@@ -60,6 +60,19 @@ The prefix text.
 
 
 
+
+### `icon($icon)`
+
+Sets the icon displayed in front of the field, with a gray background.
+
+##### `$icon`
+
+The path to the svg icon.
+
+    Field::make('Url')->input('url')->icon('light/globe'),
+
+
+
 Icon, placed before prefix if both are applied
 
     public function icon(string $icon): BaseField
