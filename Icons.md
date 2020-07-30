@@ -1,3 +1,4 @@
+# Icons - only applied to <input>
 # Publish the config file
 - Publish the config file and set the path and name for the array field icons (used with Blade UI package).[see config](https://github.com/tanthammar/tall-forms/wiki/Config)
 
