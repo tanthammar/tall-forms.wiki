@@ -1,3 +1,4 @@
+# [Also read icon option](https://github.com/tanthammar/tall-forms/wiki/Field-Options#iconicon-see-icons-page)
 # Only applied to Field of type `input($html5inputType)`
 # Publish the config file
 - Publish the config file and set the path and name for the array field icons (used with Blade UI package).[see config](https://github.com/tanthammar/tall-forms/wiki/Config)
