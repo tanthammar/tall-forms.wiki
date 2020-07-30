@@ -19,7 +19,8 @@ Doing so, you can skip the step to create a laravel blade view. **No render meth
 
 ### Requirements for this feature
 - Livewire assumes you have a layout stored in `resources/views/layouts/app.blade.php` that yields a "content" section `@yield('content')` 
-- A laravel 7 Blade component: `pages/default.php` with a default `{$slot}`. It will be used as `<x-pages.default />`.
+- **Optional:** A laravel 7 Blade component: `pages/default.php` with a default `{$slot}`. It will be used as `<x-pages.default />`.
+  - see at the bottom of this page, `$spaLayout` property
 
 routes/web.php
 ```
@@ -67,4 +68,31 @@ In the early stages of the Livewire community, Route::livewire was nick-named SP
         {{ $slot }}
     </div>
 </main>
+```
+
+# `$spaLayout` Form component property
+**If you do not want to create/use the default blade component `<x-pages.default>`** You can create your own layout to use as a wrapper around the form component and set it as the `spaLayout` property. You can also publish the package views and customize to your liking.
+
+Default property setting:
+
+```php
+   $spaLayout = 'tall-forms::spa-layout'
+```
+
+Default spa-layout.blade.php content:
+```html
+<x-pages.default :title="$formTitle">
+    <div class="px-6 sm:px-0">
+        @include('tall-forms::form-layout')
+    </div>
+</x-pages.default>
+```
+
+Set another view
+```php
+public function setup() {
+    $this->fill([
+        'spaLayout' => 'path.to.blade.component.name',
+    ]);
+}
 ```
