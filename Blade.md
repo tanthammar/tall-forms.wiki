@@ -51,5 +51,12 @@ properties with default values and options
 'color' => 'indigo', //options: white, indigo, blue, green, yellow, red, gray, orange, teal
 ])
 ```
+# Checkbox
+# Radio
+# Select
+# Textarea
+# Label
+# Error icon
+# Field Wrapper
 
 More docs coming
