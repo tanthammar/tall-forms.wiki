@@ -16,7 +16,7 @@ The package is actively maintained and being used in live projects without issue
 
 # Help wanted
 - If you like this package, please help me with the documentation and tests. Send me a PM.
-- **PRs** I appreciate any input that improves the functionality and usability of this package. Please contribute!
+- **Pull Requests** I appreciate any input that improves the functionality and usability of this package. **Please contribute!**
 
 ## Looking for a Bootstrap CSS version?:
 If you want to use Bootstrap CSS you can use the package made by kdion4891, which this package is based on. 
