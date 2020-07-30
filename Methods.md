@@ -10,7 +10,6 @@ public function formView(): Application|Factory|View
 public function fields(): array
 public function updated($field): void
 public function submit(): void
-public function errorMessage($message): string|string[]
 public function success(): void
 public function create($form_data): void
 public function delete(): Application|RedirectResponse|Redirector
