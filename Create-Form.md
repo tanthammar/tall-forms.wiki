@@ -35,12 +35,12 @@ After making a component, you may want to edit the `fields`, `success`, `saveAnd
     
         public function saveAndStayResponse()
         {
-            return redirect()->route('users.create');
+            //default is to stay on the same page and display "Saved" next to the submit button
         }
     
         public function saveAndGoBackResponse()
         {
-            return back();
+            //defaults to returning back() to previous page
         }
     }
     
