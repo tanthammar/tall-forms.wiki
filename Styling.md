@@ -59,31 +59,18 @@ Used **only in inline form**. Default `sm:w-1/3`
 ### Field wrapper classes
 Optional classes to add to the field wrapper
 
-   Field::make('Name')->class('bg-gray-300'),
+    Field::make('Name')->class('bg-gray-300'),
+
 
 
 ### Array/KeyVal wrapper classes
-Set on the Field declaration and applied to the outer wrapper surrounding `Array` and `KeyVal` field groups. Default `rounded border bg-gray-50` 
+Set on the Field declaration and applied to the outer wrapper surrounding `Array` and `KeyVal` field groups. 
 
+**Default** `rounded border bg-gray-50` 
+```php
             Field::make(trans('fields.settings').' '.trans('fields.upfront'), 'upfronts')->keyval([
-                KeyValField::make(trans('fields.upfront_auto'), 'auto')
-                    ->checkbox()
-                    ->placeholder(trans('fields.auto'))
-                    ->help(trans('fields.upfront_auto_hint'))
-                    ->rules('required|boolean')
-                    ->colspan(12),
-                KeyValField::make(trans('fields.amount'), 'amount')
-                    ->input('number')
-                    ->prefix('kr')
-                    ->placeholder(300)
-                    ->help(trans('fields.upfront_amount_hint'))
-                    ->rules('nullable|numeric|integer|min:10')
-                    ->colspan(6),
-                KeyValField::make(trans('fields.percent'),'amount_percent')
-                    ->input('number')
-                    ->prefix('%')
-                    ->placeholder(50)
-                    ->help(trans('fields.percent_hint') . ' ' . trans('fields.upfront_percent_hint'))
-                    ->rules('nullable|numeric|integer|between:1,100')
-                    ->colspan(6),
-            ])->help(trans('fields.upfront_help'))->groupClass(''),
+                KeyValField::make('Auto')->checkbox()->colspan(12),
+                KeyValField::make('Amount')->input('number')->prefix('kr')->colspan(6),
+                KeyValField::make('Percent')->input('number')->prefix('%')->colspan(6),
+            ])->help(trans('fields.upfront_help'))->groupClass('bg-blue-300'),
+```
