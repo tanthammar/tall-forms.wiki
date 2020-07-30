@@ -32,55 +32,58 @@ Field::make('City')
 
 # Field styling methods
 
-Pass a view `path.name` to replace the default field view. Useful for more complex field elements not included in the package.
+### Custom view
 
-    public function view($view)
-    {
-        $this->view = $view;
-        return $this;
-    }
+[See view field option](https://github.com/tanthammar/tall-forms/wiki/Field-Options#viewview) Pass a view `path.name` to replace the default field view. Useful for more complex field elements not included in the package.
 
 
-Colspan. Integer. Default `6` of 6 columns
 
-    public function colspan($width)
-    {
-        $this->colspan = $width;
-        return $this;
-    }
+### Colspan. 
+Integer. Default `6` of 6 columns
+
+    Field::make('Name')->colspan(3),
 
 
-Field width. Default `sm:w-2/3`
+### Field width. 
+Default `sm:w-2/3`
 
-    public function fieldWidth($class)
-    {
-        $this->fieldW = $class;
-        return $this;
-    }
+    Field::make('Name')->width('md:w-1/3'),
 
 
-Label width. Used only in inline form. Default `sm:w-1/3`
+### Label width. 
+Used **only in inline form**. Default `sm:w-1/3`
 
-    public function labelWidth($class)
-    {
-        $this->labelW = $class;
-        return $this;
-    }
+    Field::make('Name')->labelWidth('sm:w-1/4'),
 
 
-Field wrapper classes
+### Field wrapper classes
+Optional classes to add to the field wrapper
 
-    public function class($classes)
-    {
-        $this->class = $classes;
-        return $this;
-    }
+   Field::make('Name')->class('bg-gray-300'),
 
 
-Applied to the outer wrapper surrounding `Array` and `KeyVal` field groups. Default `rounded border bg-gray-50` 
+### Array/KeyVal wrapper classes
+Set on the Field declaration and applied to the outer wrapper surrounding `Array` and `KeyVal` field groups. Default `rounded border bg-gray-50` 
 
-    public function groupClass($classes)
-    {
-        $this->group_class = $classes;
-        return $this;
-    }
+            Field::make(trans('fields.settings').' '.trans('fields.upfront'), 'upfronts')->keyval([
+                KeyValField::make(trans('fields.upfront_auto'), 'auto')
+                    ->checkbox()
+                    ->placeholder(trans('fields.auto'))
+                    ->help(trans('fields.upfront_auto_hint'))
+                    ->rules('required|boolean')
+                    ->colspan(12),
+                KeyValField::make(trans('fields.amount'), 'amount')
+                    ->input('number')
+                    ->prefix('kr')
+                    ->placeholder(300)
+                    ->help(trans('fields.upfront_amount_hint'))
+                    ->rules('nullable|numeric|integer|min:10')
+                    ->colspan(6),
+                KeyValField::make(trans('fields.percent'),'amount_percent')
+                    ->input('number')
+                    ->prefix('%')
+                    ->placeholder(50)
+                    ->help(trans('fields.percent_hint') . ' ' . trans('fields.upfront_percent_hint'))
+                    ->rules('nullable|numeric|integer|between:1,100')
+                    ->colspan(6),
+            ])->help(trans('fields.upfront_help'))->groupClass(''),
