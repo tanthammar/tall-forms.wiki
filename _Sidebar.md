@@ -10,6 +10,7 @@
 * [Field options](https://github.com/tanthammar/tall-forms/wiki/Field-Options)
   * [Field declaration](https://github.com/tanthammar/tall-forms/wiki/Field::make)
   * [Icons](https://github.com/tanthammar/tall-forms/wiki/Icons)
+  * [Validation](https://github.com/tanthammar/tall-forms/wiki/Validation)
   * [Example form](https://github.com/tanthammar/tall-forms/wiki/Form-Field-Declaration)
 * [Array/Repeater](https://github.com/tanthammar/tall-forms/wiki/Array)
 * [KeyVal](https://github.com/tanthammar/tall-forms/wiki/KeyVal)
