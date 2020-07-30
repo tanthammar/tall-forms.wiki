@@ -6,6 +6,7 @@
 * [Layout](https://github.com/tanthammar/tall-forms/wiki/Layout)
 * [Styling](https://github.com/tanthammar/tall-forms/wiki/Styling)
 * [Field types](https://github.com/tanthammar/tall-forms/wiki/Field-Types)
+  * [File uploads](https://github.com/tanthammar/tall-forms/wiki/File-uploads)
 * [Field options](https://github.com/tanthammar/tall-forms/wiki/Field-Options)
   * [Field declaration](https://github.com/tanthammar/tall-forms/wiki/Field::make)
   * [Icons](https://github.com/tanthammar/tall-forms/wiki/Icons)
