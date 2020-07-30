@@ -1,3 +1,6 @@
+### `input($type = 'text')`
+
+Sets the field to be an `input` element. Defaults to `text`. 
 Any [html5 input types](https://developer.mozilla.org/en-US/docs/Learn/Forms/HTML5_input_types)
 
     Field::make(trans('fields.title'), 'title')->input(),
