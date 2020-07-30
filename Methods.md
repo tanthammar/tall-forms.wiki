@@ -13,6 +13,7 @@ public function submit(): void
 public function errorMessage($message): string|string[]
 public function success(): void
 public function create($form_data): void
+public function delete(): Application|RedirectResponse|Redirector
 public function saveAndStayResponse(): void
 public function saveAndGoBackResponse(): Application|RedirectResponse|Redirector
 public function saveAndStay(): void
