@@ -40,11 +40,13 @@ After making a component, you may want to edit the `fields`, `success`, `create`
             User::create($form_data);
         }
     
+        //optional
         public function saveAndStayResponse()
         {
             //default is to stay on the same page and display "Saved" next to the submit button
         }
-    
+        
+        //optional
         public function saveAndGoBackResponse()
         {
             //defaults to returning back() to previous page
