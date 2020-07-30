@@ -18,7 +18,7 @@ That command would create a new form component in `app/Http/Livewire/App` folder
 # Set your actions
 
 After making a component, you may want to edit the `fields`, `success`, `create`, `saveAndStayResponse` and `saveAndGoBackResponse` methods:
-
+```php
     class UserCreateForm extends FormComponent
     {
         public function fields()
@@ -50,7 +50,8 @@ After making a component, you may want to edit the `fields`, `success`, `create`
             //defaults to returning back() to previous page
         }
     }
-    
+```
+
 You don't have to use the `render()` method in your form component or worry about a component view, because the package handles that automatically.
 
 **Protip: you can add the `FillsColumns` trait to your model for automatic `$fillable`s via database column names.**
