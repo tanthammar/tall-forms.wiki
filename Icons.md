@@ -1,4 +1,4 @@
-# Icons - only applied to Field of type input('html5inputType')
+# Only applied to Field of type `input($html5inputType)`
 # Publish the config file
 - Publish the config file and set the path and name for the array field icons (used with Blade UI package).[see config](https://github.com/tanthammar/tall-forms/wiki/Config)
 
@@ -14,5 +14,5 @@ Pass the path to the svg file.
 
 Example
 ```php
-Field::make('Url')->input()->rules('required')->icon('light/globe')->prefix('https://'),
+Field::make('Url')->input('url')->rules('required')->icon('light/globe')->prefix('https://'),
 ```
