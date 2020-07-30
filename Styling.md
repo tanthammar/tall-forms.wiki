@@ -39,32 +39,32 @@ Field::make('City')
 
 
 ### `colspan(int 6)` 
-Integer. Default `6` of 6 columns
+The component uses grid cols. Default `6` of 6 columns
 
     Field::make('Name')->colspan(3),
 
 
-### `width(string $width)` Field width. 
-Default `sm:w-2/3`
+### `width(string $width)` 
+Field width. Default `sm:w-2/3`
 
     Field::make('Name')->width('md:w-1/3'),
 
 
-### `labelWidth(string $width)` Label width. 
-Used **only in inline form**. Default `sm:w-1/3`
+### `labelWidth(string $width)` 
+Label width. Used **only in inline form**. Default `sm:w-1/3`
 
     Field::make('Name')->labelWidth('sm:w-1/4'),
 
 
-### `class(string $class)` Field wrapper classes
-Optional classes to add to the field wrapper
+### `class(string $class)` 
+Field wrapper classes. Optional classes to add to the field wrapper
 
     Field::make('Name')->class('bg-gray-300'),
 
 
 
-### Array/KeyVal wrapper classes
-Set on the Field declaration and applied to the outer wrapper surrounding `Array` and `KeyVal` field groups. 
+### `groupClass(string $classes)` 
+Array/KeyVal wrapper classes. Set on the Field declaration and applied to the outer wrapper surrounding `Array` and `KeyVal` field groups. 
 
 **Default** `rounded border bg-gray-50` 
 ```php
