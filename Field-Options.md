@@ -1,42 +1,64 @@
-Default field value
-    
-    public function default($default)
-    {
-        $this->default = $default;
-        return $this;
-    }
+### `default($default)`
 
-Autocomplete
+Sets the default value to use for the field.
 
-    public function autocomplete($autocomplete)
-    {
-        $this->autocomplete = $autocomplete;
-        return $this;
-    }
+##### `$default`
 
-Placeholder text
+The default value.
 
-    public function placeholder($placeholder)
-    {
-        $this->placeholder = $placeholder;
-        return $this;
-    }
 
-Help text
+    Field::make('City')->input()->default('Toronto'),
 
-    public function help($help)
-    {
-        $this->help = $help;
-        return $this;
-    }
 
-Prefix text
 
-    public function prefix($prefix)
-    {
-        $this->prefix = $prefix;
-        return $this;
-    }
+### `autocomplete($autocomplete)`
+
+Sets the autocomplete value to use for the field.
+
+##### `$autocomplete`
+
+The autocomplete value.
+
+
+    Field::make('Password')->input('password')->autocomplete('new-password'),
+
+
+### `placeholder($placeholder)`
+
+Sets the placeholder value to use for the field.
+
+##### `$placeholder`
+
+The placeholder value.
+
+
+    Field::make('Country')->input()->placeholder('What country do you live in?'),
+
+
+
+### `help($help)`
+
+Sets the help text to use below the field.
+
+##### `$help`
+
+The help text.
+
+    Field::make('City')->input()->help('Please enter your current city.'),
+
+
+
+### `prefix($prefix)`
+
+Sets the prefix text displayed in front of the field, with a gray background.
+
+##### `$prefix`
+
+The prefix text.
+
+    Field::make('Url')->input('url')->prefix('https://'),
+
+
 
 Icon, placed before prefix if both are applied
 
