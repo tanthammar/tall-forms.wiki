@@ -61,7 +61,7 @@ The prefix text.
 
 
 
-### `icon($icon)` [see Icons page](https://github.com/tanthammar/tall-forms/wiki/Icons)
+### `icon($icon)` [see Icons page->](https://github.com/tanthammar/tall-forms/wiki/Icons)
 
 Sets the icon displayed in front of the field, with a gray background. The icon is placed before prefix **if both are applied**.
 
