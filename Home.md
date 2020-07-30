@@ -1,8 +1,8 @@
-# Laravel TALL-stack Forms
+# Laravel Livewire TALL-stack Forms and Blade components
 
 ![Laravel Livewire Forms](https://i.imgur.com/YB0gEJ8.gif)
 
-A dynamic, responsive [Laravel Livewire](https://laravel-livewire.com) form component with realtime validation, file uploads, array fields, and more.
+A dynamic, responsive [Laravel Livewire](https://laravel-livewire.com) form component with realtime validation, file uploads, array fields, blade form input components and more.
 
 - [Support](https://github.com/tanthammar/tall-forms/issues)
 - [Contributions](https://github.com/tanthammar/tall-forms/pulls)
