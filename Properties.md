@@ -13,7 +13,6 @@
     private static $storage_disk;
     private static $storage_path;
     public $form_wrapper = 'max-w-screen-lg mx-auto'; //see Styling page
-    public $previous;
 ```
 
 ### `$model`
