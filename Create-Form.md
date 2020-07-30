@@ -6,8 +6,14 @@ Using the `make` command:
 
 That command would create a new form component in `app/Http/Livewire/App` folder.
 
-### Path
-You can omit the `--path`. The default path is `app/Http/Livewire/Forms` folder
+## Make command options:
+
+    protected $signature = 'make:tall-form {name} {--model=Model} {--path=Forms/} {--modelspath=Models\} {--action=create}';
+
+* **path**: defaults to `App/Http/Livewire/Forms` folder
+* **modelspath**: defaults to `App/Models/`
+* **action**: create or update
+
 
 ### Set your actions
 
