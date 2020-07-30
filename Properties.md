@@ -7,12 +7,12 @@
     public $formTitle;
     public $showDelete = false;
     public $showGoBack = true;
-    public $inline = true;
-    public $spaMode = false;
-    public $spaLayout = 'tall-forms::spa-layout';
+    public $inline = true; //se Layout page
+    public $spaMode = false; //see Layout page
+    public $spaLayout = 'tall-forms::spa-layout'; //see Layout page
     private static $storage_disk;
     private static $storage_path;
-    public $form_wrapper = 'max-w-screen-lg mx-auto';
+    public $form_wrapper = 'max-w-screen-lg mx-auto'; //see Styling page
     public $previous;
 ```
 
