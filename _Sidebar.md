@@ -15,4 +15,4 @@
   * [Validation](https://github.com/tanthammar/tall-forms/wiki/Validation)
   * [Example form](https://github.com/tanthammar/tall-forms/wiki/Form-Field-Declaration)
 * [Blade components](https://github.com/tanthammar/tall-forms/wiki/Blade)
-* [Notifications](https://github.com/tanthammar/tall-forms/wiki/Notifications)
+* [Notifications](https://github.com/tanthammar/tall-forms/wiki/Notification-trait)
