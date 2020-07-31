@@ -18,6 +18,8 @@ use Tanthammar\TallForms\Traits\Notify;
 $this->notify($color, $message);
 ```
 
+### `$message` string
+
 ### `$color` Notification background colors
 Background colors are defined in the config file. [See Config]()
 
