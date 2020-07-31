@@ -10,7 +10,7 @@ If you also want to show a notification when a form is saved **OR** if you want 
 ```
 
 ### Add this to any Livewire component. 
-**Already applied to the form component**
+**Already used to the form component**
 ```php
 use Tanthammar\TallForms\Traits\Notify;
 
@@ -29,4 +29,28 @@ Available options:
 * info
 * warning
 * `null` Omitting the property uses the `default` color from the config file.
+
+
+# AlpineJS
+You can use this trait in both php or in frontend js. You can either set a LiveWire property that calls the notify method or you can call the notify method directly.
+
+### First add the trait to a livewire component. 
+**Already used to the form component**
+```php
+use Tanthammar\TallForms\Traits\Notify;
+```
+
+Example js to update the property
+```js
+@this.set('alert', {
+    type: 'negative',
+    message: "Your notification message"
+});
+``` 
+
+
+Example js to call the notify method directly
+```js
+@this.call('notify', 'negative', 'Oh No!');
+```
 
