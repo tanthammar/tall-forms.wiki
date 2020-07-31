@@ -10,7 +10,7 @@ If you also want to show a notification when a form is saved **OR** if you want 
 ```
 
 ### Add this to any Livewire component. 
-**Already used to the form component**
+**Don't add this to a form component** (Already applied)
 ```php
 use Tanthammar\TallForms\Traits\Notify;
 
@@ -35,7 +35,7 @@ Available options:
 You can use this trait in both php or in frontend js. You can either set a LiveWire property that calls the notify method or you can call the notify method directly.
 
 ### First add the trait to a livewire component. 
-**Already used to the form component**
+**Don't add this to a form component** (Already applied)
 ```php
 use Tanthammar\TallForms\Traits\Notify;
 ```
