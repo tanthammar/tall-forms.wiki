@@ -12,6 +12,7 @@ Blade::component('tall-forms::components.textarea', 'tall-textarea');
 Blade::component('tall-forms::components.label', 'tall-label');
 Blade::component('tall-forms::components.error-icon', 'tall-error-icon');
 Blade::component('tall-forms::components.field-wrapper', 'tall-field-wrapper');
+Blade::component('tall-forms::components.notification', 'tall-notification');
 ```
 
 # Input
@@ -58,5 +59,7 @@ properties with default values and options
 # Label
 # Error icon
 # Field Wrapper
+# Notification
+[See Notifications](https://github.com/tanthammar/tall-forms/wiki/Notifications)
 
 More docs coming
