@@ -29,12 +29,6 @@ Example using an associative array:
 
 When using associative arrays, the keys will be used for the option labels, and the values for the option values.
 
-    public function select($options = [])
-    {
-        $this->type = 'select';
-        $this->options($options);
-        return $this;
-    }
 
 ### `checkbox()`
 
