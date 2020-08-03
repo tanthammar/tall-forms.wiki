@@ -44,9 +44,9 @@ Example field declaration:
 
     
 If a `placeholder()` is specified, it will be displayed to the right of the checkbox. Pass `null` to the fields `$label` property if you want to hide it.
-
+```php
    Field::make(null, 'show_opening_hours')->checkbox()->placeholder(trans('fields.show_opening_hours'))->rules('accepted'),
-
+```
 
 
 ### `checkboxes($options = [])`
