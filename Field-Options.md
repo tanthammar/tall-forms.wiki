@@ -31,6 +31,13 @@ Sets the help text to use below the field. **`$help`** = The help text.
     Field::make('City')->input()->help('Please enter your current city.'),
 
 
+### `errorMsg(string $message)`
+
+Set a custom text to be displayed instead of the default message on validation errors. **`$message`** = The custom validation message.
+
+    Field::make('City')->input()->help('Please enter your current city.'),
+
+
 
 ### `prefix($prefix)`
 
