@@ -43,7 +43,7 @@ Example field declaration:
     Field::make('Accepts Terms')->checkbox()->placeholder('Do you accept our TOS?')->rules('accepted'),
 
     
-If a `placeholder()` is specified, it will be used as the checkbox label. Pass `null` to the field `$label` if you want to hide it.
+If a `placeholder()` is specified, it will be displayed to the right of the checkbox. Pass `null` to the fields `$label` property if you want to hide it.
 
    Field::make(null, 'show_opening_hours')->checkbox()->placeholder(trans('fields.show_opening_hours'))->rules('accepted'),
 
