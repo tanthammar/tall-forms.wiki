@@ -68,3 +68,38 @@ Now all you have to do is update your form component class!
 
 # Stubs
 There are two stubs. One for create forms and one for update forms. Make sure to pass the `--action` parameter in the make command.
+
+# mount($anything_you_want)
+When you pass the `--action` parameter in the `make` command as `create` or `update` you get different mount() methods from the stub files.
+You can pass anything you want to the mount method but you **always** have to call the `mount_form()` method
+
+### create form stub
+
+    public function mount()
+    {
+        $this->fill([
+            'formTitle' => //auto populated with config value
+            'action' => 'create', //from the --action option
+            'spaMode' => true, //config option to set blade layout
+            'showGoBack' => false, //or true
+            //any other properties
+
+        ]);
+        $this->mount_form(); //do not remove! sets the form properties
+    }
+
+### update form stub - with route model binding
+
+    public function mount(Model $model)
+    {
+        //Gate::authorize()
+        $this->fill([
+            'formTitle' => //auto populated with config value
+            'action' => 'update', //from the --action option
+            'spaMode' => true,  //config option to set blade layout
+            'showGoBack' => false, //or true
+            //any other properties
+        ]);
+
+        $this->mount_form($model); //do not remove! sets the form properties
+    }
