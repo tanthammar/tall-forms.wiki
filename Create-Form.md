@@ -80,7 +80,7 @@ You can pass anything you want to the mount method but you **always** have to ca
         $this->fill([
             'formTitle' => //auto populated with config value
             'action' => 'create', //from the --action option
-            'spaMode' => true, //config option to set blade layout
+            'spaMode' => true, //set prop $spaLayout to define a blade layout to wrap the form
             'showGoBack' => false, //or true
             //any other properties
 
@@ -97,7 +97,7 @@ You can pass anything you want to the mount method but you **always** have to ca
         $this->fill([
             'formTitle' => //auto populated with config value
             'action' => 'update', //from the --action option
-            'spaMode' => true,  //config option to set blade layout
+            'spaMode' => true,  //set prop $spaLayout to define a blade layout to wrap the form
             'showGoBack' => false, //or true
             //any other properties
         ]);
