@@ -117,22 +117,7 @@ Example:
         return redirect()->route('users.index');
     }
     
-### `mount($model = null)`
 
-This method sets the initial form properties. If you have to override it, be sure to call `$this->setFormProperties()`.
-
-##### `$model`
-
-The model instance passed to the form component.
-
-Example:
-
-    public function mount($model = null)
-    {
-        $this->setFormProperties();
-        
-        // my custom code
-    }
 
 ### `render()`
 
