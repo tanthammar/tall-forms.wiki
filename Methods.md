@@ -4,7 +4,7 @@
 public function mount($model = null, $action = 'update', $showDelete = false): void
 public function beforeFormProperties(): void
 public function setFormProperties(): void
-public function setup(): void
+public function afterFormProperties(): void
 public function render(): Application|Factory|View
 public function formView(): Application|Factory|View
 public function fields(): array
@@ -35,16 +35,11 @@ public function beforeFormProperties()
 }
 ```
 
-### `setup()`
+### `afterFormProperties()`
 Executes after form_data is set. Example:
 ```php
-    public function setup() {
-        Gate::authorize('edit user');
-        $this->fill([
-            'formTitle' => trans('global.edit') . ' ' . trans('user.title_singular'),
-            'action' => 'update', //or create,
-            'showGoBack' => false,
-        ]);
+    public function afterFormProperties() {
+        $this->form_data['someField'] = //change the value of the populated form data
     }
 ```
 
