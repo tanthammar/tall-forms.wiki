@@ -4,12 +4,11 @@
 - Fix for checkboxes, automatically becomes array data
 - **Breaking change:** Deleted mount() from form component
 - **Breaking change:** renamed setup() to afterFormProperties()
-- New LegacyForm trait to cover for breaking changes
-- New Relationship field type support
-- New Custom field type support
-- New custom() field type support
-- Updated make command to support multiple stub files
-- New DefaultMount trait for slim components
+- New **LegacyForm trait** to bridge breaking changes
+- New **Relationship field type**
+- New **Custom field type**
+- Updated `make` command to support **multiple stub files**
+- New **DefaultMount trait** for slim components
 
 
 # Breaking changes
