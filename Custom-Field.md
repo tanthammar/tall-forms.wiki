@@ -1,1 +1,21 @@
-custom
+# `custom()`
+If you want to be in control of how a field is saved add the custom() option to the field
+
+    Field::make('My custom field', 'customname')->input()->custom()->rule('required'),
+
+# custom_fields(array $custom_data)
+You have to add the `custom_fields($custom_data)` method to the form component, to save the data. The data is accessed via the fields `name` property. The field is ignored in the normal save method.
+```php
+public function custom_fields($custom_data)
+    {
+        // get the form field value
+        $custom_name_form_data = data_get($custom_data, 'customname');
+        //save the data
+    }
+```
+
+# `view(string $bladefile)`
+A nice combination is to use the custom property together with a custom view. This way you can make any field you want.
+
+    Field::make('My custom field', 'customname')->input()->custom()->view('path.mybladeview')->rule('required'),
+
