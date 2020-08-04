@@ -10,7 +10,7 @@
   * [Array/Repeater](https://github.com/tanthammar/tall-forms/wiki/Array)
   * [KeyVal](https://github.com/tanthammar/tall-forms/wiki/KeyVal)
   * [Relationships](https://github.com/tanthammar/tall-forms/wiki/Relationships)
-  * [Custom Field](https://github.com/tanthammar/tall-forms/wiki/Custom)
+  * [Custom Field](https://github.com/tanthammar/tall-forms/wiki/Custom-Field)
 * [Field options](https://github.com/tanthammar/tall-forms/wiki/Field-Options)
   * [Field declaration](https://github.com/tanthammar/tall-forms/wiki/Field::make)
   * [Icons](https://github.com/tanthammar/tall-forms/wiki/Icons)
