@@ -40,13 +40,11 @@ use App\User;
 ```
 
 ### Wrap the form with a page design
-Simply setting the property `spaMode` to true will wrap your form with `<x-pages.default />`. Don't forget to create the blade component.
+Simply setting the property `spaMode` to true will wrap your form with `<x-pages.default />`. Don't forget to create the blade component. ("spaMode" property name explained: In the early stages of the Livewire community, Route::livewire was nick-named SPA-routes.)
 ```
 $this->spaMode = true;
 ```
 
-#### ("spaMode" property name explained:)
-In the early stages of the Livewire community, Route::livewire was nick-named SPA-routes.
 
 ### resources/views/components/pages/default.blade.php example
 ```html
