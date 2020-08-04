@@ -65,3 +65,6 @@ You use form components in views just like any other Livewire component:
     @livewire('user-create-form')
 
 Now all you have to do is update your form component class!
+
+# Stubs
+There are two stubs. One for create forms and one for update forms. Make sure to pass the `--action` parameter in the make command.
