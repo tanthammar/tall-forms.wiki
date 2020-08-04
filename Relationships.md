@@ -20,11 +20,13 @@ Add the `relations()` method to your component. The relationship will be passed 
 In this `edit` form example a `Location` can be related to many `Events`.
 
 ## Existing relations
-We will use a **fake model attribute**, `event_ids`, that does not exist as a column in the database. We use the `beforeFormProperties()` method to append the attribute to the model before form_data is set.
+We will use a **fake model attribute**, `event_ids`, that does not exist as a column in the database. We use the `beforeFormProperties()` method to set existing relations as an appended attribute before `form_data` is set.
 
+```php
     public function beforeFormProperties()
     {
         $this->model->event_ids = array_map('strval', optional($this->model->events)->pluck('id')->all());
         return true;
     }
 
+```
