@@ -51,9 +51,9 @@ If a `placeholder()` is specified, it will be displayed to the right of the chec
 
 ### `checkboxes($options = [])`
 
-Sets the field to be multiple `checkbox` elements. **`$options`** = An array of options to use for the checkboxes. Works the same as the `select()` method.
+Sets the field to be multiple `checkbox` elements. **`$options`** = An array of options, **WITH STRING VALUES**, to use for the checkboxes. Works the same as the `select()` method.
 
-Checkboxes fields should have a nullable `text` database column, and be cast to `array` in your model.
+Checkboxes fields should have a nullable `text` or `json` database column, and be cast to `array` in your model.
 
 Example migration:
 
@@ -66,6 +66,13 @@ Example model casting:
 Example field declaration:
 
     Field::make('Features')->checkboxes(['Stereo', 'Bluetooth', 'Navigation'])->rules('required|min:2'),
+
+$options = [] **WITH STRING VALUES**
+If you pass an array with integers, the checkboxes will not work. [See this Laravel Playground example](https://laravelplayground.com/#/snippets/a79f70cc-0c55-4df0-944b-e7465309d52b).
+
+Convert array with integers to string values
+
+    $array_with_strings = array_map('strval', $array_with_integers);
     
 
 
