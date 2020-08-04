@@ -2,7 +2,7 @@
 
 Using the `make` command:
 
-    php artisan make:tall-form UserCreateForm --model=User --path=App
+    php artisan make:tall-form UserCreateForm --model=User --path=App --action=create
 
 That command would create a new form component in `app/Http/Livewire/App` folder.
 
