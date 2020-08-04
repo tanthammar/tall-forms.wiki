@@ -73,7 +73,7 @@ There are two stubs. One for create forms and one for update forms. Make sure to
 When you pass the `--action` parameter in the `make` command as `create` or `update` you get different mount() methods from the stub files.
 You can pass anything you want to the mount method but you **always** have to call the `mount_form()` method
 
-### create form stub
+### create form stub - no $model needed
 
     public function mount()
     {
@@ -88,7 +88,7 @@ You can pass anything you want to the mount method but you **always** have to ca
         $this->mount_form(); //do not remove! sets the form properties
     }
 
-### update form stub - with route model binding
+### update form stub - with route model binding or pass the $model
 
     public function mount(Model $model)
     {
@@ -104,7 +104,7 @@ You can pass anything you want to the mount method but you **always** have to ca
     }
 
 ### DefaultMount trait
-If you want to keep your components slim there is an DefaultMount trait you can use instead of the mount() method
+If you want to keep your components slim there is a `DefaultMount trait` you can use instead of the `mount()` method
 ```php
 use Tanthammar\TallForms\FormComponent;
 use Tanthammar\TallForms\Traits\DefaultMount;
