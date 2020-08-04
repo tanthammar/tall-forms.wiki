@@ -13,7 +13,7 @@ Field::make('Attach to Events', 'event_ids')//make sure that the name doesn't co
     ->rules('nullable|array|exists:events,id'),
 ```
 
-Add the `relations()` method to your component. The relationship will be passed as an array with the same `name` as the field. 
+Add the `relations()` method to your component. The relationship will be passed as an array with the same `name` as the field. The method is executed **after** the model is saved.
 
 ```php
     public function relations($relationship_data)
