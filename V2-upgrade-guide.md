@@ -35,3 +35,68 @@ class SomeForm extends FormComponent
     use LegacyMount;
 ```
 
+# new `DefaultMount` trait
+If you want to fully upgrade but keep your components slim you can use the DefaultMount trait instead. But be aware that it only accepts a `$model` property.
+```php
+use Tanthammar\TallForms\Traits\DefaultMount;
+
+class SomeForm extends FormComponent
+{
+    use DefaultMount;
+```
+The default mount method
+```php
+// observe prevoius properties that are removed
+// mount($model = null, $action = 'update', $showDelete = false)
+public function mount($model = null)
+    {
+        $this->mount_form($model);
+    }
+```
+
+# `setup()` renamed, code moved to `mount()` and multiple `stubs` 
+*The old setup() method is still kept in the form component for legacy support*, but all new components will not have that method and the `stubs` has been modified accordingly.
+
+Old stub:
+```php
+    public function setup() {
+        $this->fill([
+            'formTitle' => FormTitle,
+            'action' => 'Action', //create or update,
+            'model' => null, //must be null in a create form, remove this and pass model to mount in an update form
+            'spaMode' => true, //wrap with x-pages.default
+            'showGoBack' => false, //or true
+        ]);
+    }
+```
+
+New stub - **create** form
+```php
+    public function mount()
+    {
+        //Gate::authorize()
+        $this->fill([
+            'formTitle' => FormTitle,
+            'action' => 'create',
+            'spaMode' => true, //wrap with x-pages.default
+            'showGoBack' => false, //or true
+        ]);
+        $this->mount_form();
+    }
+```
+
+New stub - **update** form. Supports route model binding
+```php
+    public function mount(Model $model)
+    {
+        //Gate::authorize()
+        $this->fill([
+            'formTitle' => config('tall-forms.form-title'),
+            'action' => 'update',
+            'spaMode' => true, //wrap with x-pages.default
+            'showGoBack' => false, //or true
+        ]);
+
+        $this->mount_form($model);
+    }
+```
