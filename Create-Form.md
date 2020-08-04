@@ -90,7 +90,9 @@ You can pass anything you want to the mount method but you **always** have to ca
 
 ### update form stub - with route model binding or pass the $model
 
-    public function mount(Model $model)
+    use App\Models\SomeModel;
+
+    public function mount(SomeModel $model)
     {
         $this->fill([
             'formTitle' => //auto populated with config value
