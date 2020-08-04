@@ -55,7 +55,7 @@ public function mount($model = null)
 ```
 
 # `setup()` renamed, code moved to `mount()` and multiple `stubs` 
-*The old setup() method is still kept in the form component for legacy support*, but all new components will not have that method and the `stubs` has been modified accordingly.
+*The old setup() method is still kept in the form component for legacy support*, but all new components will not have that method and the `stubs` have been modified accordingly.
 
 Old stub:
 ```php
