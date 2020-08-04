@@ -13,7 +13,7 @@ You have to add the `custom_fields($custom_data)` method to the form component, 
 ```php
 public function custom_fields($custom_data)
     {
-        // get the form field value
+        // get the form field value via the fields name property
         $custom_name_form_data = data_get($custom_data, 'customname');
         //save the data
         $this->model-> ...
