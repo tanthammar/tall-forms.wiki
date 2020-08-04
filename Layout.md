@@ -31,17 +31,10 @@ Users/Edit.php
 ```
 use App\User;
 
-//override the tall-form components mount method
-    public function mount(User $user, $action = 'update', $showDelete = false)
+    // the stub file automatically passes the model from the route parameter
+    public function mount(User $user)
     {
-        $this->model = $user;
-        $this->beforeFormProperties();
-        $this->setFormProperties($user);
-        $this->action = $action;
-        $this->showDelete = $showDelete;
-        $this->spaMode = true;
-        $this->setup();
-        $this->previous = \URL::previous();  //used for saveAndGoBack
+        $this->mount_form($user);
     }
 
 ```
