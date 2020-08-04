@@ -1,7 +1,7 @@
 # Form Component Methods
 
 ```js
-public function mount_form($model = null): void
+public function mount_form($model = null): void //must be called mount()
 public function beforeFormProperties(): void
 public function setFormProperties(): void
 public function afterFormProperties(): void
