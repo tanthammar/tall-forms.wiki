@@ -35,7 +35,7 @@ class SomeForm extends FormComponent
     use LegacyMount;
 ```
 
-# new `DefaultMount` trait
+# new `DefaultMount` trait for slim components
 If you want to fully upgrade but keep your components slim you can use the DefaultMount trait instead. But be aware that it only accepts a `$model` property.
 ```php
 use Tanthammar\TallForms\Traits\DefaultMount;
@@ -93,3 +93,6 @@ New stub - **update** form.
         $this->mount_form($model);
     }
 ```
+
+# new `Relationship` and `Custom` field types
+See updated documentation in the wiki
