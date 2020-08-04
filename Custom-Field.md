@@ -16,6 +16,7 @@ public function custom_fields($custom_data)
         // get the form field value
         $custom_name_form_data = data_get($custom_data, 'customname');
         //save the data
+        $this->model-> ...
     }
 ```
 
