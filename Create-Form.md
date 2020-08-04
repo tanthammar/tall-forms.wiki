@@ -92,7 +92,6 @@ You can pass anything you want to the mount method but you **always** have to ca
 
     public function mount(Model $model)
     {
-        //Gate::authorize()
         $this->fill([
             'formTitle' => //auto populated with config value
             'action' => 'update', //from the --action option
@@ -102,4 +101,24 @@ You can pass anything you want to the mount method but you **always** have to ca
         ]);
 
         $this->mount_form($model); //do not remove! sets the form properties
+    }
+
+### DefaultMount trait
+If you want to keep your components slim there is an DefaultMount trait you can use instead of the mount() method
+```php
+use Tanthammar\TallForms\FormComponent;
+use Tanthammar\TallForms\Traits\DefaultMount;
+
+class SomeComponent extends FormComponent
+{
+    use DefaultMount;
+    //...
+}
+```
+
+The default mount method:
+
+    public function mount($model = null)
+    {
+        $this->mount_form($model);
     }
