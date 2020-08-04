@@ -60,13 +60,7 @@ public function mount($model = null)
 Old stub:
 ```php
     public function setup() {
-        $this->fill([
-            'formTitle' => FormTitle,
-            'action' => 'Action', //create or update,
-            'model' => null, //must be null in a create form, remove this and pass model to mount in an update form
-            'spaMode' => true, //wrap with x-pages.default
-            'showGoBack' => false, //or true
-        ]);
+        // form props where set here
     }
 ```
 
@@ -76,24 +70,23 @@ New stub - **create** form
     {
         //Gate::authorize()
         $this->fill([
-            'formTitle' => FormTitle,
+            'formTitle' => config('tall-forms.form-title'), //new config option
             'action' => 'create',
-            'spaMode' => true, //wrap with x-pages.default
+            'spaMode' => true, // config option available for custom blade view
             'showGoBack' => false, //or true
         ]);
         $this->mount_form();
     }
 ```
 
-New stub - **update** form. Supports route model binding
+New stub - **update** form. 
 ```php
-    public function mount(Model $model)
+    public function mount(Model $model) //supports Route::livewire model binding
     {
-        //Gate::authorize()
         $this->fill([
-            'formTitle' => config('tall-forms.form-title'),
+            'formTitle' => config('tall-forms.form-title'), //new config option
             'action' => 'update',
-            'spaMode' => true, //wrap with x-pages.default
+            'spaMode' => true, //config option available for custom blade view
             'showGoBack' => false, //or true
         ]);
 
