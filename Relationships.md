@@ -18,7 +18,7 @@ Add the `relations()` method to your component. The relationship will be passed 
 ```php
     public function relations($relationship_data)
     {
-        // the data will be passed as an array with the same name as the field
+        // the field data is accessed via the fields name property
         $selected_events = data_get($relationship_data, 'event_ids');
         // save the data
         $this->model->...
