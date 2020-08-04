@@ -77,6 +77,14 @@ Sets the field to be a `radio` element. **`$options`** = An array of options to 
 
     Field::make('Fuel Type')->radio(['Gas', 'Diesel', 'Electric'])->default('Diesel'),
 
+### `relation()`
+
+[See Relationships page](https://github.com/tanthammar/tall-forms/wiki/Relationships)
+
+
+### `custom()`
+
+[See Custom Field page](https://github.com/tanthammar/tall-forms/wiki/Custom-Field)
 
 
 # Important for date inputs
