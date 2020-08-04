@@ -3,7 +3,7 @@
 Just add `->relation()` to any field and handle the data in the `relations()` function. Instead of writing default methods to support all Laravel relationships the relations() method gives you total freedom on how you want to manipulate the data before it is being saved. This way you can define any type of relationship you want. 
 
 # You are responsible for saving the data
-The relationship fields are ignored in the default save method. If you do not handle it with the `relations()` method it will be as it did not exist in the form at all. The method is executed **after** the model is saved.
+The relationship fields are ignored in the default save method. If you do not handle it with the `relations()` method it will be as if it didn't exist in the form at all. The method is executed **after** the model is saved.
 
 
 Define the field
