@@ -27,6 +27,7 @@ The easy way to upgrade to v2, is to use the new `LegacyMount` trait in existing
 1. search for `extends FormComponent` to find your forms
 2. add the trait and all will work as it did before
 ```php
+use Tanthammar\TallForms\FormComponent;
 use Tanthammar\TallForms\Traits\LegacyMount;
 
 class SomeForm extends FormComponent
