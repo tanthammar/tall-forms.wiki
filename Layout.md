@@ -23,12 +23,12 @@ Doing so, you can skip the step to create a laravel blade view. **No render meth
   - see at the bottom of this page, `$spaLayout` property
 
 routes/web.php
-```
+```php
 Route::livewire('/users/edit/{$user}', 'users.edit');
 ```
 
 Users/Edit.php
-```
+```php
 use App\User;
 
     // the stub file automatically passes the model from the route parameter
@@ -41,7 +41,7 @@ use App\User;
 
 ### Wrap the form with a page design
 Simply setting the property `spaMode` to true will wrap your form with `<x-pages.default />`. Don't forget to create the blade component. ("spaMode" property name explained: In the early stages of the Livewire community, Route::livewire was nick-named SPA-routes.)
-```
+```php
 $this->spaMode = true;
 ```
 
