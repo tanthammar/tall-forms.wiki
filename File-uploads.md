@@ -1,6 +1,13 @@
 #### Note
 The current version of the package does not use the native Livewire file upload, it did not exist when this package was developed. **It will soon be added**
 
+### Preparations
+Define your paths in the config file
+```
+'storage_disk' => env('FORM_STORAGE_DISK', 'public'),
+'storage_path' => env('FORM_STORAGE_PATH', 'uploads'),
+```
+
 ### `file()`
 
 Sets the field to be a `file` input element.
