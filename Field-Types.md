@@ -5,6 +5,15 @@ Sets the field to be an `input` element. Defaults to `text`. **`$type`** = Any [
     Field::make(trans('fields.title'), 'title')->input(),
     Field::make('Email')->input('email'),
 
+### `input('text')`
+
+You can add a hidden field to your form. Tip: Combine it with a `default()` value and `autocomplete()` to avoid problems. It will be added as a standard text input with the type hidden. 
+
+This is the contents of the blade template for a hidden input:
+
+```html
+<input wire:model="{{ $field->key }}" name="{{ $field->key }}" type="hidden" :autocomplete="$field->autocomplete" />
+```
 
 ### `textarea($rows = 2)`
 
