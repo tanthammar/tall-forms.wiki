@@ -31,5 +31,26 @@ You can allow multiple file selections using the `multiple()` method:
 
     Field::make('Photos')->file()->multiple(),
 
+# File icons
+Define the path to your icons in the config file.
+```
+'file-icon' => 'light/' //used as light/{$mime_type}
+```
+
+You need icons with the following names:
+- file-image
+- file-audio
+- file-video
+- file-pdf
+- file-word
+- file-excel
+- file-powerpoint
+- file-alt
+- file-code
+- file-archive
+- file
+
+
+
 # Route `tall-forms.file-upload`
 Please observe that this package registers a route named `tall-forms.file-upload` with the url `/tall-forms/file-upload`. 
