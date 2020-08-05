@@ -4,10 +4,12 @@
 - Publish the config file and set the path and name for the array field icons (used with Blade UI package).[see config](https://github.com/tanthammar/tall-forms/wiki/Config)
 
 # Field icons
-The `input` field has an icon option. The icon is placed before the prefix (applied with the `prefix($string)` method). Pass the path to the svg file.
+The `input` field has an icon option. Pass the `path` to the svg file. In the form layout, the icon will be placed before the prefix, if using both options. 
+
+Example
 
 ```php
-   Field::make('Email')->type('email')->icon('light/email')
+Field::make('Url')->input('url')->rules('required')->icon('light/globe')->prefix('https://'),
 ```
 
 # File upload icons
@@ -18,8 +20,3 @@ The `input` field has an icon option. The icon is placed before the prefix (appl
 - [Blade UI kit - blade-icons](https://github.com/blade-ui-kit/blade-icons). Follow the package installation instructions.
  - **Alternative**: publish the package views and find/replace `@svg()` tag in the source code. 
 
-
-Example
-```php
-Field::make('Url')->input('url')->rules('required')->icon('light/globe')->prefix('https://'),
-```
