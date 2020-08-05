@@ -5,7 +5,7 @@ Sets the field to be an `input` element. Defaults to `text`. **`$type`** = Any [
     Field::make(trans('fields.title'), 'title')->input(),
     Field::make('Email')->input('email'),
 
-### `input('text')`
+### `input('hidden')`
 
 You can add a hidden field to your form. Tip: Combine it with a `default()` value and `autocomplete()` to avoid problems. It will be added as a standard text input with the type hidden. 
 
