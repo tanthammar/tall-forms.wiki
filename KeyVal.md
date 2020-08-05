@@ -4,7 +4,7 @@ Used for flat `key => value` paired fields. Usually saved as a `json` db column 
 **Do not forget to ``$cast`` the field to array on the model.**
 
 `KeyValField`s are slightly different than `Field`s. They should only be declared within the field `keyval()` method.
-They have most of the same methods available, except for the `file()` and `array()` methods.
+They have most of the same methods available, except for `file()`, `array()` or `keyval()`.
 They also have a `colspan()` method.
 
 ### `make($name)`
