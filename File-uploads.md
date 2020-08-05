@@ -50,7 +50,8 @@ You need icons with the following names:
 - file-archive
 - file
 
-
+### Fontawesome
+The default naming of the files are the same as fontawesome svg files naming. 
 
 # Route `tall-forms.file-upload`
 Please observe that this package registers a route named `tall-forms.file-upload` with the url `/tall-forms/file-upload`. 
