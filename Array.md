@@ -1,7 +1,7 @@
 # Array Field Declaration (Repeater)
 
 `ArrayField`s are slightly different than `Field`s. They should only be declared within the field `array()` method.
-They have most of the same methods available, except for the `file()`, `array()` or `keyval()` types.
+They have most of the same methods available, except for `file()`, `array()` or `keyval()`.
 They also have a `colspan()` method unavailable to `Field`s.
 
 ### `make($name)`
