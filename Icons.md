@@ -6,7 +6,9 @@
 # Field icons
 The `input` field has an icon option. The icon is placed before the prefix (applied with the `prefix($string)` method). Pass the path to the svg file.
 
+```php
    Field::make('Email')->type('email')->icon('light/email')
+```
 
 # File upload icons
 [See the file upload page](https://github.com/tanthammar/tall-forms/wiki/File-uploads)
