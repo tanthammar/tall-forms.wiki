@@ -6,6 +6,9 @@
 # Field icons
 The `input` field has an icon option. The icon is placed before the prefix (applied with the `prefix($string)` method).
 
+# File upload icons
+See the file upload page
+
 Pass the path to the svg file.
 
 # Requirements
