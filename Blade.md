@@ -4,6 +4,7 @@ This package includes some tall-stack form components that you can use anywhere 
 Registered blade components in the packages service provider.
 ```php
 Blade::component('tall-forms::components.button', 'button');
+Blade::component('tall-forms::components.spinners.button', 'tall-spinner');
 Blade::component('tall-forms::components.input', 'tall-input');
 Blade::component('tall-forms::components.checkbox', 'tall-checkbox');
 Blade::component('tall-forms::components.radio', 'tall-radio');
