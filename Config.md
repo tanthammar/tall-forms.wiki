@@ -14,6 +14,7 @@ Publishing the config file:
 config/tall-forms.php
 ```php
 return [
+    //note that the word dummymodel is auto replaced with the model value in the make command
     'form-title' => "trans('global.create').' '.trans('crud.dummymodel.title_singular')",
 
 
