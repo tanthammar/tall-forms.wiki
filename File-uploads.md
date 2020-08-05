@@ -23,3 +23,6 @@ Example field declaration:
 You can allow multiple file selections using the `multiple()` method:
 
     Field::make('Photos')->file()->multiple(),
+
+# Route
+Please observe that the component registers a route named `tall-forms.file-upload` with the url `/tall-forms/file-upload`. 
