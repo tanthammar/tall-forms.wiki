@@ -6,6 +6,7 @@
 * [Layout](https://github.com/tanthammar/tall-forms/wiki/Layout)
 * [Styling](https://github.com/tanthammar/tall-forms/wiki/Styling)
 * [Field types](https://github.com/tanthammar/tall-forms/wiki/Field-Types)
+  * [Range Slider](https://github.com/tanthammar/tall-forms/wiki/Range)
   * [File uploads](https://github.com/tanthammar/tall-forms/wiki/File-uploads)
   * [Array/Repeater](https://github.com/tanthammar/tall-forms/wiki/Array)
   * [KeyVal](https://github.com/tanthammar/tall-forms/wiki/KeyVal)
