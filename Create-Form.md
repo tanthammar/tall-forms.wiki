@@ -60,9 +60,9 @@ You don't have to use the `render()` method in your form component or worry abou
 
 # Using Form Components
 
-You use form components in views just like any other Livewire component:
+You use form components in views just like any other Livewire component. Don't forget to prefix the component name with the `--path` you defined in the artisan `make:tall-form` command. The default `path` is `App/Http/Livewire/Forms`, wich would make the include syntax like this:
 
-    @livewire('user-create-form')
+    @livewire('forms.user-create-form')
 
 Now all you have to do is update your form component class!
 
