@@ -77,7 +77,45 @@ app.scss
 }
 @tailwind utilities;
 ```
-### Add the `svg-icon` class to `config/blade-icons.php`
+
+### Optional css: 
+Here are some additional classes I find improves the styling. Add them to `app.scss` 
+```css
+input, select, textarea, button, div, a {
+    &:focus, &:active, &:hover {
+        outline: none;
+    }
+}
+input.error {
+  @apply border-red-300 text-red-900;
+}
+.form-label {
+  @apply block text-sm font-medium leading-5 text-gray-500;
+}
+input.error:focus {
+  @apply border-red-300 shadow-outline-red;
+}
+
+p.error {
+  @apply text-sm leading-4 text-aurora-red;
+}
+p.help {
+  @apply text-xs leading-4 text-gray-500;
+}
 ```
-'class' => 'svg-icon',
+
+### Add the default `svg-icon` class to `config/blade-icons.php`
+```
+    /*
+    |--------------------------------------------------------------------------
+    | Default Class
+    |--------------------------------------------------------------------------
+    */
+
+    'class' => 'svg-icon',
+```
+
+### Compile css
+```
+npm run dev
 ```
