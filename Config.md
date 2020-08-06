@@ -17,6 +17,9 @@ return [
     //note that the word dummymodel is auto replaced with the lower case value of --model option in the make command
     'form-title' => "trans('global.create').' '.trans('crud.dummymodel.title_singular')",
 
+    //A Laravel 7 blade component to wrap your form if $spaMode = true, see documentation
+    'spa-layout' => 'tall-forms::spa-layout',
+
 
     //form buttons translations
     'saved' => 'global.saved',
@@ -32,6 +35,13 @@ return [
     'info' => 'bg-blue-500',
     'warning' => 'bg-orange-500',
     'default' => 'bg-teal-500',
+
+    //text colors
+    'text-positive' => 'text-aurora-green',
+    'text-negative' => 'text-aurora-red',
+    'text-info' => 'text-frost-dimmed',
+    'text-warning' => 'text-orange-800',
+    'text-primary' => 'text-teal-800',
 
 
     //button component classes
@@ -52,7 +62,7 @@ return [
     'arrow-down-icon' => 'light/arrow-down',
     'trash-icon' => 'light/trash-alt',
     'plus-icon' => 'light/plus-circle',
-    'file-icon' => 'light/' //used as light/{$mime_type}
+    'file-icon' => 'light/' //used as @svg('light/{$mime_type}', 'classes')
 ];
 
 ```
