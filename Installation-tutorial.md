@@ -241,4 +241,25 @@ If you added the Nordtheme colors don't forget to compile your css
 ```
 npm run dev
 ```
+# Define your `$spaLayout` for `$spaMode`
+If you are going to use `Route::livewire()` with model binding and/or `spaMode` you have to create some blade files.
 
+### 1.`resources/views/layouts/app.blade.php` for Route:livewire
+`Route::livewire()` expects an `app.blade.php` file in your layouts directory with `@yield('content'). (You can pass another layout see the Livewire main docs)
+For this tutorial you already got a `base.blade.php` and a `app.blade.php` installed via the tall-stack preset package. Let's use them.
+
+**Add stack scripts** to `base.blade.php`
+```html
+    <body>
+        @yield('body')
+
+        <script src="{{ url(mix('js/app.js')) }}"></script>
+        @livewireScripts
+        @stack('scripts') //add this line
+    </body>
+```
+
+### 2. Create a default page layout
+
+- $spaLayout = **`resources/views/components/pages/default.blade.php`**
+- This is your page design file. It will be used to wrap your forms
