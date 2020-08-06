@@ -93,7 +93,7 @@ input.error {
   @apply block text-sm font-medium leading-5 text-gray-500;
 }
 input.error:focus {
-  @apply border-red-300 shadow-outline-red;
+  @apply border-red-300 shadow-outline-red; //this only works with tailwindUI, remove shadow-outline-red if you get compilation errors
 }
 
 p.error {
@@ -209,4 +209,7 @@ If you like to install and use them add the following to your app.scss
                     green: '#A3BE8C',
                     pink: '#B48EAD',
                 },
+```
+### If you do not want to use the Nordtheme
+Change these presets in the config file
 ```
