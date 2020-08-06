@@ -316,3 +316,52 @@ Here is an example of a very, very simple page layout:
 </div>
 
 ``` 
+
+# Make a testform
+### add a livewire route
+```php
+Route::livewire('/create/user', 'forms.create-user')->name('create-user');
+```
+Make command in terminal
+```
+php artisan make:tall-form createUser --model=User --action=create --modelspath
+```
+Edit `App\Http\Livewire\Forms\CreateUser`
+```php
+class createUser extends FormComponent
+{
+    public function mount()
+    {
+        //Gate::authorize()
+        $this->fill([
+            'formTitle' => 'Create User',
+            'action' => 'create',
+            'spaMode' => true, //wrap with x-pages.default or set prop $spaLayout to define a blade layout to wrap the form
+            'showGoBack' => false, //or true
+        ]);
+        $this->mount_form();
+    }
+
+
+    public function create($form_data)
+    {
+        User::create($form_data);
+    }
+
+    public function fields()
+    {
+        return [
+            Field::make('Name')->input()->rules('required'),
+        ];
+    }
+}
+```
+
+# Open the form in your browser
+Go to `http://yourtestproject.test/create/user` and you should see your form :)
+
+If you made it all the way through this tutorial, please star this repo and promote it in social media. 
+Please contribute with feature ideas, bug reports and pull requests!
+
+Cheers
+// Tina
