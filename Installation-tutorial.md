@@ -129,3 +129,14 @@ npm run dev
 Create the default svg icons needed for this package
 
 `resources/svg/'
+- file-image
+- file-audio
+- file-video
+- file-pdf
+- file-word
+- file-excel
+- file-powerpoint
+- file-alt
+- file-code
+- file-archive
+- file
