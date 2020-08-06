@@ -151,5 +151,13 @@ If you are using **fontawesome** you will the names of the svg file are named ex
 ALWAYS add a width and height class. The default svg-icon class we just created does not cover sizing.
 Example: 
 ```blade
-@svg('light/arrow-up', 'h-4 w-4')
+@svg('arrow-up', 'h-4 w-4')
+```
+
+### Icon path
+In my project I use fontawesome pro and I like the `light` icons. To make it easy to read the code I keep the fontawesome folder structure, so I created a `light` folder in `resources/svg` where I copied all icons for this package. All example code in this wiki and in the config file are therefore based on this setup. You will have to update the config file if you want another folder structure.
+
+With my setup I would include the arrow-up icon like this.
+```blade
+@svg('arrow-up', 'h-4 w-4')
 ```
