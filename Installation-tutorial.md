@@ -178,13 +178,13 @@ They use colors from the Nord theme. These colors **does not exist in Tailwind C
 If you like to install and use them add the following to your app.scss
 
 ```js
-// add this in theme.extend after fontFamily
-//    theme: {
-//        extend: {
-//            fontFamily: {
-//                sans: ['Inter var', ...defaultTheme.fontFamily.sans],
-//            },
-              colors: {
+// module.exports = {
+//     theme: {
+//         extend: {
+//             fontFamily: {
+//                 sans: ['Inter var', ...defaultTheme.fontFamily.sans],
+//             },
+            colors: {
                 night: {
                     darkest: '#2E3440',
                     dark: '#3B4252',
@@ -209,7 +209,16 @@ If you like to install and use them add the following to your app.scss
                     green: '#A3BE8C',
                     pink: '#B48EAD',
                 },
+            },
+        },
 ```
 ### If you do not want to use the Nordtheme
 Change these presets in the config file
+```
+    //button component classes
+    'button-info' => 'text-white bg-frost-dimmed hover:bg-frost-blue focus:border-blue-700 focus:shadow-outline-blue active:bg-frost-dimmed',
+    'button-positive' => 'text-white bg-aurora-green hover:bg-green-500 focus:border-green-600 focus:shadow-outline-green active:bg-aurora-green',
+    'button-negative' => 'text-red-100 bg-aurora-red hover:bg-red-500 focus:border-red-600 focus:shadow-outline-red active:bg-aurora-red',
+    'button-warning' => 'text-orange-100 bg-aurora-orange hover:bg-orange-600 focus:border-orange-700 focus:shadow-outline-orange active:bg-orange-700',
+    'button-primary' => 'text-blue-100 bg-night-lighter hover:bg-night-dark focus:border-night-light focus:shadow-outline-blue active:bg-night-dark',
 ```
