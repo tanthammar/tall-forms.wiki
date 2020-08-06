@@ -295,10 +295,8 @@ Here is an example of a very, very simple page layout:
 <div class="parent grid">
     <header class="bg-red-100 p-8"><h1>{{ $title ?? 'Form without title' }}</h1></header>
     <div class="left-sidebar p-8 bg-blue-100">Left Sidebar</div>
-    <main class="bg-orange-100">
-        <div class="w-full mt-4 px-0 sm:px-6 lg:px-8">
+    <main class="my-8 bg-orange-100 w-full">
             {{ $slot }}
-        </div>
     </main>
     <div class="right-sidebar p-8 bg-yellow-100">Right Sidebar</div>
     <footer class="bg-orange-200 p-8 text-center">Footer — Tall-forms 2020</footer>
