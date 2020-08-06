@@ -19,10 +19,23 @@
     npm install
     npm run dev
 
+# (optional)Delete the tall-stack presets
+You can remove the tall-stack preset package after you completed the installation.
+```
+composer remove livewire/livewire laravel-frontend-presets/tall
+```
+
 # Migrate
 ````
 php artisan migrate
 ````
+
+# Install @pushonce
+This package requires a blade @pushonce directive. You can create your own or install this package. Apart from @pushonce it comes with many useful blade directives [link to package](composer require appstract/laravel-blade-directives)
+
+``` 
+composer require appstract/laravel-blade-directives
+```
 
 # Install Tailwind
 ### Tailwind UI licence - [follow these instructions ->](https://tailwindui.com/documentation)
