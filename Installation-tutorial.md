@@ -146,3 +146,10 @@ If you are using **fontawesome** you will the names of the svg file are named ex
 - arrow-down
 - trash-alt
 - plus-circle
+
+### Tip when using blade icons
+ALWAYS add a width and height class. The default svg-icon class we just created does not cover sizing.
+Example: 
+```blade
+@svg('light/arrow-up', 'h-4 w-4')
+```
