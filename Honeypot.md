@@ -10,7 +10,7 @@ Field::make('Honeypot', 'street') //name the field to something that a boot has 
     ->input('hidden')
     ->autocomplete('srteet') //deliberately misspelled autocomplete to avoid browser autofilling value in the honeypot
     ->custom() //just add custom to ignore this field when saving the model
-    ->class('nosy') //see the installatin tutorial
+    ->class('nosy') //see the installation tutorial
     ->default('hidden value')
     ->rules('regex:/^$/i'), //the honeypot should be empty
 ```
