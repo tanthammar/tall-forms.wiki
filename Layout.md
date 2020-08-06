@@ -64,10 +64,9 @@ $this->spaMode = true;
 # `$spaLayout` Form component property
 **If you do not want to create/use the default blade component `<x-pages.default>`** You can create your own layout to use as a wrapper around the form component and set it as the `spaLayout` property. You can also publish the package views and customize to your liking.
 
-Default property setting:
-
+Default property setting in `config/tall-forms`:
 ```php
-   $spaLayout = 'tall-forms::spa-layout'
+'spa-layout' => 'tall-forms::spa-layout',
 ```
 
 Default spa-layout.blade.php content:
@@ -79,7 +78,7 @@ Default spa-layout.blade.php content:
 </x-pages.default>
 ```
 
-Set another view
+Temporary override the view
 ```php
 public function setup() {
     $this->fill([
