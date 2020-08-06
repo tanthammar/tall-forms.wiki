@@ -125,6 +125,55 @@ npm run dev
     'class' => 'svg-icon',
 ```
 
+
+
+# Blade icons
+Create the default svg icons needed for this package
+
+If you are using **fontawesome** you will the names of the svg file are named exactly like this, so you can copy them directly from the regular, solid or light folder (if you have fontawesome pro)
+
+`resources/svg/'
+- file-image
+- file-audio
+- file-video
+- file-pdf
+- file-word
+- file-excel
+- file-powerpoint
+- file-alt
+- file-code
+- file-archive
+- file
+- arrow-up
+- arrow-down
+- trash-alt
+- plus-circle
+
+### Tip when using blade icons
+ALWAYS add a width and height class. The default svg-icon class we just created does not cover sizing.
+Example: 
+```blade
+@svg('arrow-up', 'h-4 w-4')
+```
+
+### Icon path
+In my project I use fontawesome pro and I like the `light` icons. To make it easy to read the code I keep the fontawesome folder structure, so I created a `light` folder in `resources/svg` where I copied all icons for this package. All example code in this wiki and in the config file are therefore based on this setup. You will have to update the config file if you want another folder structure.
+
+With my setup I would include the arrow-up icon like this.
+```blade
+@svg('light/arrow-up', 'h-4 w-4')
+```
+
+Config options related to icon paths:
+```
+    //icons
+    'arrow-up-icon' => 'light/arrow-up', //used as @svg('light/arrow-up', 'classes')
+    'arrow-down-icon' => 'light/arrow-down',
+    'trash-icon' => 'light/trash-alt',
+    'plus-icon' => 'light/plus-circle',
+    'file-icon' => 'light/file-' //used as light/file-{$value['mime_type']}
+```
+
 # Install this package
 ```
 composer require tanthammar/tall-forms
@@ -192,52 +241,4 @@ If you added the Nordtheme colors don't forget to compile your css
 ```
 npm run dev
 ```
-
-# Blade icons
-Create the default svg icons needed for this package
-
-If you are using **fontawesome** you will the names of the svg file are named exactly like this, so you can copy them directly from the regular, solid or light folder (if you have fontawesome pro)
-
-`resources/svg/'
-- file-image
-- file-audio
-- file-video
-- file-pdf
-- file-word
-- file-excel
-- file-powerpoint
-- file-alt
-- file-code
-- file-archive
-- file
-- arrow-up
-- arrow-down
-- trash-alt
-- plus-circle
-
-### Tip when using blade icons
-ALWAYS add a width and height class. The default svg-icon class we just created does not cover sizing.
-Example: 
-```blade
-@svg('arrow-up', 'h-4 w-4')
-```
-
-### Icon path
-In my project I use fontawesome pro and I like the `light` icons. To make it easy to read the code I keep the fontawesome folder structure, so I created a `light` folder in `resources/svg` where I copied all icons for this package. All example code in this wiki and in the config file are therefore based on this setup. You will have to update the config file if you want another folder structure.
-
-With my setup I would include the arrow-up icon like this.
-```blade
-@svg('light/arrow-up', 'h-4 w-4')
-```
-
-Config options related to icon paths:
-```
-    //icons
-    'arrow-up-icon' => 'light/arrow-up', //used as @svg('light/arrow-up', 'classes')
-    'arrow-down-icon' => 'light/arrow-down',
-    'trash-icon' => 'light/trash-alt',
-    'plus-icon' => 'light/plus-circle',
-    'file-icon' => 'light/file-' //used as light/file-{$value['mime_type']}
-```
-
 
