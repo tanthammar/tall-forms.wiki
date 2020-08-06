@@ -245,10 +245,20 @@ npm run dev
 If you are going to use `Route::livewire()` with model binding and/or `spaMode` you have to create some blade files.
 
 ### 1.`resources/views/layouts/app.blade.php` for Route:livewire
-`Route::livewire()` expects an `app.blade.php` file in your layouts directory with `@yield('content'). (You can pass another layout see the Livewire main docs)
-For this tutorial you already got a `base.blade.php` and a `app.blade.php` installed via the tall-stack preset package. Let's use them.
+`Route::livewire()` expects an `app.blade.php` file in your layouts directory with `@yield('content')`. _(You can pass another layout see the Livewire main docs)_ 
+For this tutorial you already got a `base.blade.php` and a `app.blade.php` installed via the tall-stack preset package. Let's use them.**
 
-**Add stack scripts** to `base.blade.php`
+**Add styles to the head** to `base.blade.php`
+```html
+<head>
+...
+@livewireStyles
+@yield('styles') //place this after livewireStyles
+...
+</head>
+```
+
+**Add scripts** to `base.blade.php`
 ```html
     <body>
         @yield('body')
@@ -261,5 +271,36 @@ For this tutorial you already got a `base.blade.php` and a `app.blade.php` insta
 
 ### 2. Create a default page layout
 
-- $spaLayout = **`resources/views/components/pages/default.blade.php`**
-- This is your page design file. It will be used to wrap your forms
+$spaLayout = **`resources/views/components/pages/default.blade.php`**
+
+This is your page design file. It will be used to wrap your forms. You will want to add:
+- slot for the $formTitle
+- default slot, where your form will be rendered
+
+Here is an example of a very, very simple page layout:
+
+`resources/views/components/pages/default.blade.php`
+```html
+@push('styles')
+    <style>
+        .parent { height: 100vh; grid-template: auto 1fr auto / auto 1fr auto }
+        header { grid-column: 1 / 4; }
+        .left-sidebar { grid-column: 1 / 2; }
+        main { grid-column: 2 / 3; }
+        .right-sidebar { grid-column: 3 / 4; }
+        footer { grid-column: 1 / 4; }
+    </style>
+@endpush
+
+<div class="parent grid">
+    <header class="bg-red-100 p-8"><h1>{{ $title ?? 'Form without title' }}</h1></header>
+    <div class="left-sidebar p-8 bg-blue-100">Left Sidebar</div>
+    <main class="bg-orange-100">
+        <div class="w-full mt-4 px-0 sm:px-6 lg:px-8">
+            {{ $slot }}
+        </div>
+    </main>
+    <div class="right-sidebar p-8 bg-yellow-100">Right Sidebar</div>
+    <footer class="bg-orange-200 p-8 text-center">Footer — Tall-forms 2020</footer>
+</div>
+``` 
