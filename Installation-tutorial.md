@@ -159,5 +159,5 @@ In my project I use fontawesome pro and I like the `light` icons. To make it eas
 
 With my setup I would include the arrow-up icon like this.
 ```blade
-@svg('arrow-up', 'h-4 w-4')
+@svg('light/arrow-up', 'h-4 w-4')
 ```
