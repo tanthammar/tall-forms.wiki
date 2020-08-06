@@ -97,11 +97,21 @@ input.error:focus {
 }
 
 p.error {
-  @apply text-sm leading-4 text-aurora-red;
+  @apply text-sm leading-4 text-red-600;
 }
 p.help {
   @apply text-xs leading-4 text-gray-500;
 }
+/* honeypot field class */
+.nosy {
+  position: absolute;
+  opacity: 0;
+}
+```
+
+### Compile css
+```
+npm run dev
 ```
 
 ### Add the default `svg-icon` class to `config/blade-icons.php`
@@ -115,7 +125,7 @@ p.help {
     'class' => 'svg-icon',
 ```
 
-### Compile css
-```
-npm run dev
-```
+# Blade icons
+Create the default svg icons needed for this package
+
+`resources/svg/'
