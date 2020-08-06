@@ -9,6 +9,7 @@ public function render(): Application|Factory|View
 public function formView(): Application|Factory|View
 public function fields(): array
 public function updated($field): void
+public function fields_updated($field): void //see validation page
 public function submit(): void
 public function success(): void
 public function create($form_data): void
@@ -73,6 +74,11 @@ Example:
         return ['confirmed', new MyCustomRule];
     }
     
+
+### `fields_updated($field)`
+[See Validation](https://github.com/tanthammar/tall-forms/wiki/Validation#fields_updatedfield)
+
+
 ### `success()`
 
 This method defines what actions should take place when the form is successfully submitted and validation has passed.
