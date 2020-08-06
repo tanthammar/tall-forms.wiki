@@ -266,7 +266,7 @@ For this tutorial you already got a `base.blade.php` and a `app.blade.php` insta
 <head>
 ...
 @livewireStyles
-@yield('styles') //place this after livewireStyles
+@stack('styles') //place this after livewireStyles
 ...
 </head>
 ```
@@ -306,12 +306,13 @@ Here is an example of a very, very simple page layout:
 @endpush
 
 <div class="parent grid">
-    <header class="bg-red-100 p-8"><h1>{{ $title ?? 'Form without title' }}</h1></header>
-    <div class="left-sidebar p-8 bg-blue-100">Left Sidebar</div>
-    <main class="my-8 bg-orange-100 w-full">
+    <header class="bg-white border-b-2 p-8"><h1>{{ $title ?? 'Form without title' }}</h1></header>
+    <div class="left-sidebar p-8 bg-indigo-800 text-white border-r-2">Left Sidebar</div>
+    <main class="p-8 bg-gray-100 w-full">
             {{ $slot }}
     </main>
-    <div class="right-sidebar p-8 bg-yellow-100">Right Sidebar</div>
-    <footer class="bg-orange-200 p-8 text-center">Footer — Tall-forms 2020</footer>
+    <div class="right-sidebar p-8 bg-indigo-800 text-white border-l-2">Right Sidebar</div>
+    <footer class="bg-white p-8 text-center border-t-2">Footer — Tall-forms 2020</footer>
 </div>
+
 ``` 
