@@ -54,6 +54,10 @@ Sets the icon displayed in front of the field, with a gray background. **`$icon`
 
     Field::make('Url')->input('url')->icon('light/globe'),
 
+### `step(float)`, `min(float)`, `max(float)`
+Available for inputs of type number, range, date, datetime-local, month, time, week
+**See the documentation for Range slider**
+
 
 ### `view($view)`
 
