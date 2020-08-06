@@ -363,5 +363,4 @@ Go to `http://yourtestproject.test/create/user` and you should see your form :)
 If you made it all the way through this tutorial, please star this repo and promote it in social media. 
 Please contribute with feature ideas, bug reports and pull requests!
 
-Cheers
-// Tina
+Happy coding // Tina (Stockholm/Sweden)
