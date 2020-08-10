@@ -143,9 +143,9 @@ npm run dev
 # Blade icons
 Create the default svg icons needed for this package
 
-If you are using **fontawesome** you will the names of the svg file are named exactly like this, so you can copy them directly from the regular, solid or light folder (if you have fontawesome pro)
+If you are using **fontawesome** you will fiende that the names of the svg files are named exactly as below, so you can copy them directly from the regular, solid or light folder (if you are using fontawesome pro)
 
-`resources/svg/'
+`resources/svg/`
 - file-image
 - file-audio
 - file-video
