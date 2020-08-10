@@ -7,7 +7,7 @@
 
 
 # Install TALL-stack
-    composer require livewire/livewire laravel-frontend-presets/tall
+    composer require laravel-frontend-presets/tall
 
 ### with Auth
     php artisan ui tall --auth
