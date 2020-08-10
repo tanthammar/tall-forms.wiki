@@ -2,11 +2,12 @@
 
 Publishing files is optional.
 
-Publishing the form view files:
+**(Recommended)** Publishing the form view files:
 
     php artisan vendor:publish --tag=form-views
 
-Publishing the config file:
+**(NOT recommended)** Publishing the config file:
+If you publish the views you are on your own and it will be hard to maintain the views to match this package frequent updates. Each field has a lot of styling options that hopefully covers your needs, if not - please post a feature request or PR.
 
     php artisan vendor:publish --tag=form-config
 
