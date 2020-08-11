@@ -313,6 +313,9 @@ Here is an example of a very, very simple page layout:
     </main>
     <div class="right-sidebar p-8 bg-indigo-800 text-white border-l-2">Right Sidebar</div>
     <footer class="bg-white p-8 text-center border-t-2">Footer — Tall-forms 2020</footer>
+
+    {{-- if you want to use this package notification component --}}
+    <x-tall-notification />
 </div>
 
 ``` 
