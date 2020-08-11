@@ -58,11 +58,11 @@ module.exports = {
 ```
 3. Add this for purge css to `tailwind.config.js`
 This is a slightly extended version of the default purge-css settings. It covers the col-span field option in this package.
-```
-            options: {
-                defaultExtractor: (content) => content.match(/[^<>"'`\s]*[^<>"'`\s:]/g) || [],
-                whitelistPatterns: [/-active$/, /-enter$/, /-leave-to$/, /show$/, /^sm:col-span-/],
-            },
+```js
+options: {
+    defaultExtractor: (content) => content.match(/[^<>"'`\s]*[^<>"'`\s:]/g) || [],
+    whitelistPatterns: [/-active$/, /-enter$/, /-leave-to$/, /show$/, /^sm:col-span-/],
+},
 ```
 
 # Install BladeUI icons
