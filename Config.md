@@ -2,15 +2,10 @@
 
 Publishing files is optional.
 
-### Publishing the form view files **(Recommended)**:
-
-    php artisan vendor:publish --tag=form-views
-
-### Publishing the config file **(NOT recommended)**:
-
-If you publish the views you are on your own and it will be hard to maintain the views to match this package frequent updates. Each field has a lot of styling options that hopefully covers your needs, if not - please post a feature request or PR. If you decide to publish the views it would be a good idea to watch this package for changes.
-
-    php artisan vendor:publish --tag=form-config
+### Publishing the config file **(Recommended)**:
+```
+php artisan vendor:publish --tag=form-config
+```
 
 
 config/tall-forms.php
@@ -72,3 +67,12 @@ return [
 ];
 
 ```
+
+
+### Publishing the form view files **(NOT Recommended)**:
+If you publish the views you are on your own and it will be hard to maintain the views to match this package frequent updates. Each field has a lot of styling options that hopefully covers your needs, if not - please post a feature request or PR. If you decide to publish the views it would be a good idea to watch this package for changes.
+
+```
+php artisan vendor:publish --tag=form-views
+```
+
