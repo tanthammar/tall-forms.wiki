@@ -34,7 +34,7 @@ Example BelongsTo, no->relation() needed.
 $this->belongsToOptions = //some query->toArray();
 
 //in the fields() method
-return Field::make('Belongs To', 'some_model_id')
+Field::make('Belongs To', 'some_model_id')
   ->select($this->belongsToOptions)
   ->rules([
    'required',
