@@ -25,6 +25,25 @@ Add the `relations()` method to your component. The relationship will be passed 
     }
 ```
 
+# Note: `BelongsTo` relationship
+You usually **don't have to use the `relation()` option** for a  BelongsTo relationship because you can use a simple `select` field. 
+
+Example BelongsTo, no->relation() needed.
+```php
+//Populate a property in the components mount() method to setup the options for the select.
+$this->belongsToOptions = //some query->toArray();
+
+//in the fields() method
+return Field::make('Belongs To', 'some_model_id')
+  ->select($this->belongsToOptions)
+  ->rules([
+   'required',
+   'exists:some-table,id',
+   Rule::in(array_values($this->belongsToOptions))
+  ])
+  ->placeholder("Select a model"),
+```
+
 # Example `ManyToMany` relationship
 In this `edit` form example a `Location` can be related to many `Events`.
 
