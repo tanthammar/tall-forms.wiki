@@ -65,6 +65,10 @@ return [
     'trash-icon' => 'light/trash-alt',
     'plus-icon' => 'light/plus-circle',
     'file-icon' => 'light/' //used as @svg('light/{$mime_type}', 'classes')
+
+    //Default label-, field-width for inline form layout
+    'field-width' => 'sm:w-3/4 md:w-4/5',
+    'label-width' => 'sm:w-1/4 md:w-1/5',
 ];
 
 ```
