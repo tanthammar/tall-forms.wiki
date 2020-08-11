@@ -1,4 +1,4 @@
-# See the tutorial for all installation options.
+# See the [Tutorial page](https://github.com/tanthammar/tall-forms/wiki/Installation-tutorial) for all installation options.
 
 ### Requirements
 
