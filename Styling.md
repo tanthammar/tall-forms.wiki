@@ -1,6 +1,6 @@
 # Publish the source code
 
-- Publish the form components view file if you want full control over the styling. [see config](https://github.com/tanthammar/tall-forms/wiki/Config)
+- **(NOT recommended)** Publish the form components view file if you want full control over the styling. [see config](https://github.com/tanthammar/tall-forms/wiki/Config)
 
 # Config styling options
 - Publish the config file for default form classes. [see config](https://github.com/tanthammar/tall-forms/wiki/Config) 
