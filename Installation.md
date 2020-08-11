@@ -1,3 +1,5 @@
+# See the tutorial for all installation options.
+
 ### Requirements
 
 - Make sure you've [installed Laravel Livewire](https://laravel-livewire.com/docs/installation/).
@@ -24,4 +26,13 @@ You'll need to add `@stack('scripts')`, `@livewireScripts`, and `@livewireStyles
     <script src="{{ asset('js/app.js') }}"></script>
     @livewireScripts
     @stack('scripts')
+```
+
+### tailwind.config.js
+Modify the purge-css options in `tailwind.config.js`. This is a slightly extended version of the default purge-css settings. It covers the col-span field option in this package.
+```js
+options: {
+    defaultExtractor: (content) => content.match(/[^<>"'`\s]*[^<>"'`\s:]/g) || [],
+    whitelistPatterns: [/-active$/, /-enter$/, /-leave-to$/, /show$/, /^sm:col-span-/],
+},
 ```
