@@ -1,7 +1,7 @@
-# livewireComponent(`string` $component, `array` $params = [])
+# livewireComponent($component, $params = [])
 You can use a Livewire component as custom view for a field.
 
-- `$component` = the path and name (as `path.name`) to a livewire component
+- `$component` = String, the path and name (as `path.name`) to a livewire component
 - `$params` = Optional array with parameters to pass to the child component.
 
 ### `custom()` or `emitUp()`
