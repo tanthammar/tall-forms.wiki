@@ -152,13 +152,15 @@ Auto populate a field with an option if there is only one value available. Initi
 
 Example: If there is only one item in the users array, the user_id field will be auto populated.
 ```php
+public $users;
 
 // in the mount() method. Pretend this query only returns one model
-$users = Users::query()->someScope()->select('id', 'name')->get()->pluck('id', 'name')->all();
+$this->users = Users::query()->someScope()->select('id', 'name')->get()->pluck('id', 'name')->all();
 
 // can only be used after form_data is generated
 public function afterFormProperties()
 {
+    // just pass the string 'users', not $this->users
     $this->autoSelectSingleArrayValue('users', 'user_id');
 }
 
