@@ -5,19 +5,12 @@ public function mount_form($model = null): void //see create form doc
 public function beforeFormProperties(): void
 public function setFormProperties(): void
 public function afterFormProperties(): void
-public function render(): Application|Factory|View
-public function formView(): Application|Factory|View
 public function fields(): array
-public function updated($field): void
 public function fields_updated($field): void //see validation page
-public function submit(): void
-public function success(): void
-public function create($form_data): void
+public function create($form_data): void // only needed for Create form type
 public function delete(): Application|RedirectResponse|Redirector
 public function saveAndStayResponse(): void
 public function saveAndGoBackResponse(): Application|RedirectResponse|Redirector
-public function saveAndStay(): void
-public function saveAndGoBack(): void
 ```
 
 
