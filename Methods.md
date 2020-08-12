@@ -12,6 +12,7 @@ public function create($form_data): void // only needed for Create form type
 public function delete(): Application|RedirectResponse|Redirector
 public function saveAndStayResponse(): void
 public function saveAndGoBackResponse(): Application|RedirectResponse|Redirector
+publid function render(): Application|Factory|View|Mixed
 ```
 
 
@@ -127,7 +128,7 @@ Example:
     
 
 
-### `render()`
+### `render()`, not needed
 
 This method renders the form component view. If you have to override it, be sure to `return $this->formView()`.
 
