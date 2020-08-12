@@ -14,7 +14,7 @@ public function saveAndStayResponse(): void
 public function saveAndGoBackResponse(): Application|RedirectResponse|Redirector
 publid function render(): Application|Factory|View|Mixed
 ```
-# Mandatory
+# Mandatory component methods
 
 ### `fields()`,
 
@@ -32,7 +32,7 @@ public function fields()
         ];
     }
 ```
-# Optional
+# Optional component methods
 
 ### `beforeFormProperties()`
 Executes before form_data is set. Example:
