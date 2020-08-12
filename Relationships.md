@@ -46,7 +46,7 @@ Field::make('Belongs To', 'some_model_id')
 
 #
 
-# Auto populate the select field if there is only one value
+# Auto populate the relationship field if there is only one value
 [See the `autoSelectSingleArrayValue()` docs ->](https://github.com/tanthammar/tall-forms/wiki/Methods#autoselectsinglearrayvaluestring-arrayname-string-field)
 
 #
