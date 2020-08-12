@@ -69,7 +69,7 @@ Example:
     }
     
 
-### `fields_updated($field)`
+### `fields_updated($field)`, edit values in realtime
 [See Validation](https://github.com/tanthammar/tall-forms/wiki/Validation#fields_updatedfield)
 
 
