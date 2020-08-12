@@ -11,12 +11,12 @@ In this example we are using the `custom()` method to tell the component that we
 The example is for a fictive `Livewire/App/Tags` component with three properties.
 ```php
 Field::make('Tags')
-                ->custom()
-                ->colspan(3)
-                ->livewireComponent("app.tags",
-                    [
-                        'model' => $this->model,
-                        'tagType' => "event",
-                        'setLocale' => "sv"
-                    ]),
+    ->custom()
+    ->colspan(3)
+    ->livewireComponent("app.tags",
+        [
+            'model' => $this->model,
+            'tagType' => "event",
+            'setLocale' => "sv"
+        ]),
 ```
