@@ -3,7 +3,6 @@
 ```js
 public function mount_form($model = null): void //see create form doc
 public function beforeFormProperties(): void
-public function setFormProperties(): void
 public function afterFormProperties(): void
 public function fields(): array
 public function fields_updated($field): void //see validation page
