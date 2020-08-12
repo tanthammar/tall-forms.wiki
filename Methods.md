@@ -163,5 +163,5 @@ public function afterFormProperties()
 }
 
 // in the field() method
-Field::make('Author', 'user_id')->select($this->organizers),
+Field::make('Author', 'user_id')->select($this->users),
 ```
