@@ -6,6 +6,8 @@ public function beforeFormProperties(): void
 public function afterFormProperties(): void
 public function fields(): array
 public function fields_updated($field): void //see validation page
+public function rulesIgnoreRealtime(): array
+public function success(): void
 public function create($form_data): void // only needed for Create form type
 public function delete(): Application|RedirectResponse|Redirector
 public function saveAndStayResponse(): void
@@ -71,11 +73,20 @@ Example:
 [See Validation](https://github.com/tanthammar/tall-forms/wiki/Validation#fields_updatedfield)
 
 
-### `success()`
+### `success()`, not needed
+**The default success() method** updates the model or calls the `create()` method. Don't forget to set your models `$guarded` or `$fillable` attributes.
+```php
+public function success()
+{
+    ($this->action == 'update')
+        ? $this->model->update($this->form_data)
+        : $this->create($this->form_data);
+}
+```
 
-This method defines what actions should take place when the form is successfully submitted and validation has passed.
+If you want to **override** the default method executed when the form is successfully submitted and fields are validated successfully. 
 
-Example:
+Example, override default:
 
 ```php
     public function success()
@@ -85,7 +96,6 @@ Example:
         User::create($this->form_data);
     }
 ```
-
 
 ### `delete()`
 You probably want to override the default delete method. [See $showDelete property](https://github.com/tanthammar/tall-forms/wiki/Properties#showdelete)
