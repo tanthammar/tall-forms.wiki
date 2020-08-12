@@ -12,7 +12,8 @@ public function create($form_data): void // only needed for Create form type
 public function delete(): Application|RedirectResponse|Redirector
 public function saveAndStayResponse(): void
 public function saveAndGoBackResponse(): Application|RedirectResponse|Redirector
-publid function render(): Application|Factory|View|Mixed
+public function render(): Application|Factory|View|Mixed
+public function autoSelectSingleArrayValue(string $arrayName, string $field): void
 ```
 # Mandatory component methods
 
@@ -141,3 +142,26 @@ Example:
         
         return $this->formView();
     }
+
+### `autoSelectSingleArrayValue(string $arrayName, string $field)`
+Auto populate a field with an option if there is only one value available. Initially developed for `BelongsTo` relationships where a query  might return only one model, but can be used for any field as a conditional value.
+
+- $arrayName = Flat `array` with `key => value`. **IMPORTANT**: Please note that the method only works with a key/value array. It extracts the value and uses it to populate the field.
+- $field = String. The name of the field that should be auto populated.
+- **IMPORTANT NOTE**: This method can only be called after `form_data` is set, perfect for the `afterFormProperties()` method.
+
+Example: If there is only one item in the users array, the user_id field will be auto populated.
+```php
+
+// in the mount() method. Pretend this query only returns one model
+$users = Users::query()->someScope()->select('id', 'name')->get()->pluck('id', 'name')->all();
+
+// can only be used after form_data is generated
+public function afterFormProperties()
+{
+    $this->autoSelectSingleArrayValue('users', 'user_id');
+}
+
+// in the field() method
+Field::make('Author', 'user_id')->select($this->organizers),
+```
