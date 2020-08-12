@@ -22,7 +22,7 @@
 # (optional)Delete the tall-stack presets
 You can remove the tall-stack preset package after you completed the installation.
 ```
-composer remove livewire/livewire laravel-frontend-presets/tall
+composer remove laravel-frontend-presets/tall
 ```
 
 # Migrate
