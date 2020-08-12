@@ -130,7 +130,7 @@ Example:
 
 ### `render()`, not needed
 
-This method renders the form component view. If you have to override it, be sure to `return $this->formView()`.
+This method renders the form component view. If you have to **override** it, make sure to **`return $this->formView()`**.
 
 Example:
 
