@@ -1,6 +1,6 @@
 ![Laravel Livewire Forms](https://i.imgur.com/YB0gEJ8.gif)
 
-# TALL-stack form generator
+# Laravel Livewire (TALL-stack) form generator
 
 Auto-generate responsive Laravel Livewire (TALL-stack) form components with realtime validation, file uploads, array fields, blade form input components and more.
 
