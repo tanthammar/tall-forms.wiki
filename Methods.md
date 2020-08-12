@@ -167,3 +167,12 @@ public function afterFormProperties()
 // in the field() method
 Field::make('Author', 'user_id')->select($this->users),
 ```
+The method declaration
+```php
+    public function autoSelectSingleArrayValue(string $arrayName, string $field)
+    {
+        if (count($this->$arrayName) === 1) {
+            $this->form_data[$field] = array_values($this->$arrayName);
+        }
+    }
+```
