@@ -146,7 +146,7 @@ Example:
 ### `autoSelectSingleArrayValue(string $arrayName, string $field)`
 Auto populate a field with an option if there is only one value available. Initially developed for `BelongsTo` relationships where a query  might return only one model, but can be used for any field as a conditional value.
 
-- $arrayName = Flat `array` with `key => value`. **IMPORTANT**: Please note that the method only works with a key/value array. It extracts the value and uses it to populate the field.
+- $arrayName = Flat `array` with `key => value`. **IMPORTANT**: Please note that the method only works with a key/value array. It extracts the value, with php array_values(), and uses it to populate the field.
 - $field = String. The name of the field that should be auto populated.
 - **IMPORTANT NOTE**: This method can only be called after `form_data` is set, perfect for the `afterFormProperties()` method.
 
