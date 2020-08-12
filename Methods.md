@@ -14,7 +14,25 @@ public function saveAndStayResponse(): void
 public function saveAndGoBackResponse(): Application|RedirectResponse|Redirector
 publid function render(): Application|Factory|View|Mixed
 ```
+# Mandatory
 
+### `fields()`,
+
+This method returns an array of `Field`s to use in the form.
+
+Example:
+```php
+public function fields()
+    {
+        return [
+            Field::make('Name')->input()->rules('required'),
+            Field::make('Email')->input('email')->rules(['required', 'email', 'unique:users,email']),
+            Field::make('Password')->input('password')->rules(['required', 'min:8', 'confirmed']),
+            Field::make('Confirm Password', 'password_confirmation')->input('password'),
+        ];
+    }
+```
+# Optional
 
 ### `beforeFormProperties()`
 Executes before form_data is set. Example:
@@ -36,23 +54,6 @@ Executes after form_data is set. Example:
 ```php
     public function afterFormProperties() {
         $this->form_data['someField'] = //change the value of the populated form data
-    }
-```
-
-### `fields()`
-
-This method returns an array of `Field`s to use in the form.
-
-Example:
-```php
-public function fields()
-    {
-        return [
-            Field::make('Name')->input()->rules('required'),
-            Field::make('Email')->input('email')->rules(['required', 'email', 'unique:users,email']),
-            Field::make('Password')->input('password')->rules(['required', 'min:8', 'confirmed']),
-            Field::make('Confirm Password', 'password_confirmation')->input('password'),
-        ];
     }
 ```
 
