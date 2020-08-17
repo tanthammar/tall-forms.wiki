@@ -95,14 +95,15 @@ Add the `relations($relationship_data)` to the component.
 ```php
 public function relations($relationship_data)
 {
-    //get the array data via the field name
+    //get the options that the user selected via the field name
     $selected_events = data_get($relationship_data, 'event_ids');
     
-    //if the user unselected all available events it means we have to detach any existing relations
+    //if the user unselected all available options it means we have to detach any existing relations
     if (blank($selected_events)) {
         $this->model->events()->detach(); //detach all existing relations
     } else {
     //in this example we scoped the events to the users current team, so we check which events the user is allowed to attach
+    //this is also a good example on how to validate the submitted data
     $allowed_to_sync = filled($selected_events) ? array_intersect($selected_events, array_values($this->events)) : [];
     if (filled($allowed_to_sync)) $this->model->events()->sync($selected_events);
     }
