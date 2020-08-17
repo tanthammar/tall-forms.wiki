@@ -31,7 +31,7 @@ You usually **don't have to use the `relation()` option** for a  BelongsTo relat
 Example BelongsTo, no->relation() needed.
 ```php
 //Populate a property in the components mount() method to setup the options for the select.
-$this->belongsToOptions = //some query->toArray();
+$this->belongsToOptions = //some query()->toArray() as [$key => $value]
 
 //in the fields() method
 Field::make('Belongs To', 'some_model_id')
