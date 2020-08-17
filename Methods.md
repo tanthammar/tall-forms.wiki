@@ -75,6 +75,9 @@ Example:
 ### `fields_updated($field)`, edit values in realtime
 [See Validation](https://github.com/tanthammar/tall-forms/wiki/Validation#fields_updatedfield)
 
+### `updatedTheFieldName`, edit values in realtime
+[See Validation](https://github.com/tanthammar/tall-forms/wiki/Validation#fields_updatedfield)
+
 
 ### `success()`, not needed
 **The default success() method** updates the model or calls the `create()` method. Don't forget to set your models `$guarded` or `$fillable` attributes.
