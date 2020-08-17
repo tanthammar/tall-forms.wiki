@@ -12,6 +12,7 @@
   * [File uploads](https://github.com/tanthammar/tall-forms/wiki/File-uploads)
   * [Array/Repeater](https://github.com/tanthammar/tall-forms/wiki/Array)
   * [KeyVal](https://github.com/tanthammar/tall-forms/wiki/KeyVal)
+  * [Tags](https://github.com/tanthammar/tall-forms/wiki/Tags)
   * [Relationships](https://github.com/tanthammar/tall-forms/wiki/Relationships)
   * [Custom Field](https://github.com/tanthammar/tall-forms/wiki/Custom-Field)
   * [Conditional Field](https://github.com/tanthammar/tall-forms/wiki/ConditionalField)
