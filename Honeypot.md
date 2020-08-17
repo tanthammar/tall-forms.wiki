@@ -6,7 +6,7 @@ A simple way to try to keep boots from posting forms is to add a honeypot to you
 - Add the `class('nosy')` to prevent it from taking up space (see the installation tutorial for the nosy class)
 
 ```php
-Field::make('Honeypot', 'street') //name the field to something that a boot has a high likelihood to auto populate
+Field::make('Street') //name the field to something that a boot has a high likelihood to auto populate
     ->input('hidden')
     ->autocomplete('srteet') //deliberately misspelled autocomplete to avoid browser autofilling value in the honeypot
     ->custom() //just add custom to ignore this field when saving the model
