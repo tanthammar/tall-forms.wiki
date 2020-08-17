@@ -12,6 +12,7 @@ If you want to be in control of how a field is saved add the custom() option to 
 You have to add the `custom_fields($custom_data)` method to the form component, to save the data. The data is accessed via the fields `name` property. The field is ignored in the normal save method. 
 
 ### The method is executed **AFTER** the model is saved.
+Meaning that you have access to `$this->model` even if this is a `create` form.
 
 ```php
 public function custom_fields($custom_data)
@@ -19,7 +20,7 @@ public function custom_fields($custom_data)
         // get the field value via the fields name property
         $custom_name_form_data = data_get($custom_data, 'customname');
         //save the data
-        $this->model-> ...
+        if (filled($this->model)) $this->model-> ...
     }
 ```
 
