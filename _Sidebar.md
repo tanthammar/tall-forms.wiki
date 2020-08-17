@@ -3,6 +3,7 @@
 * [Config](https://github.com/tanthammar/tall-forms/wiki/Config)
 * [Properties](https://github.com/tanthammar/tall-forms/wiki/Properties)
 * [Methods](https://github.com/tanthammar/tall-forms/wiki/Methods)
+* [Lifecycle hooks](https://github.com/tanthammar/tall-forms/wiki/Lifecycle-Hooks)
 * [Create Form](https://github.com/tanthammar/tall-forms/wiki/Create-Form)
 * [Layout](https://github.com/tanthammar/tall-forms/wiki/Layout)
 * [Styling](https://github.com/tanthammar/tall-forms/wiki/Styling)
