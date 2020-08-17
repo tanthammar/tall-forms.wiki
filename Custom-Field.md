@@ -9,7 +9,10 @@ If you want to be in control of how a field is saved add the custom() option to 
 ```
 
 # custom_fields(array $custom_data)
-You have to add the `custom_fields($custom_data)` method to the form component, to save the data. The data is accessed via the fields `name` property. The field is ignored in the normal save method. The method is executed **after** the model is saved.
+You have to add the `custom_fields($custom_data)` method to the form component, to save the data. The data is accessed via the fields `name` property. The field is ignored in the normal save method. 
+
+### The method is executed **AFTER** the model is saved.
+
 ```php
 public function custom_fields($custom_data)
     {
