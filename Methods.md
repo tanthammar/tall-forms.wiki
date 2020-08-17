@@ -72,11 +72,11 @@ Example:
     }
     
 
-### `fields_updated($field)`, edit values in realtime
-[See Validation](https://github.com/tanthammar/tall-forms/wiki/Validation#fields_updatedfield)
+### `fields_updated($field, $value)`, edit values in realtime
+[See Lifecycle Hooks](https://github.com/tanthammar/tall-forms/wiki/Lifecycle-Hooks)
 
-### `updatedTheFieldName`, edit values in realtime
-[See Validation](https://github.com/tanthammar/tall-forms/wiki/Validation#fields_updatedfield)
+### `updatedFoo($value)`, edit values in realtime
+[See Lifecycle Hooks](https://github.com/tanthammar/tall-forms/wiki/Lifecycle-Hooks)
 
 
 ### `success()`, not needed
