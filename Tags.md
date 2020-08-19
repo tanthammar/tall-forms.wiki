@@ -42,5 +42,5 @@ Field::make('English Categories', 'tags-en')
 Spatie Laravel Tags uses [Spatie Laravel Translatable](https://github.com/spatie/laravel-translatable). If you want to let the user create tags in a specific language you have to set the locale before each field is saved. It is not yet covered with this package. I handle it with a suffix as described above.
 
 
-SimpleTags field
+# SimpleTags field
 - will be released this week, simple input with tag styling for comma separated string value, 
