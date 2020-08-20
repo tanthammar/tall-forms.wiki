@@ -5,8 +5,27 @@
 - support for tag types
 - auto search
 
+## `tags()`
 
-### `tags()`
+### Saving/Syncing the tags in **`update`** forms
+If the form uses `action = create`, the package takes care of syncing the tags, you do not have to add anything.
+
+### Saving/Syncing the tags in **`create`** forms
+If the form uses `action = create` the model does not exist before the user clicks the submit button. The form component has a `syncTags()` method that you must add to the forms `create()` method. If your form has multiple tag fields you must call the `syncTags()` method for each field.
+
+### `syncTags($field, $tagType)`
+
+Example for an Article model with two tag fields
+```php
+    public function create($form_data)
+    {
+        $this->model = User::create($form_data); //the model must exist before the tags can be synced
+
+        $this->syncTags('categories', 'article-category'); // this form has two tags fields
+        $this->syncTags('tags', 'article-tag'); // you must call the syncTags for each field.
+    }
+```
+
 
 **Declaration WITHOUT tag type**
 ```php
@@ -17,8 +36,8 @@ Field::make('Tags')
 
 **Declaration WITH tag type**
 ```php
-Field::make('Tags')
-    ->tags('my-tag-type')
+Field::make('Categories')
+    ->tags('article-category')
     ->help('Press ENTER/return to create a new tag, or SELECT an existing tag by CLICKING on it.'),
 ```
 
