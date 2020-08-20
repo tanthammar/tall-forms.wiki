@@ -8,7 +8,7 @@
 ## `tags()`
 
 ### Saving/Syncing the tags in **`update`** forms
-If the form uses `action = create`, the package takes care of syncing the tags, you do not have to add anything.
+If the form uses `action = create`, the package takes care of syncing the tags, you do not have to do anything.
 
 ### Saving/Syncing the tags in **`create`** forms
 If the form uses `action = create` the model does not exist before the user clicks the submit button. The form component has a `syncTags()` method that you must add to the forms `create()` method. If your form has multiple tag fields you must call the `syncTags()` method for each field.
