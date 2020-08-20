@@ -49,11 +49,11 @@ This is of course nothing you have to do, I am just telling why there is a suffi
 Important to note is that the suffix option in this example does **not** save the tags in any particular language.
 ```php
 Field::make('Swedish Categories', 'tags-sv')
-    ->tags('categories', 'sv') //this will be saved as tag type "categories-sv"
+    ->tags('categories', 'sv') //this will be saved with tag type "categories-sv"
     ->help('Press ENTER/return to create a new tag, or SELECT an existing tag by CLICKING on it.'),
 
 Field::make('English Categories', 'tags-en')
-    ->tags('categories', 'en') //this will be saved as tag type "categories-en"
+    ->tags('categories', 'en') //this will be saved with tag type "categories-en"
     ->help('Press ENTER/return to create a new tag, or SELECT an existing tag by CLICKING on it.'),
 ```
 
