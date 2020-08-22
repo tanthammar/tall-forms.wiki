@@ -107,14 +107,14 @@ input, select, textarea, button, div, a {
         outline: none;
     }
 }
-input.error {
+input.error, select.error, textarea.error {
   @apply border-red-300 text-red-900;
 }
 .form-label {
   @apply block text-sm font-medium leading-5 text-gray-500;
 }
-input.error:focus {
-  @apply border-red-300 shadow-outline-red; //this only works with tailwindUI, remove shadow-outline-red if you get compilation errors
+input.error:focus, select.error:focus, textarea.error:focus {
+  @apply border-red-300 shadow-outline-red;
 }
 
 p.error {
