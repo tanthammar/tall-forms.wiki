@@ -15,7 +15,7 @@ Field::make('Attach to Events', 'event_ids')//make sure that the name doesn't co
 ```
 
 # saveFoo() - save the data
-You can omit `FormData` in the methods name, if it is an array like `form_data.organization.name` the method name becomes `saveOrganizationName()`
+You can omit `FormData` in the method name, if it is an array like `form_data.organization.name` the method name becomes `saveOrganizationName()`
 
 **The data is accessed via** `data_get($relationship_data, 'customname')` or the fields `name` property, like `$this->fieldname`, depending on how you setup your form
 Add the `saveFoo()` method to your component. The relationship will be passed with the same `name` as the field. 
