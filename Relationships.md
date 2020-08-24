@@ -1,6 +1,6 @@
 # `relation()`
 ## The form component supports all types of relationships!
-Just add `->relation()` to any field and handle the data in the `saveFoo()` function. Instead of writing default methods to support all Laravel relationships the saveFoo() method gives you total freedom on how you want to manipulate the data before it is being saved. This way you can define any type of relationship you want. 
+Just add `->relation()` to any field and handle the data in the `saveFoo()` function. Instead of writing default methods to support all Laravel relationships the `saveFoo()` method gives you total freedom on how you want to manipulate the data before it is being saved. This way you can define any type of relationship you want. 
 
 # You are responsible for saving the data
 The relationship fields are ignored in the default save method. If you do not handle it with the `saveFoo()` method it will be as if it didn't exist in the form at all. The method is executed **after** the model is saved.
@@ -15,7 +15,7 @@ Field::make('Attach to Events', 'event_ids')//make sure that the name doesn't co
 ```
 
 # saveFoo() - save the data
-You must save the data your self, the relationship fields are excluded from the default save method. You can omit `FormData` in the methods name, if it is an array like `form_data.organization.name` the method name becomes `saveOrganizationName()`
+You can omit `FormData` in the methods name, if it is an array like `form_data.organization.name` the method name becomes `saveOrganizationName()`
 
 **The data is accessed via** `data_get($relationship_data, 'customname')` or the fields `name` property, like `$this->fieldname`, depending on how you setup your form
 Add the `saveFoo()` method to your component. The relationship will be passed with the same `name` as the field. 
