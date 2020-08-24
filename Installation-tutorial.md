@@ -169,6 +169,7 @@ If you are using **fontawesome** you will fiende that the names of the svg files
 - arrow-down
 - trash-alt
 - plus-circle
+- upload
 
 ### Tip when using blade icons
 ALWAYS add a width and height class. The default svg-icon class we just created does not cover sizing.
