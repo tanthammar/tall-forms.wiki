@@ -1,3 +1,5 @@
+![Tall-form-file-upload](https://user-images.githubusercontent.com/21239634/91079382-43548a80-e644-11ea-9782-78709b0eda5d.gif)
+
 # Documentation in progress
 Sorry for taking so long but I discovered multiple Livewire bugs that I had to create workarounds for in order to make file uploading as smooth as possible.
 
