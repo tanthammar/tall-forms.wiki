@@ -17,6 +17,10 @@ If the form uses `action = create` the model does not exist before the user clic
 
 Example for an Article model with two tag fields
 ```php
+
+//You only need add the syncTags() method if this is an action="create" form.
+//If this is an action="update form", all is synced automatically.
+
     public function create($form_data)
     {
         $this->model = User::create($form_data); //the model must exist before the tags can be synced
