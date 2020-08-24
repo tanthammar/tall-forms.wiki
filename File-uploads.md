@@ -2,7 +2,7 @@
 Sorry for taking so long but I discovered multiple Livewire bugs that I had to create workarounds for in order to make file uploading as smooth as possible.
 
 ### Bugs waiting to be solved:
-I will update this package when these bugs are resolved, but you can safely use this package, I created workarounds.
+I will update this package when these bugs are resolved, but you're safe to create file upload fields, I created workarounds.
 - https://github.com/livewire/livewire/issues/1402
 - https://github.com/livewire/livewire/issues/1401
 
