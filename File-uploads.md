@@ -26,12 +26,12 @@ But here are some quick instructions to get you going.
 2. read livewire docs about scheduling cleanup of the temporary storage folder
 3. republish or check the new options in this package config file
 4. you have to create a new file icon (see this package config file)
-5. all file upload fields requires you to add a property to the class
+5. **all file upload fields requires you to add a matching `property` to the class**
 6. That's it. Everything else is automatic
 
 [See the release note](https://github.com/tanthammar/tall-forms/releases)
 
-# Very important, 
+# Very important, add property for the field
 you must add the property to the form component
 ```php
 public $photos; //without and form_data.
