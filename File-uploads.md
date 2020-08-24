@@ -39,3 +39,6 @@ Field::make('Upload photos', 'photos')
                 ->help('Max 1024kb, png, jpeg, gif or tiff')//important for usability to inform about type/size limitations
                 ->rules('nullable|mimes:png,jpg,jpeg,gif,tiff|max:1024'), //only if you want to override livewire main config validation
 ```
+
+# Image cropper in progress
+I am starting the development for a file upload with image cropper
