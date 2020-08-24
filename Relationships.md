@@ -19,8 +19,10 @@ You can omit `FormData` in the method name, if it is an array like `form_data.or
 
 **The data is accessed via** `data_get($relationship_data, 'foo')` or the fields `name` property, like `$this->foo`, depending on how you setup your form
 Add the `saveFoo()` method to your component. The relationship will be passed with the same `name` as the field. 
+
+Example with a field named 'event_ids'
 ```php
-    public function saveFoo()
+    public function saveEventIds()
     {
         // the field data is accessed via the fields name property
         $selected_events = data_get($relationship_data, 'event_ids');
