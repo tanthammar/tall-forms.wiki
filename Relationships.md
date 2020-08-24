@@ -1,9 +1,9 @@
 # `relation()`
 ## The form component supports all types of relationships!
-Just add `->relation()` to any field and handle the data in the `relations()` function. Instead of writing default methods to support all Laravel relationships the relations() method gives you total freedom on how you want to manipulate the data before it is being saved. This way you can define any type of relationship you want. 
+Just add `->relation()` to any field and handle the data in the `saveFoo()` function. Instead of writing default methods to support all Laravel relationships the saveFoo() method gives you total freedom on how you want to manipulate the data before it is being saved. This way you can define any type of relationship you want. 
 
 # You are responsible for saving the data
-The relationship fields are ignored in the default save method. If you do not handle it with the `relations()` method it will be as if it didn't exist in the form at all. The method is executed **after** the model is saved.
+The relationship fields are ignored in the default save method. If you do not handle it with the `saveFoo()` method it will be as if it didn't exist in the form at all. The method is executed **after** the model is saved.
 
 
 Define the field
@@ -14,12 +14,18 @@ Field::make('Attach to Events', 'event_ids')//make sure that the name doesn't co
     ->rules('nullable|array|exists:events,id'),
 ```
 
-Add the `relations()` method to your component. The relationship will be passed as an array with the same `name` as the field. 
+# saveFoo() - save the data
+You must save the data your self, the relationship fields are excluded from the default save method. You can omit `FormData` in the methods name, if it is an array like `form_data.organization.name` the method name becomes `saveOrganizationName()`
+
+**The data is accessed via** `data_get($relationship_data, 'customname')` or the fields `name` property, like `$this->fieldname`, depending on how you setup your form
+Add the `saveFoo()` method to your component. The relationship will be passed with the same `name` as the field. 
 ```php
-    public function relations($relationship_data)
+    public function saveFoo()
     {
         // the field data is accessed via the fields name property
         $selected_events = data_get($relationship_data, 'event_ids');
+        //or depending on your form setup
+        $selected_events = $this->event_ids;
         // save the data
         $this->model->...
     }
@@ -91,9 +97,9 @@ We will use `checkboxes` to display available events in the form. We also check 
 ```
 
 ## Save the data
-Add the `relations($relationship_data)` to the component.
+Add the `saveFoo()` to the component.
 ```php
-public function relations($relationship_data)
+public function saveEventIds()
 {
     //get the options that the user selected via the field name
     $selected_events = data_get($relationship_data, 'event_ids');
