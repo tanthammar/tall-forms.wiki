@@ -13,6 +13,7 @@ Livewire has default validation rules in its config file. This is all fine until
 ### Forcing the user to clean up after themselves
 Livewire does not perform any cleanup of the temp folder. This package hides the upload field and forces the user to delete uploaded files before they can select new ones.
 
+# Definition
 I have not yet had the time to create complete documentation.
 But here are some quick instructions to get you going.
 1. read configuration instruction in the main Livewire docs [storage disk AND default file validation ->](https://laravel-livewire.com/docs/file-uploads#configuration) ONLY storage and main validation rules are requried. The rest is handled by this package.
