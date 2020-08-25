@@ -34,6 +34,8 @@ Example from above, the `form_data.price` field would become
 ```
 
 ### `saveFoo()` //manually saving data, custom hook for this package
+**Executes AFTER field validation and AFTER mode is created or updated**, meaning that you have access to `$this->model` even if it is a `create` form.
+
 **All fields** can be accessed after the model is saved. If you have declared any **custom fields** or **relationships** they, will be excluded from the default save method, so you must save them yourself via this method.
 
 #### You do NOT have to prefix with `FormData`
@@ -43,5 +45,3 @@ Example from above, the `form_data.price` field would become
 
 **The data is accessed via** `data_get($custom_data, 'foo')`, `data_get($relationship_data, 'foo')` or the fields `name` property, like `$this->foo`, depending on how you setup your form
 
-### The method is executed **AFTER** the model is saved.
-Meaning that you have access to `$this->model` even if it is a `create` form.
