@@ -81,5 +81,11 @@ Meaning that you have access to `$this->model` even if this is a `create` form.
     }
 ```
 
+# Handling existing files
+The field is only for adding files. It is a standard html5 file input type. If you want to handle existing files you could use the `Array` field, maybe in combination with making it a custom field. Or you can make it a custom field with a custom view. Read the example in the `Relationships` page for ideas on how to populate an Array field with existing data.
+
+You can handle the update of the file list in either the `updatedFoo()` or the `saveFoo()` method. Depending on if you want to save the files in realtime or when the form is submitted.
+
+
 # Image cropper in progress
 I am starting the development for a file upload with image cropper
