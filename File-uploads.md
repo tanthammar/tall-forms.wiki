@@ -87,5 +87,6 @@ The field is only for adding files. It is a standard html5 file input type. If y
 You can handle the update of the file list in either the `updatedFoo()` or the `saveFoo()` method. Depending on if you want to save the files in realtime or when the form is submitted.
 
 
-# Image cropper in progress
+# Teaser: Image cropper in progress
 I am starting the development for a file upload with image cropper
+![livewire-image-cropper](https://user-images.githubusercontent.com/21239634/91200464-7f98f100-e6ff-11ea-833b-b49c1cb986be.gif)
