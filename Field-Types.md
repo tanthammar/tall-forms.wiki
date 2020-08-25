@@ -104,7 +104,11 @@ Sets the field to be a `radio` element. **`$options`** = An array of options to 
 
 
 # Important for date inputs
-The browser native date picker for html5 datetime-local input type, requires dateformat `Y-m-d\TH:i`.
+It is important to cast the dates to the correct date format depending on which input type you choose. 
+
+The browser html5 native date picker formats:
+- datetime-local input type, requires dateformat `Y-m-d\TH:i`.
+- date input type, requires dateformat `Y-m-d`,
 
 You can cast the date field to the correct format with the field `default()` method.
 
