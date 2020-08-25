@@ -34,7 +34,7 @@ Example from above, the `form_data.price` field would become
 ```
 
 ### `saveFoo()` //custom hook for this package
-All fields can be accessed after the model is saved. If you have declared andy custom fields or relationshipd they will excluded from the default save method, so you must save them yourself via this method.
+All fields can be accessed after the model is saved. If you have declared and custom fields or relationships they will excluded from the default save method, so you must save them yourself via this method.
 
 You should omit `FormData` in the method name. If it is an array like `form_data.name.sv` the method name becomes `saveNameSv()`
 
