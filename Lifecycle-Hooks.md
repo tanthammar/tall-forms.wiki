@@ -36,7 +36,10 @@ Example from above, the `form_data.price` field would become
 ### `saveFoo()` //custom hook for this package
 **All fields** can be accessed after the model is saved. If you have declared any **custom fields** or **relationships** they, will be excluded from the default save method, so you must save them yourself via this method.
 
-You should omit `FormData` in the method name. If it is an array like `form_data.name.sv` the method name becomes `saveNameSv()`
+#### You do NOT have to prefix with `FormData`
+
+- Example method name for an array field `form_data.people.name` will become `savePeopleName($value)`
+- Example method name for `form_data.some_field_name` will become `saveSomeFieldName($value)` 
 
 **The data is accessed via** `data_get($custom_data, 'foo')`, `data_get($relationship_data, 'foo')` or the fields `name` property, like `$this->foo`, depending on how you setup your form
 
