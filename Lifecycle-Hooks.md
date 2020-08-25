@@ -33,7 +33,7 @@ Example from above, the `form_data.price` field would become
     }
 ```
 
-### `saveFoo()` //custom hook for this package
+### `saveFoo()` //manually saving data, custom hook for this package
 **All fields** can be accessed after the model is saved. If you have declared any **custom fields** or **relationships** they, will be excluded from the default save method, so you must save them yourself via this method.
 
 #### You do NOT have to prefix with `FormData`
