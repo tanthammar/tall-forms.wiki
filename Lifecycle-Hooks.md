@@ -32,3 +32,13 @@ Example from above, the `form_data.price` field would become
         $this->form_data['price'] = round($value, 2);
     }
 ```
+
+### `saveFoo()` //custom hook for this package
+All fields can be accessed after the model is saved. If you have declared andy custom fields or relationshipd they will excluded from the default save method, so you must save them yourself via this method.
+
+You should omit `FormData` in the method name. If it is an array like `form_data.name.sv` the method name becomes `saveNameSv()`
+
+**The data is accessed via** `data_get($custom_data, 'foo')`, `data_get($relationship_data, 'foo')` or the fields `name` property, like `$this->foo`, depending on how you setup your form
+
+### The method is executed **AFTER** the model is saved.
+Meaning that you have access to `$this->model` even if it is a `create` form.
