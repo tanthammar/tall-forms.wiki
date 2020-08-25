@@ -34,7 +34,7 @@ Example from above, the `form_data.price` field would become
 ```
 
 ### `saveFoo()` //manually saving data, custom hook for this package
-**Executes AFTER field validation and AFTER mode is created or updated**, meaning that you have access to `$this->model` even if it is a `create` form.
+**Executes AFTER field validation and AFTER the model is created or updated**, meaning that you have access to `$this->model` even if it is a `create` form.
 
 **All fields** can be accessed after the model is saved. If you have declared any **custom fields** or **relationships** they, will be excluded from the default save method, so you must save them yourself via this method.
 
