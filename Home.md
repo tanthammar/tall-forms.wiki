@@ -13,7 +13,7 @@ The most exciting news is that we can drop the `form_data` property and work dir
 
 There will be refactoring required in your current components - but I will try to keep it to a minimum and hope you'll appreciate the changes because of the better code quality and performance.
 
-# Blade UI Kit
+### Blade UI Kit
 Maybe you've read about the future release of Blade Ui Kit by Dries Vints. When it comes out I will update this package views for all the field types in that package. That will not affect your Livewire code syntax but if you publish this package views you will have to make changes in order to follow along with the upgrade.
 
 Please open an issue if you have any questions so we can discuss ideas of improvements.
