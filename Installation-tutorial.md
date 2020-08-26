@@ -1,3 +1,26 @@
+---------------------
+---------------------
+
+# Livewire v2 - the future of this package!
+**2020-08-27**
+I just finished watching Calebs talk about Livewire v2 on Laracon Online. It had some exciting news!
+This note is just to let you know that the next major upgrade of this package will be rewritten to support the new version of Livewire.
+
+Until then, there will be no new field types introduced for the current version of this package, only bugfixes.
+When Livewire v2 comes out, I will release the upgrade of this package.
+
+There cannot promise there will be no refactoring of your current components - but I will try to keep it to a minimum and hope you'll appreciate the changes because of the better code quality and performance.
+
+Please open an issue if you have any questions so we can discuss ideas of improvements.
+Also appreciate anyone who wants to help out with refactoring.
+
+
+Happy coding//Tina
+
+-----------------------
+-----------------------
+
+
 # Make fresh Laravel project
 
     laravel new ProjectName
