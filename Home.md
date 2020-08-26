@@ -1,7 +1,7 @@
 ---------------------
 ---------------------
 
-# Livewire v2 - the future of this package!
+# Livewire v2 = the future of this package!
 **2020-08-27**
 I just finished watching Calebs talk about Livewire v2 on Laracon Online. It had some exciting news!
 This note is just to let you know that the next major upgrade of this package will be rewritten to support the new version of Livewire.
