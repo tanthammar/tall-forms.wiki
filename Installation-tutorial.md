@@ -1,3 +1,6 @@
+# Wait a week before installing.
+I am making a total rewrite of this package to support Livewire v2
+
 # If you install this package:
 Please watch this project. I release frequent updates and the only way for me to reach you is by knowing that you are watching the releases. I try to be clear in my release notes for you to know what has changed. Also I do not, due to the frequent updates, recommend you to publish the views.
 
