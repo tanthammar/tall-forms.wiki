@@ -1,3 +1,6 @@
+# Wait a week before installing.
+**2020-09-04**
+I am making a total rewrite of this package to support Livewire v2
 ---------------------
 ---------------------
 
