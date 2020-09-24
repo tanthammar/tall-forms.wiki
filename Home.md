@@ -2,7 +2,7 @@
 **2020-09-24**
 ## Just released v4 new docs are in progress
 -----------------------
-# Documentation for v3 and below[->see old wiki repo link](https://github.com/tanthammar/tall-forms-old-wiki/wiki)
+# Documentation for v3 [->see old wiki repo link](https://github.com/tanthammar/tall-forms-old-wiki/wiki)
 -----------------------
 
 ![Laravel Livewire Forms](https://i.imgur.com/YB0gEJ8.gif)
