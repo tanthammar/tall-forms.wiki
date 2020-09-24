@@ -1,31 +1,8 @@
-# Wait a week before installing.
-**2020-09-04**
-I am making a total rewrite of this package to support Livewire v2
----------------------
----------------------
-
-# Livewire v2 = the future of this package!
-**2020-08-27**
-I just finished watching Calebs talk about Livewire v2 on Laracon Online. It had some exciting news!
-This note is just to let you know that the next major upgrade of this package will be rewritten to support the new version of Livewire.
-
-Until then, there will be no new field types introduced for the current version of this package, only bugfixes.
-When Livewire v2 comes out, I will release the upgrade of this package asap.
-
-The most exciting news is that we can drop the `form_data` property and work directly with the named properties as one would expect.
-
-There will be refactoring required in your current components - but I will try to keep it to a minimum and hope you'll appreciate the changes because of the better code quality and performance.
-
-### Blade UI Kit
-Maybe you've read about the future release of Blade Ui Kit by Dries Vints. When it comes out I will update this package views for all the field types in that package. That will not affect your Livewire code syntax but if you publish this package views you will have to make changes in order to follow along with the upgrade.
-
-Please open an issue if you have any questions so we can discuss ideas of improvements.
-Also appreciate anyone who wants to help out with refactoring.
-
-
-Happy coding//Tina
-
+# This are the docs for >= v4.*
+**2020-09-24**
+## Just released v4 new docs are in progress
 -----------------------
+# Documentation for v3 and below[->see old wiki repo link](https://github.com/tanthammar/tall-forms-old-wiki/wiki)
 -----------------------
 
 ![Laravel Livewire Forms](https://i.imgur.com/YB0gEJ8.gif)

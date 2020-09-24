@@ -2,7 +2,38 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="28fcc156-c07b-4e65-b09f-93b6de8dd015" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/v4-upgrade-guide.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Array.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Blade.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ConditionalField.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Config.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Create-Form.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Custom-Field.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Field-Options.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Field-Types.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Field::make.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/File-Uploads-Old.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/File-uploads.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Form-Field-Declaration.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Honeypot.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Icons.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Installation-tutorial.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Installation.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/KeyVal.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Layout.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lifecycle-Hooks.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Livewire-child-component.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Methods.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Notification-trait.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Properties.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Range.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Relationships.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Styling.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tags.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/V2-upgrade-guide.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Validation.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,6 +66,7 @@
       <option name="presentableId" value="Default" />
       <updated>1599830296282</updated>
       <workItem from="1599830297498" duration="1220000" />
+      <workItem from="1600965967082" duration="369000" />
     </task>
     <servers />
   </component>
