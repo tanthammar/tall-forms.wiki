@@ -6,6 +6,6 @@ The data is always accessible via:
 ### Model
 The model you pass in the `mount_form($model)` method is accessed as `$this->model`
 
-# Exception
+### Exception
 The `FileUpload` field is an exception. Livewire v2 requires you to define the property on the component.
 This data is never available in the `form_data` property, you access it with `$this->foo`.

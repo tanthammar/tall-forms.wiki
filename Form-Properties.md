@@ -1,4 +1,4 @@
-```
+```php 
 // this page
     public bool $showDelete = true;
     public bool $showReset = true;
