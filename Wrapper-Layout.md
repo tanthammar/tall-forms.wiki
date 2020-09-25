@@ -81,7 +81,7 @@ Based on this example the view could look like this:
     </div>
 </x-pages.default>
 ```
-If you name your file or use a different part you can update the `config-file`:
+If you name your file or use a different path you can update the `config-file`:
 ```
 //A Laravel 7 blade component to wrap your form if $spaMode = true, see documentation
 'wrap-view-path' => 'path.and-name-to-your-blade-file',
