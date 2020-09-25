@@ -33,34 +33,12 @@ Route::get('/user/{user?}', UserForm::class);
 # Example setup
 ### 1.`resources/views/layouts/app.blade.php`
 When loading full-page components via routes, 
-Livewire expects an `app.blade.php` file in your layouts directory with `{{ $slot }}`. 
+Livewire expects an `app.blade.php` file in your layouts directory with `{{$slot}}`. 
 _(You can pass another layout see the Livewire main docs)_ 
 
-Let's say you have a `base.blade.php` and a `app.blade.php` installed via the 
-[tall-stack preset](https://github.com/laravel-frontend-presets/tall) package.
+This example assumes you already have an `app.blade.php `file with a `{{$slot}}` and Livewire correctly installed.
 
-**Add styles to the head** to `base.blade.php`
-```html
-<head>
-...
-@livewireStyles
-@stack('styles') //place this after livewireStyles
-...
-</head>
-```
-
-**Add scripts** to `base.blade.php`
-```html
-    <body>
-        @yield('body')
-
-        <script src="{{ url(mix('js/app.js')) }}"></script>
-        @livewireScripts
-        @stack('scripts') //add this line
-    </body>
-```
-
-### 2. Create a default blade component for your layout
+### 1. Create a default blade component for your layout
 **`resources/views/components/pages/default.blade.php`**
 
 This is your page design file. It will be used to wrap your forms. You will want to add:
@@ -93,7 +71,7 @@ Here is an example of a very, very simple page layout:
 @endpush
 ``` 
 
-### 3. Create a view for the form component
+### 2. Create a view for the form component
 You can override the default view by creating a file named `wrapper-layout.blade.php`
 Based on this example the view could look like this:
 ```blade
