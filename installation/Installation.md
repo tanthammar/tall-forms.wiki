@@ -37,5 +37,6 @@ if not - please post a feature request or make a PR.
 - Every field also has a blade component class you can extend or replace.
 
 If you still decide to publish the views it would be a good idea to watch this package for changes.
-
+```
 php artisan vendor:publish --tag=form-views
+```
