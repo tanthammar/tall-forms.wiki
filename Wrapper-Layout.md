@@ -88,6 +88,6 @@ If you name your file or use a different path you can update the `config-file`:
 ```
 Or you can dynamically set it in the forms `mount()` method
 ```php
-$wrapViewPath = 'path.and-name-to-your-blade-file';
+$this->wrapViewPath = 'path.and-name-to-your-blade-file';
 ```
 
