@@ -18,14 +18,11 @@
  * Checboxes, associative array
  * @return Checkboxes
  */
-public function checkboxes()
-{
-    $options = ['Wifi' => 'wf', 'Bluetooth' => 'bl', 'Ethernet' => 'eth'];
-    return Checkboxes::make('Checkboxes')
-        ->options($options)
-        ->rules(['array', Rule::in(array_values($options))])
-        ->default(['wf']);
-}
+$options = ['Wifi' => 'wf', 'Bluetooth' => 'bl', 'Ethernet' => 'eth'];
+Checkboxes::make('Checkboxes')
+    ->options($options)
+    ->rules(['array', Rule::in(array_values($options))])
+    ->default(['wf']);
 ```
 
 ```php 
@@ -33,14 +30,11 @@ public function checkboxes()
  * Checkboxes where labels = key
  * @return Checkboxes
  */
-public function checkboxes()
-{
-    $options = ['Wifi', 'Bluetooth', 'Ethernet'];
-    return Checkboxes::make('Checkboxes')
-        ->options($options)
-        ->rules(['array', Rule::in($options)])
-        ->default(['Wifi']);
-}
+$options = ['Wifi', 'Bluetooth', 'Ethernet'];
+Checkboxes::make('Checkboxes')
+    ->options($options)
+    ->rules(['array', Rule::in($options)])
+    ->default(['Wifi']);
 ```
 
 ### Blade component
