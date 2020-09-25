@@ -1,4 +1,7 @@
 # Installation
+
+Make sure you installed Livewire >=v2 correctly.
+
 Installing this package via composer:
 
     composer require tanthammar/tall-forms

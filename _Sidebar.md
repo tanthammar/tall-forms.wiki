@@ -1,6 +1,6 @@
 * Installation
-    * [Requirements](../wiki/installation/Requirements)
-    * [TALL-forms](../wiki/installation/Installation)
-    * [Tailwind Config](../wiki/installation/Tailwind-Config)
-    * [Icons](../wiki/installation/Icons)
-    * [Wrapper Layout](../wiki/installation/Wrapper-Layout)
+    * [Requirements](../wiki/Requirements)
+    * [TALL-forms](../wiki/Installation)
+    * [Tailwind Config](../wiki/Tailwind-Config)
+    * [Icons](../wiki/Icons)
+    * [Wrapper Layout](../wiki/Wrapper-Layout)
