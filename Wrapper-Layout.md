@@ -31,7 +31,7 @@ Route::get('/user/{user?}', UserForm::class);
 ```
 
 # Example setup
-### resources/views/layouts/app.blade.php`
+### `resources/views/layouts/app.blade.php`
 When loading full-page components via routes, 
 Livewire` expects an `app.blade.php` file in your layouts directory with `{{$slot}}`. 
 _(You can pass another layout see the Livewire main docs)_ 
