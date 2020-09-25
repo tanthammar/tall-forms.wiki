@@ -9,8 +9,8 @@
     * [Model binding](../wiki/Model-binding)
     * [Lifecycle Hooks](../wiki/Lifecycle-Hooks)
 * Form
-    * [Form Data](../wiki/Form-Data)
     * [Properties](../wiki/Form-Properties)
+    * [Form Data](../wiki/Form-Data)
     * Methods
     * Slots
     * Styling
@@ -22,7 +22,7 @@
     * Styling
 * Field types
     * BaseField
-    * Checkbox
+    * [Checkbox]((../wiki/Checkbox))
     * DatePicker
     * FileUpload
     * [Honeypot](../wiki/Honeypot)
