@@ -35,7 +35,7 @@ If you publish the views you are on your own,
 and it will be hard to maintain them to match this package frequent updates.
 
 - Each field has a lot of styling options that hopefully covers your needs, 
-if not - please post a feature request or make a PR. 
+if not - please create a feature or PR. 
 
 - Every field also has a blade component class you can extend or replace.
 
