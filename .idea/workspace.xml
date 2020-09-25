@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="28fcc156-c07b-4e65-b09f-93b6de8dd015" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/Checkboxes.md" beforeDir="false" afterPath="$PROJECT_DIR$/Checkboxes.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,7 +44,7 @@
       <updated>1599830296282</updated>
       <workItem from="1599830297498" duration="1220000" />
       <workItem from="1600965967082" duration="517000" />
-      <workItem from="1601026308162" duration="24645000" />
+      <workItem from="1601026308162" duration="24704000" />
     </task>
     <servers />
   </component>
