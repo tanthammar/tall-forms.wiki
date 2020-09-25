@@ -1,4 +1,4 @@
-![Radio](../wiki/radio.png)
+![Radio](../wiki/radio-img.png)
 # Extends [BaseField](../wiki/BaseField)
 
 # Additional methods
