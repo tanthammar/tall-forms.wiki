@@ -72,7 +72,7 @@ Here is an example of a very, very simple page layout:
 ``` 
 
 ### 2. Create a view for the form component
-You can override the default view by creating a file named `wrapper-layout.blade.php`
+You can override the default view by creating `wrapper-layout.blade.php` in `resources/views/`.
 Based on this example the view could look like this:
 ```blade
 <x-pages.default :title="$formTitle">
