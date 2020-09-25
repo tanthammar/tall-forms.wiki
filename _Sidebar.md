@@ -23,6 +23,7 @@
 * Field types
     * BaseField
     * [Checkbox](../wiki/Checkbox)
+    * [Checkboxex](../wiki/Checkboxes)
     * DatePicker
     * FileUpload
     * [Honeypot](../wiki/Honeypot)
