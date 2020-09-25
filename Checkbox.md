@@ -1,4 +1,4 @@
-### Extends BaseField
+### Extends [BaseField](../wiki/BaseField)
 
 ![Checkbox](../wiki/checkbox.png)
 
@@ -11,4 +11,17 @@ Checkbox::make('Checkbox') //cast to boolean on model
     ->placeholder('The checkbox label')
     ->rules('boolean')
     ->default(1); //equivalent to checked
+```
+
+### Blade component
+```blade
+<x-tall-checkbox
+    :field="$field"
+    :temp-key="$temp_key"
+/>
+```
+
+### Extend Blade component or override
+```
+Tanthammar\TallForms\Components\Checkbox::class
 ```
