@@ -93,6 +93,15 @@ If you want to use the Nord theme colors you'll have to add them to the `tailwin
             },
         },
 ```
+
+### Css needed for AlpineJS
+
+```css
+[x-cloak] {
+    display: none;
+}
+```
+
 ### Optional css: 
 Here are some additional classes I find improves the styling. Add them to your `app.scss`.
 ```css

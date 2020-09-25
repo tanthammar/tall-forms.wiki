@@ -24,6 +24,7 @@
     * Checkbox
     * DatePicker
     * FileUpload
+    * [Honeypot](../wiki/Honeypot)
     * ImageCropper
     * Input
     * KeyVal
