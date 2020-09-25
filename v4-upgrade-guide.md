@@ -1,5 +1,12 @@
 # TALL-stack form generator v4 upgrade guide
 
+- Read Livewire upgrade guide
+
+### Main changes
+- $spaMode is now $wrapWithView
+- $spaLayout is changed to $wrapViewPath
+- $action (create/update) is removed
+
 
 #### `tailwind.config.js` purge options
 Add this package vendor path to Tailwind purge options, to include all classes when purging for production.
