@@ -6,7 +6,7 @@
     * [Wrapper Layout](../wiki/Wrapper-Layout)
 * Component
     * [Create Form](../wiki/Create-Form)
-    * Model binding
+    * [Model binding](../wiki/Model-binding)
     * Lifecycle hooks
 * Forms
     * Properties

@@ -74,8 +74,6 @@ in the artisan `make:tall-form` command.
 With the default `path` set to `App/Http/Livewire/Forms`, it would look like this:
 
 ```blade
-@livewire('forms.user-create-form' ['user' => $user])
-//or
 <livewire:forms.user-create-form :user="$user"/>
 ```
 
