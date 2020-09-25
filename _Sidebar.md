@@ -22,7 +22,7 @@
     * Styling
 * Field types
     * BaseField
-    * [Checkbox]((../wiki/Checkbox))
+    * [Checkbox](../wiki/Checkbox)
     * DatePicker
     * FileUpload
     * [Honeypot](../wiki/Honeypot)
