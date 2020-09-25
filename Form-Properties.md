@@ -1,0 +1,58 @@
+```
+// this page
+    public bool $showDelete = true;
+    public bool $showReset = true;
+    public bool $showGoBack = true;
+    public string $onKeyDownEnter;
+
+// see Form Data
+    public Model $model;
+    public array $form_data;
+    public array $custom_data = [];
+
+
+// see form slots
+    public string $headView;
+    public string $formTitle;
+    public string $formSubtitle;
+
+    public string $afterFormView;
+    public string $beforeFormView;
+
+    public string $footerView;
+    public string $formFooterTitle;
+    public string $formFooterSubtitle;
+
+// see styling
+    public bool $inline = true;
+    public string $inlineLabelAlignment;
+
+    public bool $wrapWithView = true;
+    public string $wrapViewPath;
+
+    public string $labelW;
+    public string $fieldW;
+```
+
+### bool `$showDelete`
+Show the forms **delete** button. See the [Form Methods](../wiki/Form-Methods) page.
+
+### bool `$showReset`
+Show the forms **reset** button. 
+Resets the form fields to the models initial value or each fields default value.
+
+### bool `$showGoBack`
+Show the forms **save and go back** button.
+Redirects the user to the previous page after the form is successfully submitted.
+
+### bool `$onKeyDownEnter`
+* Default: no action is set as default
+* Adds a component **method name** to the `<form>` tag that is executed when the user hits the enter key.
+
+Example:
+```
+public function mount(Model $model)
+{
+    $this->onKeyDownEnter = 'saveAndStay', //or any other component method
+}
+```

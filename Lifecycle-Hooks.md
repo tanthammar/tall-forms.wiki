@@ -1,6 +1,6 @@
 Apart from Livewire default lifecycle hooks [see Livewire docs->](https://laravel-livewire.com/docs/lifecycle-hooks) this package has a fix and som extra hooks.
 
-### `updatedFoo($validated_value)` //fix for Livewire array field
+## `updatedFoo($validated_value)` //fix for Livewire array field
 **Executes BEFORE field validation and AFTER field value is updated**
 
 The default Livewire way to manipulate data when a field is updated is to add an `updatedFieldName()` method to your component.

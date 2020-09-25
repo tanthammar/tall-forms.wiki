@@ -76,6 +76,10 @@ You don't have to use the `render()` method in your form component or worry abou
 
 **Protip: you can add the `FillsColumns` trait to your model for automatic `$fillable`s via database column names.**
 
+### Model
+The model you pass in the `mount_form($model)` method is accessed as `$this->model`
+
+
 # Rendering form Components
 
 You declare form components in views just like any other Livewire component. 

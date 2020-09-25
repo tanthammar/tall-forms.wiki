@@ -8,9 +8,9 @@
     * [Create Form](../wiki/Create-Form)
     * [Model binding](../wiki/Model-binding)
     * [Lifecycle Hooks](../wiki/Lifecycle-Hooks)
+* Form
     * [Form Data](../wiki/Form-Data)
-* Forms
-    * Properties
+    * [Properties](../wiki/Form-Properties)
     * Methods
     * Slots
     * Styling
