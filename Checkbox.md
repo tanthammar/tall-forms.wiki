@@ -1,11 +1,12 @@
-### Extends [BaseField](../wiki/BaseField)
-
 ![Checkbox](../wiki/checkbox.png)
+# Extends [BaseField](../wiki/BaseField)
 
-### `placeholder(string $placeholder)`
+# Additional methods
+
+### ->placeholder(string $placeholder)
 The placeholder attribute becomes the checkbox label
 
-Example:
+### Example
 ```php 
 Checkbox::make('Checkbox') //cast to boolean on model
     ->placeholder('The checkbox label')
@@ -21,7 +22,8 @@ Checkbox::make('Checkbox') //cast to boolean on model
 />
 ```
 
-### Extend Blade component or override
+### Styling
+Extend Blade component (or override in config file)
 ```
 Tanthammar\TallForms\Components\Checkbox::class
 ```
