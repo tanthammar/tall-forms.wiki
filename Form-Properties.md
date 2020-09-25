@@ -35,7 +35,21 @@
 ```
 
 ### bool `$showDelete`
-Show the forms **delete** button. See the [Form Methods](../wiki/Form-Methods) page.
+Show the forms **delete** button. 
+<br>Add your own `delete()` method to your component or use the default one, provided by this package
+
+This is the default `delete()` method:
+```php 
+    public function delete()
+    {
+        if (optional($this->model)->exists) {
+            $this->model->delete();
+            session()->flash('success', 'The object was deleted');
+            return redirect(urldecode($this->previous));
+        }
+        return null;
+    }
+```
 
 ### bool `$showReset`
 Show the forms **reset** button. 
@@ -50,7 +64,7 @@ Redirects the user to the previous page after the form is successfully submitted
 * Adds a component **method name** to the `<form>` tag that is executed when the user hits the enter key.
 
 Example:
-```
+```php 
 public function mount(Model $model)
 {
     $this->onKeyDownEnter = 'saveAndStay', //or any other component method
