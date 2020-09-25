@@ -30,7 +30,7 @@
     * ImageCropper
     * Input
     * KeyVal
-    * Radio
+    * [Radio](../wiki/Radio)
     * Range
     * Repeater
     * Select

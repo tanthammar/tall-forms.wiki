@@ -1,4 +1,4 @@
-![Checkbox](../wiki/checkboxes.png)
+![Checkboxes](../wiki/checkboxes.png)
 # Extends [BaseField](../wiki/BaseField)
 
 # Additional methods
@@ -16,7 +16,6 @@
 ```php 
 /**
  * Checboxes, associative array
- * @return Checkboxes
  */
 $options = ['Wifi' => 'wf', 'Bluetooth' => 'bl', 'Ethernet' => 'eth'];
 Checkboxes::make('Checkboxes')
@@ -28,7 +27,6 @@ Checkboxes::make('Checkboxes')
 ```php 
 /**
  * Checkboxes where labels = key
- * @return Checkboxes
  */
 $options = ['Wifi', 'Bluetooth', 'Ethernet'];
 Checkboxes::make('Checkboxes')
