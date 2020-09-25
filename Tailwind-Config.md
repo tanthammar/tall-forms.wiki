@@ -1,4 +1,5 @@
 # Install Tailwind - [Instructions](https://tailwindcss.com/docs/installation)
+The default styling is based on an installation of TailwindUI. You'll have to adjust the components and config if you use a standard Tailwindcss installation.
 ### Install Tailwind UI - [follow these instructions ->](https://tailwindui.com/documentation)
 ###      **OR** 
 ### Install the Tailwind form plugin
