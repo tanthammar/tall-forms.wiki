@@ -1,4 +1,4 @@
-![Checkbox](../wiki/checkbox.png)
+![Checkbox](../wiki/checkboxes.png)
 # Extends [BaseField](../wiki/BaseField)
 
 # Additional methods
