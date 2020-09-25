@@ -1,4 +1,4 @@
-![Radio](../wiki/checkboxes.png)
+![Radio](../wiki/radio.png)
 # Extends [BaseField](../wiki/BaseField)
 
 # Additional methods
