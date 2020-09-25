@@ -1,5 +1,5 @@
-# Model binding
-The form component expects an eloquent model instance via the `mount_form($model)` method.
+# Requirements
+The form component expects an **eloquent** model instance via the `mount_form($model)` method. It can either be a `new Model` instance or an existing one.
 # Various ways to pass the model to the component
 
 ### In a view
