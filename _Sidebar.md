@@ -5,7 +5,7 @@
     * [Icons](../wiki/Icons)
     * [Wrapper Layout](../wiki/Wrapper-Layout)
 * Component
-    * Create command
+    * [Create Form](../wiki/Create-Form)
     * Model binding
     * Lifecycle hooks
 * Forms
@@ -37,4 +37,4 @@
     * Custom Field
 * Example Form
 * Blade Components
-* Notifications
+* [Notifications](../wiki/Notification-trait)
