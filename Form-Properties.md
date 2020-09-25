@@ -5,13 +5,13 @@
     public bool $showGoBack = true;
     public string $onKeyDownEnter;
 
-// see Form Data
+// see form Data
     public Model $model;
     public array $form_data;
     public array $custom_data = [];
 
 
-// see form slots
+// see form Slots
     public string $headView;
     public string $formTitle;
     public string $formSubtitle;
@@ -23,7 +23,7 @@
     public string $formFooterTitle;
     public string $formFooterSubtitle;
 
-// see styling
+// see form Styling
     public bool $inline = true;
     public string $inlineLabelAlignment;
 
