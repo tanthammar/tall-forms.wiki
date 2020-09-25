@@ -7,7 +7,8 @@
 * Component
     * [Create Form](../wiki/Create-Form)
     * [Model binding](../wiki/Model-binding)
-    * Lifecycle hooks
+    * [Lifecycle Hooks](../wiki/Lifecycle-Hooks)
+    * [Form Data](../wiki/Form-Data)
 * Forms
     * Properties
     * Methods
