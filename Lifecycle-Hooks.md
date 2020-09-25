@@ -19,7 +19,7 @@ Example from above, the `form_data.price` field would become
     }
 ```
 
-# onCreateModel($validated_data)
+## `onCreateModel($validated_data)`
 **Executes AFTER field validation, intended to CREATE a model**
 <br>The `$validated_data` contains all fields **except** `custom` fields and `relational` fields
 ```php 
@@ -29,7 +29,7 @@ Example from above, the `form_data.price` field would become
     }
 ```
 
-# onUpdateModel($validated_data)
+## `onUpdateModel($validated_data)`
 **Executes AFTER field validation, intended to UPDATE an existing model**
 <br>The `$validated_data` contains all fields **except** `custom` fields and `relational` fields
 
