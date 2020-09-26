@@ -16,13 +16,13 @@
     * Slots
     * Styling
 * Field
+    * BaseField
     * Definition
     * Slots
     * Icons
     * Validation
     * Styling
 * Field types
-    * BaseField
     * [Checkbox](../wiki/Checkbox)
     * [Checkboxes](../wiki/Checkboxes)
     * DatePicker
@@ -32,7 +32,7 @@
     * [Input](../wiki/Input)
     * [KeyVal](../wiki/KeyVal) (Array)
     * [Radio](../wiki/Radio)
-    * Range
+    * [Range](../wiki/Range)
     * [Repeater](../wiki/Repeater) (Array)
     * Search
     * Select
