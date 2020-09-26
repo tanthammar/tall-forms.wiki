@@ -38,6 +38,7 @@
     * Select
     * Multiselect
     * SpatieTags
+    * [Textarea](../wiki/Textarea)
     * Trix
     * Custom Field
 * Example Form
