@@ -1,4 +1,8 @@
 ![KeyVal](../wiki/keyval.png)
+# Requirements
+* Used for flat `key => value` paired fields. Usually stored in a `json` db column. (Same as a Laravel Nova KeyVal field).
+* Do not forget to `$cast` the field to array on the model.
+
 # Extends [BaseField](../wiki/BaseField)
 
 # Additional methods
