@@ -33,4 +33,5 @@ I know the frustration felt, when an upgrade requires a lot of refactoring.
 If it is any consolation, I can tell you that I'll have to do the same job in my own projects.
 
 
-
+Happy coding
+<br>//Tina (Stockholm, Sweden)
