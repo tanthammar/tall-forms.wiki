@@ -25,7 +25,7 @@
     * [Checkbox](../wiki/Checkbox)
     * [Checkboxes](../wiki/Checkboxes)
     * DatePicker
-    * FileUpload
+    * [FileUpload](../wiki/FileUpload)
     * [Honeypot](../wiki/Honeypot)
     * ImageCropper
     * Input
