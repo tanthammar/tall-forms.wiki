@@ -13,7 +13,7 @@ You can use all field types except: `'array', 'keyval', 'repeater', 'checkboxes'
 
 ### ->wrapperClass(string $classes)
  * Applied to the outer wrapper surrounding KeyVal field group
- * Default: `'rounded border bg-gray-50'`
+ * Default: `'flex flex-col'`
 
 ## ->wrapperGrid(string $classes)
  * Defines the css grid for the KeyVal field group
