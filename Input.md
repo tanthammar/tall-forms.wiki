@@ -29,7 +29,7 @@ Adds the required attribute to the input field
 Input::make('Name')->required()
 ```
 ### ->placeholder(string $placeholder)
-```
+```php
 Input::make('Department')->placeholder('Example: Sales, Marketing, Finance')
 ```
 ### ->icon(string $icon) [see Icons page->](../wiki/Icons)
@@ -48,7 +48,7 @@ These methods apply the equivalent attribute to the input field, but have no eff
 ->max(float|string $max)
 ```
 Example,  `<input type="number" step="2" min="5" max="10" />`
-```
+```php
  Input::make('Number')
     ->type('number')
     ->prefix('#')
@@ -59,24 +59,98 @@ Example,  `<input type="number" step="2" min="5" max="10" />`
 ```
 
 
-### Example
+### Examples
 ```php 
-Checkbox::make('Checkbox') //cast to boolean on model
-    ->placeholder('The checkbox label')
-    ->rules('boolean')
-    ->default(1); //equivalent to checked
+    public function fields()
+    {
+        return [
+            $this->name(),
+            $this->text(),
+            $this->password(),
+            $this->passwordConfirmation(),
+            $this->url(),
+            $this->number(),
+            $this->tel(),
+            $this->email(),
+            $this->dateTimeLocal(),//requires correct date casting format on model
+         ];
+    }
+
+    public function name()
+    {
+        return Input::make('Name')->rules('required|string');
+    }
+
+    public function text()
+    {
+        return Input::make('Text')
+            ->icon('light/file-user')
+            ->rules('required|string');
+    }
+
+    public function password()
+    {
+        return Input::make('Password')
+            ->type('password')
+            ->rules('required|alpha_dash|min:8');
+    }
+
+    public function passwordConfirmation()
+    {
+        return Input::make('Repeat password', 'password_confirmation')
+            ->type('password')
+            ->custom()
+            ->rules('required|same:form_data.password');
+    }
+
+    public function url()
+    {
+        return Input::make('Url', 'url')
+            ->type('url')
+            ->prefix('https://')
+            ->rules('required|active_url');
+    }
+
+    public function number()
+    {
+        return Input::make('Number')
+            ->type('number')
+            ->prefix('#')
+            ->step(2)
+            ->min(5)
+            ->max(10)
+            ->rules('required|integer');
+    }
+
+    public function tel()
+    {
+        return Input::make('Phone')
+            ->type('tel')
+            ->prefix('phone:')
+            ->placeholder('### ### ### ###')
+            ->rules('required|alpha_dash');
+    }
+
+    public function dateTimeLocal()
+    {
+        return Input::make('Date Time Local', 'birthday')
+            ->type('datetime-local')
+            ->step(7)
+            ->min('1900-01-01')
+            ->max(now()->format('Y-m-d'))
+            ->default(now()->format('Y-m-d\TH:i'))//important; you must cast existing model date to the correct html5 date input format
+            ->rules('required|date_format:'Y-m-d\TH:i');
+    }
+
 ```
 
 ### Blade component
 ```blade
-<x-tall-checkbox
-    :field="$field"
-    :temp-key="$temp_key"
-/>
+<x-tall-input :field="$field" :temp-key="$temp_key"/>
 ```
 
 ### Styling
 Extend Blade component (or override in config file)
 ```
-Tanthammar\TallForms\Components\Checkbox::class
+Tanthammar\TallForms\Components\Input::class
 ```
