@@ -4,6 +4,7 @@
     * [Tailwind Config](../wiki/Tailwind-Config)
     * [Icons](../wiki/Icons)
     * [Wrapper Layout](../wiki/Wrapper-Layout)
+    * [v4 Upgrade Guide](../wiki/v4-upgrade-guide)
 * Component
     * [Create Form](../wiki/Create-Form)
     * [Model binding](../wiki/Model-binding)
@@ -29,11 +30,13 @@
     * [Honeypot](../wiki/Honeypot)
     * ImageCropper
     * [Input](../wiki/Input)
-    * [KeyVal](../wiki/KeyVal)
+    * [KeyVal](../wiki/KeyVal) (Array)
     * [Radio](../wiki/Radio)
     * Range
-    * Repeater
+    * [Repeater](../wiki/Repeater) (Array)
+    * Search
     * Select
+    * Multiselect
     * SpatieTags
     * Trix
     * Custom Field

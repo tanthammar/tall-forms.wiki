@@ -1,54 +1,36 @@
 # TALL-stack form generator v4 upgrade guide
 
-- Read Livewire upgrade guide
 
-### Main changes
+# New
+- The Form has title, head, before and after slots
+- All fields have before, after, above, below, label, afterLabel slots, and more
+- Trix, Search, Autocomplete, ImageCropper, DatePicker, and Multiselect fields are on their way
+- Structured code base makes it easy to create custom fields
+- Requires Livewire v2 (Don't forget to read the Livewire upgrade guide)
+
+# Structural changes
+- All fields extends the `BaseField`
+- A field is now a separate class.
+- Each field has its own extendable `Blade` component class
+- Custom styling is done via the config file or by extending the blade component classes.
+
+
+
+# Component changes
 - $spaMode is now $wrapWithView
 - $spaLayout is changed to $wrapViewPath
 - $action (create/update) is removed
+- ... and here is where I gave up trying to make a list of all changes.
 
+It is impossible for me to make an upgrade guide that reflects all changes compared to v3. 
+I decided to rewrite the package from the ground up to get a better and more structured code base, 
+with the intention to make it easier **for everyone who wishes to contribute** and for me to develop new fields.
 
-#### `tailwind.config.js` purge options
-Add this package vendor path to Tailwind purge options, to include all classes when purging for production.
+You will have to read the docs starting from Installation, and go through Component, Form and Field declarations all over again.
 
-```js
-    purge: {
-        content: [
-            './vendor/tanthammar/tall-forms/**/*.php',
-        ],
-    }
-```
+With that said **I sincerely apologise** to anyone who gets upset with this decision. 
+I know the frustration felt, when an upgrade requires a lot of refactoring.
+If it is any consolation, I can tell you that I'll have to do the same job in my own projects.
 
-### The `mount()` method and optional model binding
-Livewire v2 offers a slim way to automatic model binding. This only works if a model is passed to the component. 
-If you want to generate a form to use for both updating and creating a model you might use optional route parameters. 
-Doing so, you would have to adjust the `mount()` method to support situations where no model key is passed to the component.
-
-Example
-```php
-Route::get('/user/{user?}', LivewireComponentName::class);
-```
-
-If you are **absolutely sure** that you **ALWAYS** pass a model key to the component you can do like this:
-
-```php
-public User $user;
-
-public function mount()
-{
-    $this->mount_form($this->user);
-}
-```
-
-If you **SOMETIMES** pass a model key, you would have to do like this
-```php
-// You do not need to declare the $user property here, it is handled by this package
-// the $user will be accessed as $this->model
-
-public function mount(?User $user)
-{
-    $this->mount_form($user);
-}
-```
 
 
