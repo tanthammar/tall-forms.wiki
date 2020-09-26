@@ -1,7 +1,13 @@
+```php 
+public Model $model;
+public array $form_data;
+public array $custom_data = [];
+```
+
 ### Access data
-The data is always accessible via:
-* `data_get($this->form_data, 'foo')`
+* The data is always accessible via: `data_get($this->form_data, 'foo')`
 * or the fields `name` property, like `$this->foo`, depending on how you setup your form
+* In Lifecycle Hooks you access custom field data via `data_get($this->custom_data, 'foo')`
 
 ### Model
 The model you pass in the `mount_form($model)` method is accessed as `$this->model`
