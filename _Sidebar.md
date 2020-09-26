@@ -29,7 +29,7 @@
     * [Honeypot](../wiki/Honeypot)
     * ImageCropper
     * [Input](../wiki/Input)
-    * KeyVal
+    * [KeyVal](../wiki/KeyVal)
     * [Radio](../wiki/Radio)
     * Range
     * Repeater
