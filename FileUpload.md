@@ -57,14 +57,13 @@ php artisan livewire:configure-s3-upload-cleanup
 Add if you want to allow uploading multiple files at the same time
 
 ### ->accept(string $typeSpecifier)
- * Example: `"image/*,.pdf"`
- * A string that defines the file types you accept.
- * A comma-separated list of unique file type specifiers.
+ * Sets the input `accept` attribute. Example: `"image/*,.pdf"`
+ * Comma-separated string of unique file type specifiers, that defines the file types you accept.
     * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file#Unique_file_type_specifiers
 
 
 ### ->image()
-Sets the input accept attribute to  `"image/*"`
+Sets the input `accept` attribute to  `"image/*"`
 
 ### Example definitions
 ```php 
