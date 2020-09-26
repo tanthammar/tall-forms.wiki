@@ -4,7 +4,7 @@
 # Additional methods
 
 ### ->options(array $options = [])
-* Flat key => value based Array.
+* Flat key => value based Array, or simple list.
 * You can use a component method that returns an array; ->options($this->someMethod())
 
 ### ->callableOptions(callable $callable)

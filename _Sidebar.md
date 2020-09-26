@@ -35,7 +35,7 @@
     * [Range](../wiki/Range)
     * [Repeater](../wiki/Repeater) (Array)
     * Search
-    * Select
+    * [Select](../wiki/Select)
     * Multiselect
     * SpatieTags
     * [Textarea](../wiki/Textarea)
