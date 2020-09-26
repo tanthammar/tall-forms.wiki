@@ -28,7 +28,7 @@
     * [FileUpload](../wiki/FileUpload)
     * [Honeypot](../wiki/Honeypot)
     * ImageCropper
-    * Input
+    * [Input](../wiki/Input)
     * KeyVal
     * [Radio](../wiki/Radio)
     * Range
