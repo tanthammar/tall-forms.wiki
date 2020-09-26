@@ -15,11 +15,11 @@ Makes the array sortable. Show buttons to change the order of the array items. (
 
 ### ->wrapperClass(string $classes)
  * Applied to the outer wrapper surrounding the Repeater field group
- * Default: `'rounded border bg-gray-50'`
+ * Default: `'flex flex-col divide-y mb-2 rounded borde'`
 
 ## ->wrapperGrid(string $classes)
  * Defines the css grid for the Repeater field group
- * Default: `'sm:flex sm:grid sm:grid-cols-12 sm:gap-x-2 sm:gap-y-4'`
+ * Default: `'flex-1 sm:grid sm:grid-cols-12 gap-x-2'`
 
 
 ### Example
