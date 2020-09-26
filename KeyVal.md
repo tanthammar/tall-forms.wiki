@@ -15,7 +15,7 @@ You can use all field types except: `'array', 'keyval', 'repeater', 'checkboxes'
  * Applied to the outer wrapper surrounding KeyVal field group
  * Default: `'flex flex-col'`
 
-## ->wrapperGrid(string $classes)
+### ->wrapperGrid(string $classes)
  * Defines the css grid for the KeyVal field group
  * Default: `'sm:flex sm:grid sm:grid-cols-12 sm:gap-x-2 sm:gap-y-4'`
 
