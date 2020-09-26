@@ -8,16 +8,16 @@
 # Additional methods
 
 ### ->fields($fields = [ ])
-You can use all field types except: 'array', 'keyval', 'repeater', 'checkboxes', 'multiselect' and 'spatie-tags' in the KeyVal field.
+You can use all field types except: `'array', 'keyval', 'repeater', 'checkboxes', 'multiselect'` and `'spatie-tags'` in the KeyVal field.
 
 
 ### ->wrapperClass(string $classes)
  * Applied to the outer wrapper surrounding KeyVal field group
- * Default: 'rounded border bg-gray-50';
+ * Default: `'rounded border bg-gray-50'`
 
 ## ->wrapperGrid(string $classes)
  * Defines the css grid for the KeyVal field group
- * Default: 'sm:flex sm:grid sm:grid-cols-12 sm:gap-x-2 sm:gap-y-4'
+ * Default: `'sm:flex sm:grid sm:grid-cols-12 sm:gap-x-2 sm:gap-y-4'`
 
 
 ### Example

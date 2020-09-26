@@ -6,14 +6,16 @@
 - All fields have before, after, above, below, label, afterLabel slots, and more
 - Trix, Search, Autocomplete, ImageCropper, DatePicker, and Multiselect fields are on their way
 - Structured code base makes it easy to create custom fields
+- You can dynamically set the `$wire:model` `.lazy `or `.debounce` attributes in the field declaration
+- You can define custom field attributes with an `->inputAttr([])` method
 - Requires Livewire v2 (Don't forget to read the Livewire upgrade guide)
+- and more ...
 
 # Structural changes
 - All fields extends the `BaseField`
 - A field is now a separate class.
 - Each field has its own extendable `Blade` component class
 - Custom styling is done via the config file or by extending the blade component classes.
-
 
 
 # Component changes
