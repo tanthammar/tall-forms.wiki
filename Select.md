@@ -4,7 +4,7 @@
 # Additional methods
 
 ### ->placeholder(string $placeholder)
-Display a message when no item is selected.
+* Display a message when no item is selected.
 
 
 ### ->options(array $options = [])

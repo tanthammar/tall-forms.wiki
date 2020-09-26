@@ -12,7 +12,7 @@
 * Form
     * [Properties](../wiki/Form-Properties)
     * [Form Data](../wiki/Form-Data)
-    * Methods
+    * [Form Methods](../wiki/Form-Methods)
     * Slots
     * Styling
 * Field
