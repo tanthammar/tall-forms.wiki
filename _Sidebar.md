@@ -42,6 +42,6 @@
     * [Textarea](../wiki/Textarea)
     * Trix
     * [Custom Field](../wiki/Custom-Field)
-* Example Form
-* [Blade Components](../wiki/BladeComponents)
+* [Example Form](../wiki/Example-form)
+* [Blade Components](../wiki/Blade-components)
 * [Notifications](../wiki/Notification-trait)

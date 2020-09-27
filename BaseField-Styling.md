@@ -1,3 +1,18 @@
+### ->fieldWidth(string $class)
+* Default sm:w-2/3
+
+### ->inline()
+Display the label to the left of the field. Overrides the form component inline attribute.
+
+### ->stacked()
+Display the label above the field. Overrides the form component inline attribute.
+
+### ->colspan(int $cols)
+* Default 12 of 12 columns
+
+### ->class(string $classes, $merge = true)
+* Merge or replace classes on the field wrapper div
+
 # Default styling is made in the config file
 ```
 php artisan vendor:publish --tag=form-config

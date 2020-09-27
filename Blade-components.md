@@ -1,23 +1,23 @@
 # Laravel 7 Blade components
-All field types has a corresponding Blade component class.
-You find them in the config file.
+All field types except `SpatieTags` has a corresponding Blade component class.
+You'll find them in the config file.
 You can **extend** them or **replace** them with your own, BUT you must keep the `tall` prefix.
 
 Config file
-```
-    'components' => [
-        'form' => Components\Form::class,
-        'label-field-wrapper' => Components\LabelFieldWrapper::class,
-        'field-root' => Components\FieldRoot::class,
-        'input' => Components\Input::class,
-        'range' => Components\Range::class,
-        'textarea' => Components\Textarea::class,
-        'checkbox' => Components\Checkbox::class,
-        'checkboxes' => Components\Checkboxes::class,
-        'radio' => Components\Radio::class,
-        'file-upload' => Components\FileUpload::class,
-        'select' => Components\Select::class,
-    ]
+```php
+'components' => [
+    'form' => Components\Form::class,
+    'label-field-wrapper' => Components\LabelFieldWrapper::class,
+    'field-root' => Components\FieldRoot::class,
+    'input' => Components\Input::class,
+    'range' => Components\Range::class,
+    'textarea' => Components\Textarea::class,
+    'checkbox' => Components\Checkbox::class,
+    'checkboxes' => Components\Checkboxes::class,
+    'radio' => Components\Radio::class,
+    'file-upload' => Components\FileUpload::class,
+    'select' => Components\Select::class,
+]
 ```
 
 
@@ -47,14 +47,9 @@ properties with default values and options
 'color' => 'indigo', //options: white, indigo, blue, green, yellow, red, gray, orange, teal
 ])
 ```
-# Checkbox
-# Radio
-# Select
-# Textarea
-# Label
-# Error icon
-# Field Wrapper
-# Notification
+
+### Notification component
 [See Notifications](../wiki/Notification-trait)
 
+### Renderless version
 If you want to use renderless components in your project I recommend the Laravel BladeUI kit.
