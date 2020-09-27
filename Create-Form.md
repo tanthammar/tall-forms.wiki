@@ -1,14 +1,3 @@
-# Requirements
-All forms requires you to add the `TallForm` trait to the Livewire Component.
-```
-use Tanthammar\TallForms\TallForm;
-use Livewire\Component;
-
-class SomeComponent extends Component
-{
-    use TallForm;
-}
-```
 # Making Form Components
 Using the `make` command:
 
