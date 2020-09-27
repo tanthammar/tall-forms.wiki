@@ -1,5 +1,5 @@
 ```php 
-    public string $afterFormView;
+    public string $beforeFormView;
 
     public string $headView;
     public string $formTitle;
@@ -10,7 +10,7 @@
     public string $formFooterTitle;
     public string $formFooterSubtitle;
 
-    public string $beforeFormView;
+    public string $afterFormView;
 ```
 
 ### `$beforeFormView`

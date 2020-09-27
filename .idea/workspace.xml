@@ -2,7 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="28fcc156-c07b-4e65-b09f-93b6de8dd015" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Form-Slots.md" beforeDir="false" afterPath="$PROJECT_DIR$/Form-Slots.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -48,7 +47,7 @@
       <workItem from="1600965967082" duration="517000" />
       <workItem from="1601026308162" duration="26906000" />
       <workItem from="1601102115260" duration="5371000" />
-      <workItem from="1601112492320" duration="19038000" />
+      <workItem from="1601112492320" duration="19074000" />
     </task>
     <servers />
   </component>
