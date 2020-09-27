@@ -13,7 +13,7 @@
     * [Methods](../wiki/Form-Methods)
     * [Lifecycle Hooks](../wiki/Lifecycle-Hooks)
     * [Slots](../wiki/Form-Slots)
-    * Styling
+    * [Styling](../wiki/Form-Styling)
 * Field
     * BaseField
     * Definition
