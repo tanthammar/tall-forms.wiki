@@ -19,7 +19,7 @@ see [Model Binding](../wiki/Model-binding) docs
 
 ### `fields()`,
 
-This method returns an array of `Field`s to use in the form.
+This method returns an array of `Fields` to use in the form.
 
 Example:
 ```php
@@ -65,7 +65,7 @@ Executes after form_data is set. Example:
 
 
 ### `delete()`
-- [See `$showDelete` property](../wiki/Properties#showdelete)
+- [See `$showDelete` property](../wiki/Form-Properties#bool-showreset)
 - Add your own `delete()` method to your component or use the default, provided by this package
 
 This is the default `delete()` method:
@@ -95,7 +95,7 @@ Example:
     
 ### `saveAndGoBackResponse()`
 
-- [Also read $showGoBack property](../wiki/Properties#showgoback)
+- [Also read $showGoBack property](../wiki/Form-Properties#bool-showgoback)
 - This method defines the response after successful submission via the `Save & Go Back` button. 
 - By default it returns `redirect()->back()`.
 
