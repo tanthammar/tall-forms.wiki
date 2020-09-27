@@ -8,25 +8,26 @@
 ```
 
 
-### $inline
+### bool `$inline`
+Can be overridden in field declaration
 
-true
+`true`
 ![Inline](../wiki/inline.png)
 
-false
+`false`
 
 ![Stacked](../wiki/stacked.png)
 
 
-### $inlineLabelAlignment
+### string `$inlineLabelAlignment`
 - A class to align the label in the label column, 
 default is `config('tall-forms.component-attributes.inline-label-alignment')`.
 
-### $labelW
+### string `$labelW`
 - A class to align the label in the label column, 
 - default is ` config('tall-forms.component-attributes.label-width')`.
 
-### $fieldW
+### string `$fieldW`
 - A class to align the label in the label column, 
 - default is `config('tall-forms.component-attributes.field-width')`.
 
