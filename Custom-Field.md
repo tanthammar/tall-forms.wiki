@@ -102,8 +102,7 @@ Example using an input field based on `MyField` blade component class:
 
 ### Troubleshooting
 There are several unresolved issues with Livewire (v2), loosing `$this` context. 
-If you run into errors where you get a message that the **property or method does not exist** in `Livewire\LivewireViewCompilerEngine`. 
-Then you are probably trying to access <br>`{{$this->someComponentMethod()}}` or `{{$this->someComponentProperty}}` or `{{$someComponentProperty}}`. 
+If you run into errors where you get a message that the **property or method does not exist** in `Livewire\LivewireViewCompilerEngine`, you are probably trying to access <br>`{{$this->someComponentMethod()}}` or `{{$this->someComponentProperty}}` or `{{$someComponentProperty}}`. 
 <br>To get around this propblem, you will have to pass the property from the field blade view to the blade component. 
 I have several open issues on this topic in the Livewire repo. Will update this comment when/if they are resolved.
 * [$this looses its context with nested component in deeply nested layout](https://github.com/livewire/livewire/issues/1653)
