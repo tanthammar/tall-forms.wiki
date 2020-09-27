@@ -1,18 +1,21 @@
 # Tags field for [Spatie Laravel Tags](https://github.com/spatie/laravel-tags) with auto search
 ![image](https://user-images.githubusercontent.com/21239634/90629925-70f29b80-e220-11ea-9ef7-8eee66b14a6c.png)
 
-- Requires Spatie Laravel Tags
-- support for tag types
+
+# Features
 - auto search
+- support for tag types
+- save tags in different languages
+- keyDown = `space` to add a tag. This is to avoid conflict with the default `enter` key to submit the form.
+- Typing a comma separated string (without `space`) like; `"Apple,Orange,Banana"` will generate a tag for each word. 
+
+# Requirements
+- Requires Spatie Laravel Tags
 
 # Default settings
 - placeholder = "Add tag ..."
 - rule = 'string|between:3,50'
 - :attribute = 'tag'
-
-# Features
-- keyDown = `space` to add a tag. This is to avoid conflict with the default `enter` key to submit the form.
-- Typing a comma separated string (without `space`) like; `"Apple,Orange,Banana"` will generate a tag for each word. 
 
 
 # Example
@@ -47,21 +50,21 @@ Example for an Article model with two tag fields
 ```
 
 
-**Declaration WITHOUT tag type**
+### Declaration WITHOUT tag type
 ```php
 SpatieTags::make('Tags')
     ->help('Press SPACE to create a new tag, or SELECT an existing tag by CLICKING on it.'),
 ```
 
-**Declaration WITH tag `type`**
+### Declaration WITH tag `type`
 ```php
 SpatieTags::make('Categories')
     ->type('article-category')
     ->help('Press SPACE to create a new tag, or SELECT an existing tag by CLICKING on it.'),
 ```
 
-**Declaration WITH tag `type` and tag type `SUFFIX`**
-Important to note is that the suffix option in this example does **not** save the tags in any particular language.
+### Declaration WITH tag `type` and tag type `SUFFIX`
+- Important to note is that the suffix option in this example does **not** save the tags in any particular language.
 ```php
 Field::make('Swedish Categories', 'tags-sv')
     ->type('categories') 
