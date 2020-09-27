@@ -1,3 +1,5 @@
+# All properties on this page are optional.
+
 ```php 
     public string $beforeFormView;
 
