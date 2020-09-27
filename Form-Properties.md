@@ -12,16 +12,17 @@
 
 
 // see form Slots
+    public string $beforeFormView;
+
     public string $headView;
     public string $formTitle;
     public string $formSubtitle;
 
-    public string $afterFormView;
-    public string $beforeFormView;
-
     public string $footerView;
     public string $formFooterTitle;
     public string $formFooterSubtitle;
+
+    public string $afterFormView;
 
 // see form Styling
     public bool $inline = true;
