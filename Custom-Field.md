@@ -53,7 +53,6 @@ class MyField extends Component
 ### 3. Make the Blade component compatible with `$field` attributes
 If you want to share your field, it is required that you use the same method naming as all other fields.
 * Apply the `options()`, `class()` and `error()` methods.
-* optional: use the Helpers trait for classes
 ```php
    public function options(): array
     {
