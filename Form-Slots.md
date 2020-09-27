@@ -1,15 +1,22 @@
 ```php 
+    public string $afterFormView;
+
     public string $headView;
     public string $formTitle;
     public string $formSubtitle;
 
-    public string $afterFormView;
-    public string $beforeFormView;
 
     public string $footerView;
     public string $formFooterTitle;
     public string $formFooterSubtitle;
+
+    public string $beforeFormView;
 ```
+
+### `$beforeFormView`
+* `$beforeFormView = 'path/your-blade-view-name'` 
+* `@include` a blade view before the form, above the `$headView`/`$formTitle`, `$formSubtitle`
+
 ![HeadView](../wiki/head-view.png)
 ### `$headView`
 * `$headView = 'path/your-blade-view-name'` `@include` a blade view in the `$headView` form slot, above the form. Disregards `$wrapWithView`.
@@ -24,7 +31,7 @@
     * form-sub-title
 
 `form-head.blade.php`
-```
+```blade
 @if(empty($headView) && !$wrapWithView && ($formTitle || $formSubtitle))
 //show formTitle and formSubtitle
 @endif
@@ -32,14 +39,6 @@
     @include($headView)
 @endif
 ```
-
-### `$beforeFormView`
-* `$beforeFormView = 'path/your-blade-view-name'` 
-* `@include` a blade view before the form, above the `$headView`/`$formTitle`, `$formSubtitle`
-
-### `$afterFormView`
-* `$afterFormView = 'path/your-blade-view-name'` 
-* `@include` a blade view after the form, below the buttons.
 
 ![FooterTitle](../wiki/footer-title.png)
 ### `$footerView`
@@ -54,7 +53,7 @@
     * form-footer-sub-title
 
 `form-footer.blade.php`
-```
+```blade
 @if(empty($footerView) && ($formFooterTitle || $formFooterSubtitle))
 //show formFooterTitle and formFooterSubtitle
 @endif
@@ -62,3 +61,8 @@
     @include($footerView)
 @endif
 ```
+
+
+### `$afterFormView`
+* `$afterFormView = 'path/your-blade-view-name'` 
+* `@include` a blade view after the form, below the buttons.
