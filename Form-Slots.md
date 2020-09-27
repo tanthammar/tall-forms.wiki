@@ -17,8 +17,8 @@
 * `$beforeFormView = 'path/your-blade-view-name'` 
 * `@include` a blade view before the form, above the `$headView`/`$formTitle`, `$formSubtitle`
 
-![HeadView](../wiki/head-view.png)
 ### `$headView` or `$formTitle` and `$formSubtitle`
+![HeadView](../wiki/head-view.png)
 * `$headView = 'path/your-blade-view-name'` `@include` a blade view in the `$headView` form slot, above the form. Disregards `$wrapWithView`.
 * `$formTitle`, displayed above the form if `!$headView` or `!$wrapWithView`
 * `$formSubtitle`, displayed above the form, below the `$formTitle`, if `!$headView` or `!$wrapWithView`
@@ -37,8 +37,8 @@
     @include($headView)
 @endif
 ```
-![FooterTitle](../wiki/footer-title.png)
 ### `$footerView` or `$formTitle` and `$formSubtitle`
+![FooterTitle](../wiki/footer-title.png)
 * `$footerView = 'path/your-blade-view-name'` `@include` a blade view in the `$footerView` form slot, **above the buttons**. 
 * `$formFooterTitle`, displayed above the buttons if `!$footerView`
 * `$formFooterSubtitle`, displayed above the buttons, below the `$formFooterTitle`, if `!$footerView`
