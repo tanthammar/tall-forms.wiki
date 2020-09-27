@@ -1,5 +1,6 @@
 # TALL-stack form generator v4 upgrade guide
-
+A good place to getting an overview of new syntax is to check out the [Example Form](../wiki/Example-form). 
+It is using the same example as in v3.
 
 # New
 - The Form has title, head, before and after slots
