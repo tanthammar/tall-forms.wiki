@@ -109,7 +109,7 @@ I have several open issues on this topic in the Livewire repo. Will update this 
 * [$this looses its context with nested component in deeply nested layout](https://github.com/livewire/livewire/issues/1653)
 * [$this looses its context depending on where a file input is placed in the component view](https://github.com/livewire/livewire/issues/1401)
 
-Also, I am sad to say that `@entangle` is at the time of writing (2020-09-27) very unstable. 
+Also, I am sad to say that `@entangle`, at the time of writing (2020-09-27), is very unstable. 
 I would recommend not to create any fields yet, that rely on it. 
 [Current `@entangle` issues](https://github.com/livewire/livewire/issues?q=entangle)
 
