@@ -23,7 +23,7 @@ class MyField extends BaseField
 }
 ```
 
-##### 4. Create a corresponding **Blade component class**, with the **same name**
+### 4. Create a corresponding **Blade component class**, with the **same name**
 * Minimum requirements is to pass the `$field` and the `$temp_key`
 ```php
 use Illuminate\View\View;
@@ -50,7 +50,7 @@ class MyField extends Component
     }
 ```
 
-##### 5. Make the Blade component compatible with `$field` attributes
+### 5. Make the Blade component compatible with `$field` attributes
 If you want to share your field, it is required that you use the same method naming as all other fields.
 * Apply the `options()`, `class()` and `error()` methods.
 * optional: use the Helpers trait for classes
@@ -79,7 +79,7 @@ If you want to share your field, it is required that you use the same method nam
     }
 ```
 
-##### 6. Create the blade component view
+### 6. Create the blade component view
 * `resources/views/components/my-field.blade.php`. _**Name the view the same as the field type**_.
 * You have access to the `$field` and all **component attributes** in your blade view.
     
