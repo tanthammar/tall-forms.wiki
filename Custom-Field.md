@@ -79,7 +79,7 @@ If you want to share your field, it is required that you use the same method nam
 ```
 
 ### 4. Create the blade component view
-* `resources/views/components/my-field.blade.php`. _**Name the view the same as the field type**_.
+* `resources/views/components/my-field.blade.php`. _**Name the view the same as the field `$type`**_.
 * You have access to the `$field` and all **component attributes** in your blade view.
     
 Example using an input field based on `MyField` blade component class:
@@ -94,11 +94,18 @@ Example using an input field based on `MyField` blade component class:
 
 
 #### 5. Create the field blade view
-* `resources/views/fields/my-field.blade.php`. _**Name the view the same as the field type**_.
+* `resources/views/fields/my-field.blade.php`. _**Name the view the same as the field `$type`**_.
 * use the blade component you just created
 ```
 <x-my-component :field="$field" :temp-key="$temp_key" />
 ```
+
+### Troubleshooting
+There are several unresolved issues with Livewire (v2), loosing `$this` context. 
+If you run into errors where you get a message that the **property or method does not exist** in `Livewire BladeCompiler`. 
+Then you are probably trying to access <br>`{{$this->someMethod()}}` or `{{$this->someComponentProperty}}`. 
+<br>To get around this propblem, you will have to pass the property from the field blade view to the blade component. 
+I have several open issues on this topic in the Livewire repo. Will update this comment when/if they are resolved.
 
 # Please share your field!
 If you make a new field. Please share it! Make a PR or paste the code in an issue, and I'll add it to the package.
