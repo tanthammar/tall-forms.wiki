@@ -28,11 +28,13 @@
     public bool $inline = true;
     public string $inlineLabelAlignment;
 
-    public bool $wrapWithView = true;
-    public string $wrapViewPath;
 
     public string $labelW;
     public string $fieldW;
+
+// see Wrapper Layout
+    public bool $wrapWithView = true;
+    public string $wrapViewPath;
 ```
 
 ### bool `$showDelete`
