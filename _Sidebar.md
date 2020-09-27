@@ -43,5 +43,5 @@
     * Trix
     * [Custom Field](../wiki/Custom-Field)
 * Example Form
-* Blade Components
+* [Blade Components](../wiki/BladeComponents)
 * [Notifications](../wiki/Notification-trait)
