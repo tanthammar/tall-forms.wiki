@@ -32,3 +32,33 @@
     @include($headView)
 @endif
 ```
+
+### `$beforeFormView`
+* `$beforeFormView = 'path/your-blade-view-name'` 
+* `@include` a blade view before the form, above the `$headView`/`$formTitle`, `$formSubtitle`
+
+### `$afterFormView`
+* `$afterFormView = 'path/your-blade-view-name'` 
+* `@include` a blade view after the form, below the buttons.
+
+![FooterTitle](../wiki/footer-title.png)
+### `$footerView`
+* `$footerView = 'path/your-blade-view-name'` `@include` a blade view in the `$footerView` form slot, **above the buttons**. 
+
+### `$formTitle` and `$formSubtitle`
+* `$formFooterTitle`, displayed above the buttons if `!$footerView`
+* `$formFooterSubtitle`, displayed above the buttons, below the `$formFooterTitle`, if `!$footerView`
+* **Styling** in the config file
+    * form-footer
+    * form-footer-title
+    * form-footer-sub-title
+
+`form-footer.blade.php`
+```
+@if(empty($footerView) && ($formFooterTitle || $formFooterSubtitle))
+//show formFooterTitle and formFooterSubtitle
+@endif
+@if(filled($footerView))
+    @include($footerView)
+@endif
+```

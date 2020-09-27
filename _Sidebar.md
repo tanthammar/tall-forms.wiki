@@ -12,7 +12,7 @@
     * [Properties](../wiki/Form-Properties)
     * [Methods](../wiki/Form-Methods)
     * [Lifecycle Hooks](../wiki/Lifecycle-Hooks)
-    * Slots
+    * [Slots](../wiki/Form-Slots)
     * Styling
 * Field
     * BaseField
