@@ -106,6 +106,12 @@ If you run into errors where you get a message that the **property or method doe
 Then you are probably trying to access <br>`{{$this->someMethod()}}` or `{{$this->someComponentProperty}}`. 
 <br>To get around this propblem, you will have to pass the property from the field blade view to the blade component. 
 I have several open issues on this topic in the Livewire repo. Will update this comment when/if they are resolved.
+* [$this looses its context with nested component in deeply nested layout](https://github.com/livewire/livewire/issues/1653)
+* [$this looses its context depending on where a file input is placed in the component view](https://github.com/livewire/livewire/issues/1401)
+
+Also, I am sad to say that `@entangle` is at the time of writing (2020-09-27) very unstable. 
+I would recommend not to create any fields yet, that rely on it. 
+[Current `@entangle` issues](https://github.com/livewire/livewire/issues?q=entangle)
 
 # Please share your field!
 If you make a new field. Please share it! Make a PR or paste the code in an issue, and I'll add it to the package.
