@@ -5,14 +5,13 @@
     * [Icons](../wiki/Icons)
     * [Wrapper Layout](../wiki/Wrapper-Layout)
     * [v4 Upgrade Guide](../wiki/v4-upgrade-guide)
-* Component
-    * [Create Form](../wiki/Create-Form)
+* Form component
     * [Model binding](../wiki/Model-binding)
     * [Lifecycle Hooks](../wiki/Lifecycle-Hooks)
-* Form
+    * [Create Form](../wiki/Create-Form)
     * [Properties](../wiki/Form-Properties)
     * [Form Data](../wiki/Form-Data)
-    * [Form Methods](../wiki/Form-Methods)
+    * [Methods](../wiki/Form-Methods)
     * Slots
     * Styling
 * Field
