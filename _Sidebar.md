@@ -38,7 +38,7 @@
     * Search
     * [Select](../wiki/Select)
     * Multiselect
-    * SpatieTags
+    * [SpatieTags](../wiki/SpatieTags)
     * [Textarea](../wiki/Textarea)
     * Trix
     * [Custom Field](../wiki/Custom-Field)
