@@ -17,11 +17,9 @@
 * `$beforeFormView = 'path/your-blade-view-name'` 
 * `@include` a blade view before the form, above the `$headView`/`$formTitle`, `$formSubtitle`
 
-### `$headView`
-* `$headView = 'path/your-blade-view-name'` `@include` a blade view in the `$headView` form slot, above the form. Disregards `$wrapWithView`.
-
 ![HeadView](../wiki/head-view.png)
-### `$formTitle` and `$formSubtitle`
+### `$headView` or `$formTitle` and `$formSubtitle`
+* `$headView = 'path/your-blade-view-name'` `@include` a blade view in the `$headView` form slot, above the form. Disregards `$wrapWithView`.
 * `$formTitle`, displayed above the form if `!$headView` or `!$wrapWithView`
 * `$formSubtitle`, displayed above the form, below the `$formTitle`, if `!$headView` or `!$wrapWithView`
 * `$wrapWithView`, see [Form Properties](../wiki/Form-Properties) page
@@ -39,12 +37,9 @@
     @include($headView)
 @endif
 ```
-
-### `$footerView`
-* `$footerView = 'path/your-blade-view-name'` `@include` a blade view in the `$footerView` form slot, **above the buttons**. 
-
 ![FooterTitle](../wiki/footer-title.png)
-### `$formTitle` and `$formSubtitle`
+### `$footerView` or `$formTitle` and `$formSubtitle`
+* `$footerView = 'path/your-blade-view-name'` `@include` a blade view in the `$footerView` form slot, **above the buttons**. 
 * `$formFooterTitle`, displayed above the buttons if `!$footerView`
 * `$formFooterSubtitle`, displayed above the buttons, below the `$formFooterTitle`, if `!$footerView`
 * **Styling** in the config file
