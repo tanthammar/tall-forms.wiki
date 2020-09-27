@@ -1,4 +1,4 @@
-# This are the docs for >= v4.*
+# Documentation for >= v4.*
 **2020-09-24**
 ## Just released v4 new docs are in progress
 -----------------------

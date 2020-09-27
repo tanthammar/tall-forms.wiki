@@ -19,9 +19,11 @@ Example from above, the `form_data.price` field would become
     }
 ```
 
-## `onCreateModel($validated_data)`
-**Executes AFTER field validation, intended to CREATE a model**
-<br>The `$validated_data` contains all fields **except** `custom` fields and `relational` fields
+
+## `onCreateModel($validated_data)` 
+- **Required method** if you are creating a new model instance
+- **Executes AFTER field validation, intended to CREATE a model**
+- The `$validated_data` contains all fields **except** `custom` fields and `relational` fields
 ```php 
     public function onCreateModel($validated_data)
     {
@@ -29,10 +31,12 @@ Example from above, the `form_data.price` field would become
     }
 ```
 
-## `onUpdateModel($validated_data)`
-**Executes AFTER field validation, intended to UPDATE an existing model**
-<br>The `$validated_data` contains all fields **except** `custom` fields and `relational` fields
+## `onUpdateModel($validated_data)` 
+- **Optional method**, the `TallForm` trait has a default method
+- **Executes AFTER field validation, intended to UPDATE an existing model**
+- The `$validated_data` contains all fields **except** `custom` fields and `relational` fields
 
+This is the default method supplied by the `TallForm` trait
 ```php 
     public function onUpdateModel($validated_data)
     {

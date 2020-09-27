@@ -2,7 +2,12 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="28fcc156-c07b-4e65-b09f-93b6de8dd015" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/Form-Slots.md" beforeDir="false" afterPath="$PROJECT_DIR$/Form-Slots.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Form-Data.md" beforeDir="false" afterPath="$PROJECT_DIR$/Form-Data.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Form-Methods.md" beforeDir="false" afterPath="$PROJECT_DIR$/Form-Methods.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Form-Properties.md" beforeDir="false" afterPath="$PROJECT_DIR$/Form-Properties.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lifecycle-Hooks.md" beforeDir="false" afterPath="$PROJECT_DIR$/Lifecycle-Hooks.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,7 +52,7 @@
       <workItem from="1600965967082" duration="517000" />
       <workItem from="1601026308162" duration="26906000" />
       <workItem from="1601102115260" duration="5371000" />
-      <workItem from="1601112492320" duration="19435000" />
+      <workItem from="1601112492320" duration="23365000" />
     </task>
     <servers />
   </component>
@@ -62,13 +67,13 @@
       <screen x="0" y="23" width="1680" height="1027" />
     </state>
     <state x="565" y="341" key="#com.intellij.fileTypes.FileTypeChooser/-1228.117.1228.898/0.23.1680.1027@0.23.1680.1027" timestamp="1601046301089" />
-    <state x="541" y="293" width="596" height="486" key="find.popup" timestamp="1601201531498">
+    <state x="541" y="293" width="596" height="486" key="find.popup" timestamp="1601213938403">
       <screen x="0" y="23" width="1680" height="1027" />
     </state>
-    <state x="541" y="293" width="596" height="486" key="find.popup/-1228.117.1228.898/0.23.1680.1027@0.23.1680.1027" timestamp="1601201531498" />
-    <state x="504" y="250" width="670" height="676" key="search.everywhere.popup" timestamp="1601053513325">
+    <state x="541" y="293" width="596" height="486" key="find.popup/-1228.117.1228.898/0.23.1680.1027@0.23.1680.1027" timestamp="1601213938403" />
+    <state x="504" y="250" width="670" height="676" key="search.everywhere.popup" timestamp="1601213542978">
       <screen x="0" y="23" width="1680" height="1027" />
     </state>
-    <state x="504" y="250" width="670" height="676" key="search.everywhere.popup/-1228.117.1228.898/0.23.1680.1027@0.23.1680.1027" timestamp="1601053513325" />
+    <state x="504" y="250" width="670" height="676" key="search.everywhere.popup/-1228.117.1228.898/0.23.1680.1027@0.23.1680.1027" timestamp="1601213542978" />
   </component>
 </project>

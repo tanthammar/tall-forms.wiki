@@ -37,24 +37,10 @@
 
 ### bool `$showDelete`
 Show the forms **delete** button. 
-<br>Add your own `delete()` method to your component or use the default one, provided by this package
-
-This is the default `delete()` method:
-```php 
-    public function delete()
-    {
-        if (optional($this->model)->exists) {
-            $this->model->delete();
-            session()->flash('success', 'The object was deleted');
-            return redirect(urldecode($this->previous));
-        }
-        return null;
-    }
-```
+See Form Methods page.
 
 ### bool `$showReset`
-Show the forms **reset** button. 
-Resets the form fields to the models initial value or each fields default value.
+Show the forms **reset** button that automatically resets the form fields to the **models initial value** or **each fields default value**.
 
 ### bool `$showGoBack`
 Show the forms **save and go back** button.
