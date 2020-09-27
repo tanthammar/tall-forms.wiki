@@ -1,4 +1,4 @@
-# Component parameters related to styling
+# Component properties related to styling
 ```
     public bool $inline = true;
     public string $inlineLabelAlignment;
