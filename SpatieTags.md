@@ -66,12 +66,12 @@ SpatieTags::make('Categories')
 ### Declaration WITH tag `type` and tag type `SUFFIX`
 - Important to note is that the suffix option in this example does **not** save the tags in any particular language.
 ```php
-Field::make('Swedish Categories', 'tags-sv')
+SpatieTags::make('Swedish Categories', 'tags-sv')
     ->type('categories') 
     ->suffix('sv') //this will be saved with tag type "categories-sv"
     ->help('Press SPACE to create a new tag, or SELECT an existing tag by CLICKING on it.'),
 
-Field::make('English Categories', 'tags-en')
+SpatieTags::make('English Categories', 'tags-en')
     ->type('categories')
     ->suffix('en') //this will be saved with tag type "categories-en"
     ->help('Press SPACE to create a new tag, or SELECT an existing tag by CLICKING on it.'),
@@ -82,12 +82,12 @@ Spatie Laravel Tags uses [Spatie Laravel Translatable](https://github.com/spatie
 If you want to let the user create tags in a specific language you have to set the locale before each field is saved. 
 It is handled automatically by this package, you only have to set the `locale()` in the field declaration.
 ```php
-Field::make('Swedish Categories', 'tags-sv')
+SpatieTags::make('Swedish Categories', 'tags-sv')
     ->type('categories') 
     ->locale('sv')
     ->help('Press SPACE to create a new tag, or SELECT an existing tag by CLICKING on it.'),
 
-Field::make('English Categories', 'tags-en')
+SpatieTags::make('English Categories', 'tags-en')
     ->type('categories')
     ->locale('en')
     ->help('Press SPACE to create a new tag, or SELECT an existing tag by CLICKING on it.'),
