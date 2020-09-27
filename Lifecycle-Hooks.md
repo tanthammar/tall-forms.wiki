@@ -44,7 +44,7 @@ This is the default method supplied by the `TallForm` trait
     }
 ```
 
-## `saveFoo()` //manually saving data
+## `saveFoo($validated_value)` //manually saving data
 **Executes AFTER field validation and AFTER the model is created or updated**, meaning that you have access to `$this->model` even if it is a `create` form.
 
 **All fields** can be accessed after the model is saved. 
@@ -53,8 +53,8 @@ This is the default method supplied by the `TallForm` trait
 
 #### You do NOT have to prefix with `FormData`
 
-- Example method name for an array field `form_data.people.name` will become `savePeopleName($validated_value)
-- Example method name for `form_data.some_field_name` will become `saveSomeFieldName($validated_value) 
+- Example method name for an array field `form_data.people.name` will become `savePeopleName($validated_value)`
+- Example method name for `form_data.some_field_name` will become `saveSomeFieldName($validated_value) `
 
 Example from above, the `form_data.price` field would become
 ```php

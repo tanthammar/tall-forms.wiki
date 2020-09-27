@@ -65,6 +65,11 @@ Add if you want to allow uploading multiple files at the same time
 ### ->image()
 Sets the input `accept` attribute to  `"image/*"`
 
+### Icons
+The FileUpload automatically selects an icon based on the file-type. 
+If the uploaded file is an image, the field automatically displays a circular image preview.
+See the [Icons](../wiki/Icons) page for which svg icons you are required to create.
+
 ### Example definitions
 ```php 
 public function fields()
