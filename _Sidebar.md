@@ -39,7 +39,7 @@
     * SpatieTags
     * [Textarea](../wiki/Textarea)
     * Trix
-    * Custom Field
+    * [Custom Field](../wiki/Custom-Field)
 * Example Form
 * Blade Components
 * [Notifications](../wiki/Notification-trait)
