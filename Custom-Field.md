@@ -1,6 +1,6 @@
 # Forget the label, help and error messages.
 You do not have to create code for labels, help or error messages when creating custom fields.
-That is handled automatically by this package. All fields are automatically wrapped with the default field slots.
+They are handled by this package. All fields are automatically wrapped with the default field slots.
 
 ### 1. Create a `class` that extends `Tanthammar\TallForm\BaseField`
 * Name your class in a **non-conflicting** and **descriptive** way
@@ -59,6 +59,7 @@ If you want to share your field, it is required that you use the same method nam
         $custom = $this->field->getAttr('input');
         $default = [
             $this->field->wire => $this->temp_key,
+            'type' => 'text', //example when using an input field
             'name' => $this->temp_key,
             'class' => $this->class()
         ];
@@ -87,7 +88,6 @@ Example using an input field based on `MyField` blade component class:
 <div>{{ $field->specialProp }}</div>
 <input
     value="{{ old($temp_key) }}"
-    @if($required) required @endif
     @foreach($options() as $key => $value) {{$key}}="{{$value}}" @endforeach
     {{ $attributes->merge(['class' => $errors->has($temp_key) ? $error() : $class() ]) }} />
 ```
