@@ -1,10 +1,10 @@
-#### Forget the label, help and error messages.
+# Forget the label, help and error messages.
 You do not have to create code for labels, help or error messages when creating custom fields.
 That is handled automatically by this package. All fields are automatically wrapped with the default field slots.
 
-##### 1. Create a `class` that extends `Tanthammar\TallForm\BaseField`
-##### 2. Name your class in a **non-conflicting** and **descriptive** way
-##### 3. add the `$type` property, **naming rule** = slug casing the class name.
+### 1. Create a `class` that extends `Tanthammar\TallForm\BaseField`
+* Name your class in a **non-conflicting** and **descriptive** way
+* add the `$type` property, **naming rule** = slug casing the class name.
 
 ```php
 namespace YourNameSpace;
@@ -23,7 +23,7 @@ class MyField extends BaseField
 }
 ```
 
-### 4. Create a corresponding **Blade component class**, with the **same name**
+### 2. Create a corresponding **Blade component class**, with the **same name**
 * Minimum requirements is to pass the `$field` and the `$temp_key`
 ```php
 use Illuminate\View\View;
@@ -50,7 +50,7 @@ class MyField extends Component
     }
 ```
 
-### 5. Make the Blade component compatible with `$field` attributes
+### 3. Make the Blade component compatible with `$field` attributes
 If you want to share your field, it is required that you use the same method naming as all other fields.
 * Apply the `options()`, `class()` and `error()` methods.
 * optional: use the Helpers trait for classes
@@ -79,7 +79,7 @@ If you want to share your field, it is required that you use the same method nam
     }
 ```
 
-### 6. Create the blade component view
+### 4. Create the blade component view
 * `resources/views/components/my-field.blade.php`. _**Name the view the same as the field type**_.
 * You have access to the `$field` and all **component attributes** in your blade view.
     
@@ -94,7 +94,7 @@ Example using an input field based on `MyField` blade component class:
 ```
 
 
-#### 7. Create the field blade view
+#### 5. Create the field blade view
 * `resources/views/fields/my-field.blade.php`. _**Name the view the same as the field type**_.
 * use the blade component you just created
 ```
