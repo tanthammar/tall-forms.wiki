@@ -108,6 +108,32 @@ class createUser extends Component
     }
 
 
+    public function fields()
+    {
+        return [
+            $this->name(),
+            $this->text(),
+            $this->password(),
+            $this->passwordConfirmation(),
+            $this->url(),
+            $this->number(),
+            $this->tel(),
+            $this->email(),
+            $this->dateTimeLocal(),
+            $this->select(),
+            $this->checkbox(),
+            $this->checkboxes(),
+            $this->radio(),
+            $this->textarea(),
+            $this->fileUpload(),
+            $this->fileUploads(),
+            $this->range(),
+            $this->repeater(),
+            $this->keyval(),
+            $this->tags(),
+        ];
+    }
+
     //single file upload
     public function saveImage($validated_file)
     {
@@ -134,32 +160,6 @@ class createUser extends Component
             $this->model->multiple_image_urls = $paths;
             $this->model->save();
         }
-    }
-
-    public function fields()
-    {
-        return [
-            $this->name(),
-            $this->text(),
-            $this->password(),
-            $this->passwordConfirmation(),
-            $this->url(),
-            $this->number(),
-            $this->tel(),
-            $this->email(),
-            $this->dateTimeLocal(),
-            $this->select(),
-            $this->checkbox(),
-            $this->checkboxes(),
-            $this->radio(),
-            $this->textarea(),
-            $this->fileUpload(),
-            $this->fileUploads(),
-            $this->range(),
-            $this->repeater(),
-            $this->keyval(),
-            $this->tags(),
-        ];
     }
 
     public function number()
