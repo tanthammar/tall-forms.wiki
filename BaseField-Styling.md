@@ -25,6 +25,21 @@ With these methods you _**merge OR override**_ the `field-attribute` values set 
 Input::make('Name')->labelAttr('bg-green-300') //merge with config
 Input::make('Name')->labelAttr('bg-green-300', false) //replace config
 ```
+
+# Not just for styling, write Alpine in backend
+The methods are not just for styling you can set any attributes on the elements.
+```php
+Input::make('Name')
+    ->rootAttr([
+       'x-data' => "{ foo: 'bar'}",
+       'class' => 'border rounded',
+    ])
+    ->inputAttr([
+        'x-init' => "foo = 'baz'"
+    ])
+    ->required(),
+``` 
+
 ### `->inputAttr()`
 - Read about it on the [Attributes](../wiki/BaseField-Attributes) page
 

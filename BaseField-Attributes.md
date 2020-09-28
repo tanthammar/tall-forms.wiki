@@ -53,3 +53,16 @@ public function tel()
         If you want to take advantage of the html5 pattern attribute');
 }
 ```
+### Set attributes on other elements, (write Alpine in backend)
+You can use the methods mentioned on the [Styling](../wiki/BaseField-Styling) page to set attributes on other elements.
+```php
+Input::make('Name')
+    ->rootAttr([
+       'x-data' => "{ foo: 'bar'}",
+       'class' => 'border rounded',
+    ])
+    ->inputAttr([
+        'x-init' => "foo = 'baz'"
+    ])
+    ->required(),
+``` 

@@ -63,3 +63,35 @@
 ### `$afterFormView`
 * `$afterFormView = 'path/your-blade-view-name'` 
 * `@include` a blade view after the form, below the buttons.
+* perfect place to include scripts in combination with some input attributes.
+See [BaseField Styling](../wiki/BaseField-Styling) and [BaseField Attributes](../wiki/BaseField-Attributes).
+
+```php
+//in mount()
+$this->afterFormView = 'scripts/name-field';
+
+// in fields()
+Input::make('Name')
+    ->wire('wire:model.defer')
+    ->rootAttr([
+       'x-data' => "foo()",
+       'class' => 'border rounded',
+    ])
+    ->inputAttr([
+        'x-ref' => 'name',
+    ])
+    ->required(),
+```
+
+`resources/views/scripts/name-field.blade.php`
+````blade
+@once
+@push('scripts')
+<script>
+    function foo() {
+        //access this.$refs.name        
+    }
+</script>
+@endpush
+@endonce
+````
