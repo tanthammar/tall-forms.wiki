@@ -10,27 +10,19 @@ composer require blade-ui-kit/blade-icons
 php artisan vendor:publish --tag=blade-icons
 ```
 
-### Create a `svg-icon` class and add it to `app.scss` 
+### Create a `svg-icon` class and add it to `app.scss` or `custom.css` [see Tailwind Config](../wiki/Tailwind-Config)
 By default svg icons looks really bad, you have to make a class to style them properly.
 This is my version that I use in all my projects.
 
-app.scss
 ```css
-// add it between @tailwind components; and @tailwind utilities;
-
-@tailwind components;
-/**
- * Here you would add any of your custom component classes;
- */
 .svg-icon {
   @apply inline-flex align-middle overflow-visible;
   fill: currentColor;
   font-size: inherit;
   margin-top: -0.1rem;
 }
-@tailwind utilities;
 ```
-After editing the tailwind configs, don't forget to compile your css.
+Don't forget to compile your css.
 ```
 npm run dev
 ```

@@ -50,6 +50,18 @@ It covers things like `h-(screen-1.5)`
     },
 ```
 
+### OPTIONAL: Get rid of compiling errors
+- Add `future: {}` to the top of the file, to prepare for future tailwind upgrades. 
+- Remove this if you are unable to run `npm run prod`.
+```js
+module.exports = {
+    future: {
+        removeDeprecatedGapUtilities: true,
+        purgeLayersByDefault: true,
+    },
+    purge: { ...
+```
+
 
 ### Nord theme colors [Link to color palet](https://www.nordtheme.com/docs/colors-and-palettes)
 I made this package for a project that uses the Nord theme.
@@ -97,16 +109,18 @@ If you want to use the Nord theme colors you'll have to add them to the `tailwin
 ### Css needed for AlpineJS
 
 ```css
+@tailwind utilities;
 [x-cloak] {
     display: none;
 }
 ```
 
 ### Optional css: 
-Here are some additional classes I find improves the styling. Add them to your `app.scss`.
-```css
-@tailwind base;
+Here are some additional classes I find improves the styling. 
 
+# Laravel 7
+(uses sass) Add these styles to your `app.scss`.
+```css
 /**
  * Remove the default box-shadow for invalid elements to prevent inputs in Livewire components showing with a red border by default in Firefox.
  * Src: https://github.com/laravel-frontend-presets/tall/issues/7
@@ -119,7 +133,71 @@ input, select, textarea, button, div, a {
         outline: none;
     }
 }
+/**
+* For AlpineJS
+ */
+[x-cloak] {
+    display: none;
+}
+
 ```
+
+
+--------------
+# Laravel 8 
+- (does not use sass anymore) Add support for nested css.
+```
+npm install postcss-nesting
+```
+
+webpack.mix.js
+```js
+const mix = require('laravel-mix');
+const cssNesting = require('postcss-nesting'); //add this
+
+mix.js('resources/js/app.js', 'public/js')
+    .postCss('resources/css/app.css', 'public/css', [
+        require('postcss-import'),
+        cssNesting(),//and this
+        require('tailwindcss'),
+    ]);
+
+
+```
+Create `custom.css` in same folder as `app.css` and add these styles:
+```css
+/**
+ * Remove the default box-shadow for invalid elements to prevent inputs in Livewire components showing with a red border by default in Firefox.
+ * Src: https://github.com/laravel-frontend-presets/tall/issues/7
+ */
+input:invalid, textarea:invalid, select:invalid {
+    box-shadow: none;
+}
+input, select, textarea, button, div, a {
+    &:focus, &:active, &:hover {
+        outline: none;
+    }
+}
+/**
+* For AlpineJS
+ */
+[x-cloak] {
+    display: none;
+}
+
+```
+
+import the custom.css in app.css
+```css
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'custom';
+@import 'tailwindcss/utilities';
+
+```
+
+End instructions for Laravel 8
+--------------------
 
 ### compile css
 After editing the tailwind configs, don't forget to compile your css.
