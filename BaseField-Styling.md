@@ -27,7 +27,9 @@ Input::make('Name')->labelAttr('bg-green-300', false) //replace config
 ```
 
 # Not just for styling, write Alpine in backend
-The methods are not just for styling you can set any attributes on the elements.
+The methods are not just for styling you can set any attributes on the elements. 
+See another example on the [Form Slots](../wiki/Form-Slots) page.
+
 ```php
 Input::make('Name')
     ->rootAttr([

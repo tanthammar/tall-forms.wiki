@@ -54,7 +54,8 @@ public function tel()
 }
 ```
 ### Set attributes on other elements, (write Alpine in backend)
-You can use the methods mentioned on the [Styling](../wiki/BaseField-Styling) page to set attributes on other elements.
+- You can use the methods mentioned on the [Styling](../wiki/BaseField-Styling) page to set attributes on other elements.
+- See another example on the [Form Slots](../wiki/Form-Slots) page.
 ```php
 Input::make('Name')
     ->rootAttr([

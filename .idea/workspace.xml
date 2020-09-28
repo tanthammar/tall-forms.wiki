@@ -5,7 +5,6 @@
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BaseField-Attributes.md" beforeDir="false" afterPath="$PROJECT_DIR$/BaseField-Attributes.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BaseField-Styling.md" beforeDir="false" afterPath="$PROJECT_DIR$/BaseField-Styling.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Form-Slots.md" beforeDir="false" afterPath="$PROJECT_DIR$/Form-Slots.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,7 +50,7 @@
       <workItem from="1601026308162" duration="26906000" />
       <workItem from="1601102115260" duration="5371000" />
       <workItem from="1601112492320" duration="39830000" />
-      <workItem from="1601280481296" duration="1800000" />
+      <workItem from="1601280481296" duration="1986000" />
     </task>
     <servers />
   </component>
