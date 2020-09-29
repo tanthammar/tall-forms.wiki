@@ -31,7 +31,7 @@ default is `config('tall-forms.component-attributes.inline-label-alignment')`.
 - A class to align the label in the label column, 
 - default is `config('tall-forms.component-attributes.field-width')`.
 
-### Other styling options = **tall-forms config file**.
+### Other options and attributes = **tall-forms config file**.
 ```
 php artisan vendor:publish --tag=form-config
 ```

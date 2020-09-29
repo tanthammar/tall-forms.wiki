@@ -12,6 +12,7 @@ Input::make('Search')->wire('wire:model.debounce.750ms')
 ```
 
 ### ->inputAttr(array $attributes)
+- **Do NOT set** any `wire:model...`, use `->wire()` instead. Otherwise, it will be applied twice.
 - Override `field-attribute['input']` in the config file
 - Very powerful feature because you can apply anything here.
 

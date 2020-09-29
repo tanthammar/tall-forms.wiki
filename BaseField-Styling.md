@@ -1,3 +1,5 @@
+# Inline Methods
+
 ### ->fieldWidth(string $class)
 * Default sm:w-2/3
 
@@ -13,7 +15,11 @@ Display the label above the field. Overrides the form component inline attribute
 ### ->class(string $classes, $merge = true)
 * Merge or replace classes on the field wrapper div
 
-# Default styling is made in the config file
+# Extend or override the blade component class
+see [Custom Field](../wiki/Custom-Field) to understand the code structure 
+and [Blade Components](../wiki/Blade-Components) for class names.
+
+# Defaults = the config file
 ```
 php artisan vendor:publish --tag=form-config
 ```
@@ -44,6 +50,8 @@ Input::make('Name')
 
 ### `->inputAttr()`
 - Read about it on the [Attributes](../wiki/BaseField-Attributes) page
+------------
+#### **IMPORTANT!**: Do NOT set any `wire:model...` with these methods, use `wire()` instead, otherwise, it will be applied twice.
 
 ### ->`rootAttr(array $attributes, bool $merge = true)`
 - Override `field-attribute['root']` in the config file
