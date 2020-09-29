@@ -16,8 +16,9 @@ Display the label above the field. Overrides the form component inline attribute
 * Merge or replace classes on the field wrapper div
 
 # Extend or override the blade component class
-see [Custom Field](../wiki/Custom-Field) to understand the code structure 
-and [Blade Components](../wiki/Blade-Components) for class names.
+See [Custom Field](../wiki/Custom-Field) to understand the code structure 
+and [Blade Components](../wiki/Blade-Components) for class names. 
+The docs for each field type also states the name of the corresponding Blade class.
 
 # Defaults = the config file
 ```
