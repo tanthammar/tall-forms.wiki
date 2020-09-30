@@ -15,7 +15,7 @@
 ### Examples
 ```php 
 /**
- * Checboxes, associative array
+ * Checkboxes, associative array
  */
 $options = ['Wifi' => 'wf', 'Bluetooth' => 'bl', 'Ethernet' => 'eth'];
 Checkboxes::make('Checkboxes')

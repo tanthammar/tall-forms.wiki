@@ -272,7 +272,7 @@ class createUser extends Component
     }
 
     /**
-     * Checboxes, associative array
+     * Checkboxes, associative array
      * @return Checkboxes
      */
     public function checkboxes()
