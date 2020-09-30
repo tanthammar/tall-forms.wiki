@@ -101,14 +101,12 @@ Example using an input field based on `MyField` blade component class:
 ```
 
 ### Troubleshooting
-There are several unresolved issues with Livewire (v2), loosing `$this` context. 
+There are a few unresolved issues with Livewire (v2), loosing `$this` context. 
 If you run into errors where you get a message that the **property or method does not exist** in `Livewire\LivewireViewCompilerEngine`, you are probably trying to access <br>`{{$this->someComponentMethod()}}` or `{{$this->someComponentProperty}}` or `{{$someComponentProperty}}`. 
-<br>To get around this propblem, you will have to pass the property from the field blade view to the blade component. 
-I have several open issues on this topic in the Livewire repo. Will update this comment when/if they are resolved.
-* [$this looses its context with nested component in deeply nested layout](https://github.com/livewire/livewire/issues/1653)
-* [$this looses its context depending on where a file input is placed in the component view](https://github.com/livewire/livewire/issues/1401)
+<br>To get around it, you have to pass the property from the field blade view to the blade component. 
 
-Also, I am sad to say that `@entangle`, at the time of writing (2020-09-27), is very unstable. 
+##### Avoid `@entangle`
+`@entangle`is at the time of writing (2020-09-27), somewhat unstable. 
 I would currently not recommend creating any fields that rely on it.
 * [Current `@entangle` issues](https://github.com/livewire/livewire/issues?q=entangle)
 
