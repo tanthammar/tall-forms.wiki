@@ -1,5 +1,5 @@
-1. Make sure to read the [Tailwind Config](../wiki/Tailwind-Config) page
-2. To avoid some issues, add `null` to `$header` and `$slot` in `app.blade.php`
+### 1. Make sure to read the [Tailwind Config](../wiki/Tailwind-Config) page
+### 2. To avoid some issues, add `null` to `$header` and `$slot` in `app.blade.php`
 ```blade
 <!-- Page Heading -->
 <header class="bg-white shadow">
@@ -13,3 +13,6 @@
     {{ $slot ?? null }}
 </main>
 ```
+
+### 3. Register & Login
+With the default installation of Laravel Jetstream you can't access any page without being logged in.
