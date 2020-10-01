@@ -31,8 +31,12 @@ It covers things like `h-(screen-1.5)`
 ```js
     purge: {
         content: [
+            //if Jetstream
+            './vendor/laravel/jetstream/**/*.blade.php',
+            './storage/framework/views/*.php',
+            //endif Jetstream
             './app/**/*.php',
-            './config/tall-forms.php', //your config
+            './config/tall-forms.php', //your config for this package
             './vendor/tanthammar/tall-forms/**/*.php', //this package files
             './resources/**/*.html',
             './resources/**/*.js',
