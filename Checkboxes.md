@@ -35,6 +35,14 @@ Checkboxes::make('Checkboxes')
     ->default(['Wifi']);
 ```
 
+### Optional: `wire:model.defer`
+When a user selects/clicks multiple checkboxes, **fast**, they won't all be selected if the network request is slow.
+To get around it you can set `->wire('wire:model.defer')`. 
+* You will loose realtime validation but the field will be validated when the form is submitted.
+```php 
+Checkboxes::make('Checkboxes')->wire('wire:model.defer');
+```
+
 ### Blade component
 ```blade
 @foreach($field->options as $value => $label)
