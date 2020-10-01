@@ -20,15 +20,15 @@ Can be overridden in field declaration
 
 
 ### string `$inlineLabelAlignment`
-- A class to align the label in the label column, 
-default is `config('tall-forms.component-attributes.inline-label-alignment')`.
+- A class to set the alignment of the label, in the label column, 
+- default is `config('tall-forms.component-attributes.inline-label-alignment')`.
 
 ### string `$labelW`
-- A class to align the label in the label column, 
+- A class to set the width of the label column, 
 - default is ` config('tall-forms.component-attributes.label-width')`.
 
 ### string `$fieldW`
-- A class to align the label in the label column, 
+- A class to set the width of the field column, 
 - default is `config('tall-forms.component-attributes.field-width')`.
 
 ### Other options and attributes = **tall-forms config file**.

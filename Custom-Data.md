@@ -28,7 +28,7 @@ public function saveFoo($validated_value)
     }
 ```
 
-# `view(string $bladefile)`
+### `view(string $bladefile)`
 A nice combination is to use the custom property together with a custom view. This way you can make any field you want.
 
 ```php

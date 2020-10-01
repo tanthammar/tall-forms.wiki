@@ -31,9 +31,12 @@ public function fields()
     }
 ```
 
-### `onUpdateModel($validated_data)` & `onCreateModel($validated_data)`
-* When a form is submitted, the TallForm traits calls one of these methods based on `$model->exists`
+### `onUpdateModel($validated_data)` AND/OR `onCreateModel($validated_data)`
+* When a form is submitted, the TallForm traits calls **one** of these methods based on `$model->exists`
+* `onCreateModel()` is mandatory, in a form where the model doesn't exist when the form mounts.
 * the `onUpdateModel()` is **optional**. See [Lifecycle Hooks](../wiki/Lifecycle-Hooks). 
+
+This is how the form component evaluates which method to call.
 ```php 
     filled($this->model) && $this->model->exists ? $this->onUpdateModel($model_fields_data) : $this->onCreateModel($model_fields_data);
 ```

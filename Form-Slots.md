@@ -39,7 +39,7 @@
     @include($headView)
 @endif
 ```
-### `$footerView` or `$formTitle` and `$formSubtitle`
+### `$footerView` or `$formFooterTitle` and `$formFooterSubtitle`
 ![FooterTitle](../wiki/footer-title.png)
 * `$footerView = 'path/your-blade-view-name'` `@include` a blade view in the `$footerView` form slot, **above the buttons**. 
 * `$formFooterTitle`, displayed above the buttons if `!$footerView`

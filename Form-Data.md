@@ -12,11 +12,8 @@ public array $custom_data = [];
 ### Model
 The model you pass in the `mount_form($model)` method is accessed as `$this->model`
 
-### Exception
-The `FileUpload` field is an exception. Livewire v2 requires you to define the property on the component.
-This data is never available in the `form_data` property, you access it with `$this->foo`.
 
-Example
+### Example
 
 ```php
     public function onCreateModel()
@@ -28,3 +25,7 @@ Example
         $this->model = User::create($validated_data);
     }
 ```
+
+### FileUpload fields
+This data is never available in the `form_data` property, you access it with `$this->foo` 
+because Livewire v2 requires you to define the property on the component.
