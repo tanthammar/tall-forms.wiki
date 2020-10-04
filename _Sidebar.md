@@ -24,6 +24,7 @@
         * [Attributes](../wiki/BaseField-Attributes)
         * [Validation](../wiki/BaseField-Validation)
         * [Styling](../wiki/BaseField-Styling)
+            * [Vertical Spacing](../wiki/Vertical Spacing)
 * Field types
     * [Checkbox](../wiki/Checkbox)
     * [Checkboxes](../wiki/Checkboxes)

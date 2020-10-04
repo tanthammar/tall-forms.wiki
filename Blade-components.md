@@ -19,7 +19,8 @@ Config file
     'select' => Components\Select::class,
 ]
 ```
-
+### How to extend a field component
+**See [Vertical Spacing Example](..wiki/Vertical-Spacing).**
 
 This package also includes some tall-stack form components that you can use anywhere in your project (without making a form).
 Registered blade components in the packages service provider.

@@ -2,6 +2,11 @@
 You do not have to create code for labels, help or error messages when creating custom fields.
 They are handled by this package. All fields are automatically wrapped with the default field slots.
 
+### Extend existing component, instead of creating a custom field
+If you are looking to change the styling of an existing field it is enough 
+to extend the fields blade component. 
+**See [Vertical Spacing Example](..wiki/Vertical-Spacing).**
+
 ### 1. Create a `class` that extends `Tanthammar\TallForm\BaseField`
 * Name your class in a **non-conflicting** and **descriptive** way
 * add the `$type` property, **naming rule** = slug casing the class name.
