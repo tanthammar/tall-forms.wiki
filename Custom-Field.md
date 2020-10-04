@@ -94,7 +94,7 @@ Example using an input field based on `MyField` blade component class:
 
 
 #### 5. Create the field blade view
-* `resources/views/fields/my-field.blade.php`. _**Name the view the same as the field `$type`**_.
+* `resources/views/vendor/tall-forms/fields/my-field.blade.php`. _**Name the view the same as the field `$type`**_.
 * use the blade component you just created
 ```
 <x-my-component :field="$field" :temp-key="$temp_key" />
