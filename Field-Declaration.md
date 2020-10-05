@@ -17,7 +17,7 @@ Basic field example:
     
 Relationship field example:
 ```php
-$brand_options = Brand::orderBy('name')->get()->pluck('id', 'name')->all();
+$brand_options = Brand::orderBy('name')->pluck('id', 'name');
 
 Select::make('Brand', 'brand_id')
     ->options($brand_options)

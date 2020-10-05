@@ -3,8 +3,9 @@
 
 # Additional methods
 
-### ->options(array $options = [ ])
-* Flat key => value based Array.
+### ->options($options)
+* A list or flat key => value based Array, Collection or Closure.
+* `@param array|\Closure|\Illuminate\Support\Collection $options`
 * You can use a component method that returns an array; ->options($this->someMethod())
 
 ### ->callableOptions(callable $callable)

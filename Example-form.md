@@ -4,10 +4,8 @@ public $photos;
 
 public function fields()
 {
-    $brand_options = Brand::orderBy('name')->get()->pluck('id', 'name')->all();
-
     return [
-        Select::make('Brand', 'brand_id')->options($brand_options)->help('Please select a brand.'),
+        Select::make('Brand', 'brand_id')->options(Brand::pluck('id', 'name'))->help('Please select a brand.'),
         Input::make('Name')->rules(['required', Rule::unique('cars', 'name')->ignore($this->model->id)]),
         Select::make('Color')->options(['Red', 'Green', 'Blue']),
         Repeater::make('Owners')->fields([

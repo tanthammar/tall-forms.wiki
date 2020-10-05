@@ -7,8 +7,9 @@
 * Display a message when no item is selected.
 
 
-### ->options(array $options = [])
-* Flat key => value based Array, or simple list.
+### ->options($options)
+* A list or flat key => value based Array, Collection or Closure.
+* `@param array|\Closure|\Illuminate\Support\Collection $options`
 * You can use a component method that returns an array; ->options($this->someMethod())
 
 ### ->callableOptions(callable $callable)
