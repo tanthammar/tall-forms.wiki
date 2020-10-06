@@ -5,6 +5,9 @@
     public bool $showGoBack = true;
     public string $onKeyDownEnter;
 
+// see Field/Base Field/Validation
+    public bool $labelsAsAttributes = true;
+
 // see form Data
     public Model $model;
     public array $form_data;
