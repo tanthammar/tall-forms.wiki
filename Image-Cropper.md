@@ -32,7 +32,7 @@
 ### ->circle()
 * Circular cropper shape
 
-### ->function square()
+### ->square()
 * Square cropper shape
 
 ### Example
