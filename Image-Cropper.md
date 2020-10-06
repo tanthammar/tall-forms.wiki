@@ -71,13 +71,13 @@ and save the field value as a valid url.
 />
 ```
 
-### Styling
+### Styling = Blade component
 Extend Blade component (or override in config file)
 ```
 Tanthammar\TallForms\Components\ImageCropper::class
 ```
 
-### Config file
+### Button translations = config file
 ```js
  //form buttons translations
     'save' => 'global.save',
