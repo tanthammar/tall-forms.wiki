@@ -31,7 +31,7 @@
     * DatePicker
     * [FileUpload](../wiki/FileUpload)
     * [Honeypot](../wiki/Honeypot)
-    * ImageCropper
+    * [ImageCropper](../wiki/Image-Cropper)
     * [Input](../wiki/Input)
     * [KeyVal](../wiki/KeyVal) (Array)
     * [Radio](../wiki/Radio)
