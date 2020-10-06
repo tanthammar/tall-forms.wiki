@@ -1,6 +1,5 @@
 ![livewire-image-cropper](https://user-images.githubusercontent.com/21239634/91200464-7f98f100-e6ff-11ea-833b-b49c1cb986be.gif)
 
-
 # Help wanted
 - There is a JS error in browser console, that I haven't resolved. 
 Would love some assistance to solve it! 
@@ -62,6 +61,11 @@ public function saveSingleBase64($base64png) {
     //validate and save as an image url on the model
 }
 ```
+
+# Existing files
+This field loads an existing image if it is a valid image url. 
+It is up to you to load the field correctly 
+and save the field value as a valid url. 
 
 ### Blade component
 ```blade
