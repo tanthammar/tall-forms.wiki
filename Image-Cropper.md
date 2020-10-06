@@ -1,10 +1,5 @@
 ![livewire-image-cropper](https://user-images.githubusercontent.com/21239634/91200464-7f98f100-e6ff-11ea-833b-b49c1cb986be.gif)
 
-# Help wanted
-- There is a JS error in browser console, that I haven't resolved. 
-Would love some assistance to solve it! 
-- **Everything is working**, so the error doesn't seem to affect anything, but it's annoying. 
-
 # Requirements
 - `@stack('styles')` in the head of your app layout, 
 - `@stack('scripts')` **after** Livewire and AlpineJS script tags.
@@ -90,3 +85,8 @@ Tanthammar\TallForms\Components\ImageCropper::class
     'delete' => 'global.delete',
     'edit' => 'global.edit',
 ```
+
+# Help wanted
+- There is a JS error in browser console, that I haven't resolved. 
+Would love some assistance to solve it! 
+- **Everything is working**, so the error doesn't seem to affect anything, but it's annoying. 
