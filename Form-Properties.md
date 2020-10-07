@@ -1,5 +1,6 @@
 ```php 
 // this page
+    public bool $showSave = true;
     public bool $showDelete = true;
     public bool $showReset = true;
     public bool $showGoBack = true;
@@ -40,12 +41,17 @@
     public string $wrapViewPath;
 ```
 
+### bool `$showSave`
+Show the forms **save** button. 
+See [Form Methods](../wiki/Form-Methods) page.
+
 ### bool `$showDelete`
 Show the forms **delete** button. 
-See Form Methods page.
+See [Form Methods](../wiki/Form-Methods) page.
 
 ### bool `$showReset`
-Show the forms **reset** button that automatically resets the form fields to the **models initial value** or **each fields default value**.
+Show the forms **reset** button that automatically resets 
+the form fields to the **models initial value** or **each fields default value**.
 
 ### bool `$showGoBack`
 Show the forms **save and go back** button.
