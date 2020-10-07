@@ -1,8 +1,8 @@
 # Component validation attributes
 You can use the field **labels**, or the field **keys** as attributes for validation messages. 
-Default setting is to use the field labels.
+Default setting is to use the field labels. This can be overridden per field.
 
-You can change this setting globally in the `config` file, or in the form components `mount()` method.
+You can change this setting globally in the `config` file, or in the form components `mount()` method. 
 ```php
 // in tall-forms config
 'field-labels-as-validation-attributes' => true,
@@ -13,6 +13,9 @@ $this->$labelsAsAttributes = false;
 ```
 
 # BaseField attributes
+
+### ->keyAsAttribute()
+Use the field `$key`, as attribute for validation messages. This overrides the component `$labelsAsAttributes` setting.
 
 ### ->errorMsg(string $string)
 Add a custom error message displayed on field validation error
