@@ -14,7 +14,9 @@ Input::make('Search')->wire('wire:model.debounce.750ms')
 ### ->inputAttr(array $attributes)
 - **Do NOT set** any `wire:model...`, use `->wire()` instead. Otherwise, it will be applied twice.
 - Override `field-attribute['input']` in the config file
-- Very powerful feature because you can apply anything here.
+- A very powerful feature because you can apply anything here.
+- Some custom fields does not have this method, like `SpatieTags`, `FileUpload` and `Trix`, 
+as it could break their functionality.
 
 This is a somewhat ridiculous example just to show the power you have with the `inputAttr()`.
 In this example Livewire sets the initial value to `3`, 
