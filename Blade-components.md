@@ -51,6 +51,3 @@ properties with default values and options
 
 ### Notification component
 [See Notifications](../wiki/Notification-trait)
-
-### Renderless version
-If you want to use renderless components in your project I recommend the Laravel BladeUI kit.

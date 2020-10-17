@@ -67,7 +67,7 @@ module.exports = {
 ```
 
 
-### Nord theme colors [Link to color palet](https://www.nordtheme.com/docs/colors-and-palettes)
+### Nord theme colors [Link to color palette](https://www.nordtheme.com/docs/colors-and-palettes)
 I made this package for a project that uses the Nord theme.
 * **If you don't want the Nord theme:** 
 _All Nord theme colors are replaceable in the config file_, publish it and find "night", "snow", "frost" and "aurora". Pay special attention to the button component classes.
