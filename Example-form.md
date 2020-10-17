@@ -55,9 +55,9 @@ A form with almost every field
 ```php
 <?php
 
-namespace App\Http\Livewire\Forms;
+namespace App\Http\Livewire\Form;
 
-use App\User;
+use App\Models\User;
 use Illuminate\Validation\Rule;
 use Livewire\Component;
 use Livewire\WithFileUploads;

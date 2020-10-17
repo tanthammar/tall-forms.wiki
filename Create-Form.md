@@ -1,9 +1,9 @@
 # Making Form Components
 Using the `make` command:
 
-    php artisan make:tall-form UserCreateForm --model=User --path=App --action=create
+    php artisan make:tall-form createUser --model=User --path=Forms --action=create
 
-That command would create a new form component in `app/Http/Livewire/App` folder.
+That command would create a new form component in `app/Http/Livewire/Forms` folder.
 
 ## Make command options:
 
@@ -18,14 +18,14 @@ That command would create a new form component in `app/Http/Livewire/App` folder
 
 After making a component, you may want to edit the `fields`, `onCreateModel`, `onUpdateModel`, and `formTitle` methods:
 ```php
-namespace App\Http\Livewire\App;
+namespace App\Http\Livewire\Forms;
 
-use App\User;
+use App\Models\User;
 use Livewire\Component;
 use Tanthammar\TallForms\Input;
 use Tanthammar\TallForms\TallForm;
 
-class UserCreateForm extends Component
+class createUser extends Component
 {
     use TallForm;
 
@@ -77,7 +77,7 @@ in the artisan `make:tall-form` command.
 With the default `path` set to `App/Http/Livewire/Forms`, it would look like this:
 
 ```blade
-<livewire:forms.user-create-form :user="$user"/>
+<livewire:forms.create-user :user="$user"/>
 ```
 
 # Stubs
@@ -86,6 +86,6 @@ Make sure to pass the `--action` parameter in the make command.
 
 The `--action=create` stub is suitable for forms with optional route model binding, example:
 ```php
-Route::get('/user/{user?}', UserForm::class);
+Route::get('/user/{user?}', CreateUser::class);
 ```
 Read more about [route model binding ->](../wiki/Model-binding)
