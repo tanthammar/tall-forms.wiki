@@ -149,8 +149,8 @@ Both versions of the Trix fields shares the same markup
 ```
 
 ### Styling
-Both versions of the Trix fields shares the same Blade component class
-Extend Blade component (or override in config file)
+Both versions of the Trix fields shares the same Blade component class, 
+extend it, or override in config file.
 ```
 Tanthammar\TallForms\Components\Trix::class
 ```
