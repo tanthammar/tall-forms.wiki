@@ -11,6 +11,8 @@
 
 # Requirements
 - Requires Spatie Laravel Tags
+- Tested with "spatie/laravel-tags": "^2.7.2"
+- Tested with "spatie/laravel-translatable": "^4.5.0"
 
 # Default settings
 - placeholder = "Add tag ..."

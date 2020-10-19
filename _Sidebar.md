@@ -43,7 +43,7 @@
     * Multiselect
     * [SpatieTags](../wiki/SpatieTags)
     * [Textarea](../wiki/Textarea)
-    * Trix
+    * [Trix](../wiki/Trix)
     * [Custom Field](../wiki/Custom-Field)
 * [Example Form](../wiki/Example-form)
 * [Blade Components](../wiki/Blade-components)
