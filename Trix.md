@@ -139,6 +139,7 @@ public function updatedTrixUpload($file)
 -------------
 
 ### Blade component
+Both versions of the Trix fields shares the same markup
 ```blade
 <x-tall-trix
     :field="$field"
@@ -148,6 +149,7 @@ public function updatedTrixUpload($file)
 ```
 
 ### Styling
+Both versions of the Trix fields shares the same Blade component class
 Extend Blade component (or override in config file)
 ```
 Tanthammar\TallForms\Components\Trix::class
