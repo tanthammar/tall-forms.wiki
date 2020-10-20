@@ -37,10 +37,10 @@ Add the `custom()` option if you need to format the trix-input (html) before sav
 
 # Trix with file upload - sponsors only
 Please [sponsor this package](https://github.com/sponsors/tanthammar) in order to get access to this field. 
+The **documentation** for this version of the Trix field, is available in the sponsor repository.
 <br>
 ![TrixAttachment](../wiki/trix-attachment.png)
-### Documentation
-The documentation for this field is available in the sponsor repository.
+
 
 ### Blade component
 Both versions of the Trix fields shares the same markup
