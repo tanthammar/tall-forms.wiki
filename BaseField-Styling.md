@@ -23,7 +23,12 @@ See [Custom Field](../wiki/Custom-Field) to understand the code structure
 and [Blade Components](../wiki/Blade-Components) for class names. 
 The docs for each field type also states the name of the corresponding Blade class.
 
-# Defaults = the config file
+
+# Theme
+Most styling can be customized in the theme css file.
+
+
+# The config file
 ```
 php artisan vendor:publish --tag=tall-form-config
 ```
