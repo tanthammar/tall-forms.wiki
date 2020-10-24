@@ -9,8 +9,9 @@ The package provides a theme file. You can easily create your own themes by copy
 ### 1. Support `@apply` with complex classes for Tailwind v1.x
 If you are on Tailwind 1.x you need to add support for `@apply` with complex classes, 
 including responsive and pseudo-class variants. 
+
 This will be available under a feature flag in Tailwind 1.x until it becomes 
-the **_default in Tailwind 2.0_**. [src ->](https://github.com/tailwindlabs/tailwindcss/pull/2159)
+the **_default in Tailwind 2.0_**. [src](https://github.com/tailwindlabs/tailwindcss/pull/2159)
 
 Adding this to `tailwind.config.js` means that you can use complex classes like `:hover`, :`sm` and `:focus` with `@apply`
 ```js 
