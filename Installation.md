@@ -34,6 +34,8 @@ php artisan vendor:publish --tag=tall-form-config
 If you publish the views you are on your own, 
 and it will be hard to maintain them to match this package frequent updates.
 
+- Most styling can be customized in the theme css
+
 - Each field has a lot of styling options that hopefully covers your needs, 
 if not - please create a feature or PR. 
 
