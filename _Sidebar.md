@@ -6,7 +6,7 @@
     * [Icons](../wiki/Icons)
     * [Wrapper Layout](../wiki/Wrapper-Layout)
     * [Laravel 8 Jetstream](../wiki/Laravel-8-Jetstream)
-    * [v4 Upgrade Guide](../wiki/v4-upgrade-guide)
+    * [v5 Upgrade Guide](../wiki/v5-upgrade-guide)
 * Form component
     * [Create Form](../wiki/Create-Form)
     * [Model binding](../wiki/Model-binding)
