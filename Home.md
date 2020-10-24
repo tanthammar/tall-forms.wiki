@@ -18,7 +18,8 @@ Auto-generate responsive Laravel Livewire (TALL-stack) form components with real
 - [Contributions](https://github.com/tanthammar/tall-forms/pulls)
 
 # Features
-* Laravel 7 Blade form components
+* No need to create any blade views
+* Laravel Blade components
 * Laravel Nova like syntax to auto generate TALL-stack forms
 
 # Status
