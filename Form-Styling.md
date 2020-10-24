@@ -31,7 +31,16 @@ Can be overridden in field declaration
 - A class to set the width of the field column, 
 - default is `config('tall-forms.component-attributes.field-width')`.
 
+### Styling
+- Most styling is made in the theme file
+- Some parts of the main form component has Blade component classes you can extend or replace
+- You can (**not recommended**) publish the views 
+```
+php artisan vendor:publish --tag=tall-form-views 
+```
+
 ### Other options and attributes = **tall-forms config file**.
+Please read more on the BaseField/Attributes AlpineJS page
 ```
 php artisan vendor:publish --tag=tall-form-config
 ```
