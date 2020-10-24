@@ -10,6 +10,7 @@ Config file
     'label-field-wrapper' => Components\LabelFieldWrapper::class,
     'field-root' => Components\FieldRoot::class,
     'input' => Components\Input::class,
+    'image-cropper' => Components\ImageCropper::class,
     'range' => Components\Range::class,
     'textarea' => Components\Textarea::class,
     'checkbox' => Components\Checkbox::class,
@@ -17,6 +18,8 @@ Config file
     'radio' => Components\Radio::class,
     'file-upload' => Components\FileUpload::class,
     'select' => Components\Select::class,
+    'search' => Components\Search::class,
+    'trix' => Components\Trix::class,
 ]
 ```
 
