@@ -1,4 +1,4 @@
-### `default($default)`
+### `->default($default)`
 - Sets the default value to use for the field. **`$default`** = The default value.
 - Used by the reset button if no value exists on the model.
 ```php

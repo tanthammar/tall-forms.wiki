@@ -2,6 +2,7 @@
     * [Requirements](../wiki/Requirements)
     * [TALL-forms](../wiki/Installation)
     * [Tailwind Config](../wiki/Tailwind-Config)
+    * [Theme](../wiki/Theme)
     * [Icons](../wiki/Icons)
     * [Wrapper Layout](../wiki/Wrapper-Layout)
     * [Laravel 8 Jetstream](../wiki/Laravel-8-Jetstream)
@@ -21,7 +22,7 @@
     * [Conditional Field](../wiki/Conditional-Field)
     * BaseField
         * [Slots](../wiki/BaseField-Slots)
-        * [Attributes](../wiki/BaseField-Attributes)
+        * [Attributes, AlpineJS](../wiki/BaseField-Attributes)
         * [Validation](../wiki/BaseField-Validation)
         * [Styling](../wiki/BaseField-Styling)
             * [Vertical Spacing](../wiki/Vertical-Spacing)

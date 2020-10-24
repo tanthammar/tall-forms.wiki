@@ -1,7 +1,7 @@
 # Inline Methods
 
 ### ->fieldWidth(string $class)
-* Default sm:w-2/3
+* Default `w-full sm:w-2/3`. `$class` will be appended to `w-full`.
 
 ### ->inline()
 Display the label to the left of the field. Overrides the form component inline attribute.
@@ -15,6 +15,9 @@ Display the label above the field. Overrides the form component inline attribute
 ### ->class(string $classes, $merge = true)
 * Merge or replace classes on the field wrapper div
 
+### ->labelClass(string $classes, $merge = true)
+- Merge or replace the theme `tall-forms-label` class
+
 # Extend or override the blade component class
 See [Custom Field](../wiki/Custom-Field) to understand the code structure 
 and [Blade Components](../wiki/Blade-Components) for class names. 
@@ -22,7 +25,7 @@ The docs for each field type also states the name of the corresponding Blade cla
 
 # Defaults = the config file
 ```
-php artisan vendor:publish --tag=form-config
+php artisan vendor:publish --tag=tall-form-config
 ```
 
 # Override configs on individual fields
@@ -72,17 +75,8 @@ Input::make('Name')
 ### ->`belowWrapperAttr(array $attributes, bool $merge = true)`
 - Override `field-attribute['below-wrapper']` in the config file
 
-### ->`afterAttr(array $attributes, bool $merge = true)`
-- Override `field-attribute['after']` in the config file
-
 ### ->`afterTextAttr(array $attributes, bool $merge = true)`
 - Override `field-attribute['after-text']` in the config file
-
-### ->`labelAttr(array $attributes, bool $merge = true`)
-- Override `field-attribute['label']` in the config file
-
-### ->`labelSuffixAttr(array $attributes, bool $merge = true`)
-- Override `field-attribute['label-suffix']` in the config file
 
 ### ->`afterLabelAttr(array $attributes, bool $merge = true)`
 - Override `field-attribute['after-label']` in the config file

@@ -28,7 +28,7 @@ You'll need to add `@stack('scripts')` and `@stack('styles')`, blade directives 
 
 # Publishing the config file (Recommended):
 ```
-php artisan vendor:publish --tag=form-config
+php artisan vendor:publish --tag=tall-form-config
 ```
 # Publishing the form view files (NOT Recommended):
 If you publish the views you are on your own, 
@@ -41,5 +41,5 @@ if not - please create a feature or PR.
 
 If you still decide to publish the views it would be a good idea to watch this package for changes.
 ```
-php artisan vendor:publish --tag=form-views
+php artisan vendor:publish --tag=tall-form-views
 ```

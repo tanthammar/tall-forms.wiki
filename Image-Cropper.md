@@ -20,7 +20,8 @@
  * Omit this method if you import the scripts yourself, https://github.com/Foliotek/Croppie
          
 ### ->thumbnail(string $class)
-* Image preview size (class) in relation to its container
+* Image preview size (class) in relation to its container. 
+* Default = `w-full h-full`.
 
 
 ### ->width(int $pixels)
@@ -86,7 +87,3 @@ Tanthammar\TallForms\Components\ImageCropper::class
     'edit' => 'global.edit',
 ```
 
-# Help wanted
-- There is a JS error in browser console, that I haven't resolved. 
-Would love some assistance to solve it! 
-- **Everything is working**, so the error doesn't seem to affect anything, but it's annoying. 

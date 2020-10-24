@@ -33,5 +33,5 @@ Can be overridden in field declaration
 
 ### Other options and attributes = **tall-forms config file**.
 ```
-php artisan vendor:publish --tag=form-config
+php artisan vendor:publish --tag=tall-form-config
 ```

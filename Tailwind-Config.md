@@ -2,9 +2,11 @@
 The default styling is based on an installation of TailwindUI. You'll have to adjust the components and config if you use a standard Tailwindcss installation.
 ### Install Tailwind UI - [follow these instructions ->](https://tailwindui.com/documentation)
 ###      **OR** 
-### Install the Tailwind form plugin
-The form plugin is included in TailwindUI so you do not need to install if you own a TailwindUI license.
-Install the plugin
+### Install the Tailwind custom form plugin
+The **custom form plugin is included in TailwindUI** so you do not need to install if you own a TailwindUI license.
+
+
+Install the custom form plugin
 ```
     npm install @tailwindcss/custom-forms --save-dev
 ```
@@ -19,14 +21,10 @@ module.exports = {
 }
 ```
 
-### Modify tailwind.config.js
-Modify the **purge-css** options in `tailwind.config.js`. 
-
-#### purge, content:
-Add this package path, and your own config file to make sure the classes aren't removed when purging the css.
-
-#### purge, options:
-This is a slightly extended version of the default purge-css settings. 
+# Modify tailwind.config.js
+### Modify the **purge-css** options in `tailwind.config.js`. 
+- **purge, `content`:** Add this package path, and your own config file to make sure the classes aren't removed when purging the css.
+- **purge, `options`:** This is a slightly extended version of the default purge-css settings. 
 It covers things like `h-(screen-1.5)`
 ```js
     purge: {
@@ -111,19 +109,21 @@ If you want to use the Nord theme colors you'll have to add them to the `tailwin
 ```
 
 ### Css needed for AlpineJS
-
+Add this to your app.scss or app.css after `@tailwind components`
 ```css
-@tailwind utilities;
+/**
+* For AlpineJS
+ */
 [x-cloak] {
     display: none;
 }
 ```
 
-### Optional css: 
-Here are some additional classes I find improves the styling. 
+# Optional css: 
 
-# Laravel 7
-(uses sass) Add these styles to your `app.scss`.
+## Laravel 7 (Laravel 8 further down the page)
+- Here are some additional classes I find improves the styling. 
+- (uses sass) Add these styles to your `app.scss`.
 ```css
 /**
  * Remove the default box-shadow for invalid elements to prevent inputs in Livewire components showing with a red border by default in Firefox.
@@ -137,18 +137,13 @@ input, select, textarea, button, div, a {
         outline: none;
     }
 }
-/**
-* For AlpineJS
- */
-[x-cloak] {
-    display: none;
-}
 
 ```
 
 
 --------------
 # Laravel 8 
+- Here are some additional classes I find improves the styling. 
 - (does not use sass anymore) Add support for nested css.
 ```
 npm install postcss-nesting
@@ -182,12 +177,6 @@ input, select, textarea, button, div, a {
         outline: none;
     }
 }
-/**
-* For AlpineJS
- */
-[x-cloak] {
-    display: none;
-}
 
 ```
 
@@ -208,3 +197,5 @@ After editing the tailwind configs, don't forget to compile your css.
 ```
 npm run dev
 ```
+
+# [Next -> install the form theme](../wiki/Theme)
