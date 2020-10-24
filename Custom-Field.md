@@ -5,7 +5,7 @@ They are handled by this package. All fields are automatically wrapped with the 
 ### Extend existing component, instead of creating a custom field
 If you are looking to change the styling of an existing field it is enough 
 to extend the fields blade component. 
-**See [Vertical Spacing Example](..wiki/Vertical-Spacing).**
+**See [Blade Components](..wiki/Blade-components).**
 
 ### 1. Create a `class` that extends `Tanthammar\TallForm\BaseField`
 * Name your class in a **non-conflicting** and **descriptive** way
