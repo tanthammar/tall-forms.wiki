@@ -4,7 +4,7 @@ The layout can be placed anywhere in your project.
 You can define a default layout in the config file, or dynamically in your forms `mount()` method.
 
 ### Parameters
-- bool `$wrapWithLayout`
+- bool `$wrapWithView`
     - **default** = `true`
 - string `$wrapViewPath`
     - **default** = `config('tall-forms.wrap-view-path')`
