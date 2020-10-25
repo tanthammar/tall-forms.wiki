@@ -34,7 +34,7 @@ _**This example assumes you already have an `app.blade.php `file with a `{{$slot
 
 
 ### 1. Create a default blade component for your layout
-**`resources/views/components/pages/default.blade.php`**
+#### `resources/views/components/pages/default.blade.php`
 
 This is your page design file. It will be used to wrap your forms. You will want to add:
 - `$slot` for the `$formTitle`
@@ -73,6 +73,7 @@ Here is an example of a very, very simple page layout:
 ``` 
 
 ### 2. Create a view for the form component
+#### `resources/views/wrapper-layout.blade.php`
 You can override the default view by creating `wrapper-layout.blade.php` in `resources/views/`.
 Based on this example the view could look like this:
 ```blade
@@ -84,7 +85,7 @@ Based on this example the view could look like this:
 ```
 If you name your file or use a different path you can update the `config-file`:
 ```
-//A Laravel 7 blade component to wrap your form if $spaMode = true, see documentation
+//A Laravel 7 blade component to wrap your form if $wrapWithView = true, see documentation
 'wrap-view-path' => 'path.and-name-to-your-blade-file',
 ```
 Or you can dynamically set it in the forms `mount()` method
