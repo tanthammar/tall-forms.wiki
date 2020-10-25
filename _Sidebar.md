@@ -4,8 +4,8 @@
     * [Tailwind Config](../wiki/Tailwind-Config)
     * [Theme](../wiki/Theme)
     * [Icons](../wiki/Icons)
-    * [Wrapper Layout](../wiki/Wrapper-Layout)
     * [Laravel 8 Jetstream](../wiki/Laravel-8-Jetstream)
+    * [Wrapper Layout](../wiki/Wrapper-Layout)
     * [v5 Upgrade Guide](../wiki/v5-upgrade-guide)
 * Form component
     * [Create Form](../wiki/Create-Form)

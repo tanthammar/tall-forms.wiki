@@ -3,31 +3,24 @@ You can create a default view with a layout to wrap your form with.
 The layout can be placed anywhere in your project. 
 You can define a default layout in the config file, or dynamically in your forms `mount()` method.
 
-### Parameters
+### Livewire routes – Full-Page components [v2 docs->](https://laravel-livewire.com/docs/2.x/rendering-components#page-components)
+The wrapper layout is extremely useful if you want to use routes to load a Livewire full-page component.
+Example
+```php
+Route::get('/user/{user?}', UserForm::class);
+```
+
+### Form component parameters
 - bool `$wrapWithView`
     - **default** = `true`
 - string `$wrapViewPath`
     - **default** = `config('tall-forms.wrap-view-path')`
     - used as `@include($wrapViewPath)`
     
-### Requirements
-The view file must contain:
-```blade
-@include('tall-forms::form')
-```
-
-### Defaults
+### Configuration
 You can set a default layout in the `config/tall-forms.php` file. This is the default setting.
 ```
 'wrap-view-path' => 'tall-forms::wrapper-layout',
-```
-
-
-# Livewire routes – Full-Page components [v2 docs->](https://laravel-livewire.com/docs/2.x/rendering-components#page-components)
-The wrapper layout is extremely useful if you want to use routes to load a Livewire full-page component.
-Example
-```php
-Route::get('/user/{user?}', UserForm::class);
 ```
 
 # Example setup
@@ -36,7 +29,9 @@ When loading full-page components via routes,
 Livewire expects an `app.blade.php` file in your layouts directory with `{{$slot}}`. 
 _(You can pass another layout see the Livewire main docs)_ 
 
-This example assumes you already have an `app.blade.php `file with a `{{$slot}}` and Livewire correctly installed.
+_**This example assumes you already have an `app.blade.php `file with a `{{$slot}}` and Livewire correctly installed.**_
+
+
 
 ### 1. Create a default blade component for your layout
 **`resources/views/components/pages/default.blade.php`**
@@ -44,6 +39,12 @@ This example assumes you already have an `app.blade.php `file with a `{{$slot}}`
 This is your page design file. It will be used to wrap your forms. You will want to add:
 - `$slot` for the `$formTitle`
 - default `$slot`, where your form will be rendered
+
+#### Requirements
+Your view file must contain:
+```blade
+@include('tall-forms::form')
+```
 
 Here is an example of a very, very simple page layout:
 
