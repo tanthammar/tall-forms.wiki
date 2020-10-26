@@ -1,4 +1,4 @@
-# Install BladeUI icons
+## 1. Install BladeUI icons
 
 ```
 php artisan config:clear
@@ -10,7 +10,7 @@ composer require blade-ui-kit/blade-icons
 php artisan vendor:publish --tag=blade-icons
 ```
 
-# Apply svg class
+## 2. Set class in config
 By default svg icons looks really bad, 
 this package provides an `svg-icon` class (in the theme css), 
 to style them properly. 
@@ -31,29 +31,12 @@ This is how my config/blade-icons.php looks like:
  ];
 ```
 
-# Required Icons
+## 3. Publish the required icons
 - Publish the default svg icons needed for this package.
 - They will be published to `resources/svg/tall-forms`
-- Customize the icons by replacing the files, or, by changing the path in the `config/tall-forms` file
 ```
 php artisan vendor:publish --tag=tall-form-icons
 ```
 
-
-#Tips
-**ALWAYS** add a width and height class. The default svg-icon class we just created does not cover sizing.
-Example: 
-```blade
-@svg('arrow-up', 'h-4 w-4')
-```
-
-### Custom icon path example
-In my project I use fontawesome pro and I like the `light` icons. 
-To make it easy to read the code I keep the fontawesome folder structure, 
-so I created a `light` folder in `resources/svg` where I copied all icons for this package. 
-Many of the examples in this wiki are therefore based on that setup. 
-
-With that folder structure, I would include the "arrow-up" icon like this.
-```blade
-@svg('light/arrow-up', 'h-4 w-4')
-```
+### 4. Custom icons
+Customize the icons by replacing the files, or, by changing the path in the `config/tall-forms` file
