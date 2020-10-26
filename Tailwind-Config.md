@@ -78,8 +78,8 @@ Add this to your app.scss or app.css after `@tailwind components`
 # Optional css: 
 
 ## Laravel 7 (Laravel 8 further down the page)
-- Here are some additional classes I find improves the styling. 
-- (uses sass) Add these styles to your `app.scss`.
+- Here are some _optional_ classes I find improves the styling and fixes an issue in Firefox 
+- Add these styles to your `app.scss`. If you don't use sass, read the Laravel 8 instructions below.
 ```css
 /**
  * Remove the default box-shadow for invalid elements to prevent inputs in Livewire components showing with a red border by default in Firefox.
@@ -98,9 +98,8 @@ input, select, textarea, button, div, a {
 
 
 --------------
-# Laravel 8 
-- Here are some additional classes I find improves the styling. 
-- (does not use sass anymore) Add support for nested css.
+# Laravel 8, add support for nested css
+You must add support for nested css
 ```
 npm install postcss-nesting
 ```
@@ -119,6 +118,7 @@ mix.js('resources/js/app.js', 'public/js')
 
 
 ```
+Here are some _optional_ classes I find improves the styling and fixes an issue in Firefox
 Create `custom.css` in same folder as `app.css` and add these styles:
 ```css
 /**
