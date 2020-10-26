@@ -75,31 +75,10 @@ Add this to your app.scss or app.css after `@tailwind components`
 }
 ```
 
-# Optional css: 
-
-## Laravel 7 (Laravel 8 further down the page)
-- Here are some _optional_ classes I find improves the styling and fixes an issue in Firefox 
-- Add these styles to your `app.scss`. If you don't use sass, read the Laravel 8 instructions below.
-```css
-/**
- * Remove the default box-shadow for invalid elements to prevent inputs in Livewire components showing with a red border by default in Firefox.
- * Src: https://github.com/laravel-frontend-presets/tall/issues/7
- */
-input:invalid, textarea:invalid, select:invalid {
-    box-shadow: none;
-}
-input, select, textarea, button, div, a {
-    &:focus, &:active, &:hover {
-        outline: none;
-    }
-}
-
-```
-
-
 --------------
-# Laravel 8, add support for nested css
-You must add support for nested css
+# CSS, add support for nested css
+If you don't use Sass (Laravel 8), you must add support for nested css.
+Otherwise, you won't be able to use the form theme.
 ```
 npm install postcss-nesting
 ```
@@ -118,8 +97,10 @@ mix.js('resources/js/app.js', 'public/js')
 
 
 ```
-Here are some _optional_ classes I find improves the styling and fixes an issue in Firefox
-Create `custom.css` in same folder as `app.css` and add these styles:
+
+# Optional css: 
+- Here are some _optional_ classes I find improves the styling and **fixes an issue in Firefox**.
+- Create `custom.css` in same folder as `app.css` and add these styles:
 ```css
 /**
  * Remove the default box-shadow for invalid elements to prevent inputs in Livewire components showing with a red border by default in Firefox.
@@ -136,7 +117,7 @@ input, select, textarea, button, div, a {
 
 ```
 
-import the custom.css in app.css
+import the custom.css in app.css or app.scss
 ```css
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
@@ -144,9 +125,6 @@ import the custom.css in app.css
 @import 'tailwindcss/utilities';
 
 ```
-
-End instructions for Laravel 8
---------------------
 
 ### compile css
 After editing the tailwind configs, don't forget to compile your css.
