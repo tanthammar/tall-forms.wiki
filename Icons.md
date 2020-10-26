@@ -38,5 +38,5 @@ This is how my config/blade-icons.php looks like:
 php artisan vendor:publish --tag=tall-form-icons
 ```
 
-### 4. Custom icons
+## 4. Custom icons
 Customize the icons by replacing the files, or, by changing the path in the `config/tall-forms` file
