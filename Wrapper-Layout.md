@@ -1,14 +1,8 @@
 # Wrap your forms with a layout
-You can create a default view with a layout to wrap your form with. 
-The layout can be placed anywhere in your project. 
-You can define a default layout in the config file, or dynamically in your forms `mount()` method.
-
-### Livewire routes – Full-Page components [v2 docs->](https://laravel-livewire.com/docs/2.x/rendering-components#page-components)
-The wrapper layout is extremely useful if you want to use routes to load a Livewire full-page component.
-Example
-```php
-Route::get('/user/{user?}', UserForm::class);
-```
+- You can create a default view to wrap your forms with. 
+- The layout can be placed anywhere in your project. 
+- You define your default layout in the config file, or dynamically in your forms `mount()` method.
+- _**IMPORTANT: Your view must contain `@include('tall-forms::form')`**_
 
 ### Form component parameters
 - bool `$wrapWithView`
@@ -17,79 +11,75 @@ Route::get('/user/{user?}', UserForm::class);
     - **default** = `config('tall-forms.wrap-view-path')`
     - used as `@include($wrapViewPath)`
     
-### Configuration
-You can set a default layout in the `config/tall-forms.php` file. This is the default setting.
-```
-'wrap-view-path' => 'tall-forms::wrapper-layout',
-```
-
-# Example setup
-### `resources/views/layouts/app.blade.php`
-When loading full-page components via routes, 
-Livewire expects an `app.blade.php` file in your layouts directory with `{{$slot}}`. 
-_(You can pass another layout see the Livewire main docs)_ 
-
-_**This example assumes you already have an `app.blade.php `file with a `{{$slot}}` and Livewire correctly installed.**_
-
-
-
-### 1. Create a default blade component for your layout
-#### `resources/views/components/pages/default.blade.php`
-
-This is your page design file. It will be used to wrap your forms. You will want to add:
-- `$slot` for the `$formTitle`
-- default `$slot`, where your form will be rendered
-
-#### Requirements
-Your view file must contain:
-```blade
-@include('tall-forms::form')
-```
-
-Here is an example of a very, very simple page layout:
-
-`resources/views/components/pages/default.blade.php`
-```html
-<div class="parent grid">
-    <header class="bg-white border-b-2 p-8"><h1>{{ $title ?? 'No Title' }}</h1></header>
-    <div class="left-sidebar p-8 bg-indigo-800 text-white border-r-2">Left Sidebar</div>
-    <main class="p-8 bg-gray-100 w-full">
-        {{ $slot }}
-    </main>
-    <div class="right-sidebar p-8 bg-indigo-800 text-white border-l-2">Right Sidebar</div>
-    <footer class="bg-white p-8 text-center border-t-2">Footer</footer>
-    <x-tall-notification />
-</div>
-@push('styles')
-<style>
-    .parent { height: 100vh; grid-template: auto 1fr auto / auto 1fr auto }
-    header { grid-column: 1 / 4; }
-    .left-sidebar { grid-column: 1 / 2; }
-    main { grid-column: 2 / 3; }
-    .right-sidebar { grid-column: 3 / 4; }
-    footer { grid-column: 1 / 4; }
-</style>
-@endpush
-``` 
-
-### 2. Create a view for the form component
-#### `resources/views/wrapper-layout.blade.php`
-You can override the default view by creating `wrapper-layout.blade.php` in `resources/views/`.
-Based on this example the view could look like this:
-```blade
-<x-pages.default :title="$formTitle">
-    <div class="px-6 sm:px-0">
-        @include('tall-forms::form')
-    </div>
-</x-pages.default>
-```
-If you name your file or use a different path you can update the `config-file`:
-```
-//A Laravel 7 blade component to wrap your form if $wrapWithView = true, see documentation
-'wrap-view-path' => 'path.and-name-to-your-blade-file',
-```
-Or you can dynamically set it in the forms `mount()` method
+### Disable wrapper view
 ```php
-$this->wrapViewPath = 'path.and-name-to-your-blade-file';
+public function mount()
+{
+    $this->wrapWithView = false;
+}
+```
+
+### Override your default view
+You can override your default wrapper on individual form components via the `mount()` method
+```php
+public function mount()
+{
+    $this->wrapWithView = true;
+    $this->wrapViewPath = 'path.and-name-to-your-blade-view';
+}
+```
+
+# Setup example
+
+### 1. Create a wrapper view
+- Example path: `resources/views/tall-form-wrapper-layout.blade.php`
+- the view **_must_** contain `@include('tall-forms::form')`
+
+##### Example Laravel 8 with Jetstream
+```blade
+<x-app-layout>
+    <x-slot name="header">
+        <h2 class="font-semibold text-xl text-gray-800 leading-tight">
+            {{ $formTitle ?? null }}
+        </h2>
+    </x-slot>
+    <div class="py-12">
+        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+            <div class="bg-white overflow-hidden shadow-xl sm:rounded-lg">
+                @include('tall-forms::form')
+            </div>
+        </div>
+    </div>
+</x-app-layout>
+```
+
+##### Example Laravel 7
+```blade
+@extends('layouts.app')
+@section('body')
+<h2 class="font-semibold text-xl text-gray-800 leading-tight">
+    {{ $formTitle ?? null }}
+</h2>
+<div class="py-12">
+    <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+        <div class="bg-white overflow-hidden shadow-xl sm:rounded-lg">
+            @include('tall-forms::form')
+        </div>
+    </div>
+</div>
+@endsection
+```
+
+### 2. Set your default wrapper view in config
+Set your default view in the `config/tall-forms.php` file.
+```
+'wrap-view-path' => 'tall-form-wrapper-layout', //path.name-to-your-blade-view
+```
+
+### Livewire routes – Full-Page components [v2 docs->](https://laravel-livewire.com/docs/2.x/rendering-components#page-components)
+The wrapper layout is extremely useful if you want to use routes to load a Livewire full-page component.
+Example
+```php
+Route::get('/user/{user?}', UserForm::class);
 ```
 
