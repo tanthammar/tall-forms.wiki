@@ -117,7 +117,7 @@ input, select, textarea, button, div, a {
 
 ```
 
-import the custom.css in app.css or app.scss
+### Import the custom.css in app.css or app.scss
 ```css
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';

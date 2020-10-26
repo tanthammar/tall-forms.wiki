@@ -2,7 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="28fcc156-c07b-4e65-b09f-93b6de8dd015" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Tailwind-Config.md" beforeDir="false" afterPath="$PROJECT_DIR$/Tailwind-Config.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -61,7 +60,7 @@
       <workItem from="1602870079501" duration="340000" />
       <workItem from="1602870553011" duration="800000" />
       <workItem from="1602968522232" duration="1024000" />
-      <workItem from="1603107591200" duration="32726000" />
+      <workItem from="1603107591200" duration="32898000" />
     </task>
     <servers />
   </component>
