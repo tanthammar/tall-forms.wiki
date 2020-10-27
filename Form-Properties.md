@@ -59,12 +59,13 @@ Redirects the user to the previous page after the form is successfully submitted
 
 ### bool `$onKeyDownEnter`
 * Default: no action is set as default
+* Applied to `wire:submit.prevent`
 * Adds a component **method name** to the `<form>` tag that is executed when the user hits the enter key.
 
 Example:
 ```php 
 public function mount(Model $model)
 {
-    $this->onKeyDownEnter = 'saveAndStay', //or any other component method
+    $this->onKeyDownEnter = 'saveAndStay', //or any other component method, wire:submit.prevent
 }
 ```
