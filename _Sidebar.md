@@ -28,7 +28,7 @@
 * Field types
     * [Checkbox](../wiki/Checkbox)
     * [Checkboxes](../wiki/Checkboxes)
-    * DatePicker
+    * [DatePicker](../wiki/Date-Picker)
     * [FileUpload](../wiki/FileUpload)
     * [Honeypot](../wiki/Honeypot)
     * [ImageCropper](../wiki/Image-Cropper)

@@ -139,7 +139,7 @@ Example,  `<input type="number" step="2" min="5" max="10" />`
             ->min('1900-01-01')
             ->max(now()->format('Y-m-d'))
             ->default(now()->format('Y-m-d\TH:i'))//important; you must cast existing model date to the correct html5 date input format
-            ->rules('required|date_format:'Y-m-d\TH:i');
+            ->rules('required|date_format:"Y-m-d\TH:i"');
     }
 
 ```

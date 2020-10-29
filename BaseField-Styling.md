@@ -1,7 +1,8 @@
 # Inline Methods
 
 ### ->fieldWidth(string $class)
-* Default `w-full sm:w-2/3`. `$class` will be appended to `w-full`.
+* Named `.tf-field-width` in `tall-theme.css`, Default `w-full sm:w-2/3 md:w-4/5;`. 
+* `$class` replaces defaults.
 
 ### ->inline()
 Display the label to the left of the field. Overrides the form component inline attribute.
