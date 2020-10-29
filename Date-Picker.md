@@ -1,8 +1,6 @@
+
+
 ![DatePicker](../wiki/date-picker.png)
-# DatePicker - sponsors only
-- Please 💗 [sponsor this package 🔗](https://github.com/sponsors/tanthammar) in order to get access to this field. 
-- The **documentation** is available in the sponsor repository.
-- This field is based on [Flatpickr](https://flatpickr.js.org/getting-started/)
 
 # Features
 - Localisation
@@ -12,6 +10,11 @@
 - Default value
 - Range dates
 - Multiple dates
+- Based on [Flatpickr](https://flatpickr.js.org/getting-started/)
+
+-----------
+#### Sponsors only field, for included Html 5 Date input - see Field Input wiki page.
+Please 💗 [sponsor this package 🔗](https://github.com/sponsors/tanthammar) in order to get access to this field. The **documentation** is available in the sponsor repository.
 
 
 ### Example
