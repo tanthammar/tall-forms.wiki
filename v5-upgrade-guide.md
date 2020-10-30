@@ -4,11 +4,13 @@
 Max volunteered to help me refactor the TailwindUI markup to pure TailwindCss and he has been a great support during the development of this release. Thank you !!!
 
 # Upgrade guide
-- config/tall-themes.php
+- `config/tall-themes.php`
     - save a copy of your current config file
     - republish the config file: `php artisan vendor:publish --tag=tall-form-config`
 - publish the theme, se note below
    - if you made changes to the css markup in your old config file, copy/paste to the tall-theme css file
+- `tailwind.config.js`
+   - remove the nord-theme `colors: {}`
 - backup your icons
     - publish the new icons, see note below
     - if you have custom icons, change the new config file and put your custom icons in the correct folder.
