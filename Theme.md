@@ -55,7 +55,7 @@ npm run dev
 
 # Customizing the theme
 1. Duplicate the `tall-theme` file.
-2. Make your changes. (Don't change andy class names.)
+2. Make your changes. (Don't change and class names.)
 3. Change the `@import` in `tailwind.config.js` to your new theme file name.
 4. `npm run dev` or prod
 5. **`Please share your new theme`**, by making a PR, or opening an issue.
