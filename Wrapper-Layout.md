@@ -36,47 +36,23 @@ public function mount()
 - the view **_must_** contain `@include('tall-forms::form')`
 
 ### Example wrapper view for Laravel 8 with Jetstream
-This is for the `guest` layout - **no login**
+- Livewire automatically uses the  `app.blade.php` layout - **requires login**
 ```blade
-<x-guest-layout>
-    <div class="bg-white shadow">
-        <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
-            <h2 class="font-semibold text-xl text-gray-800 leading-tight">
-                {{ $formTitle ?? null }}
-            </h2>
+<x-slot name="header">
+    <h2 class="font-semibold text-xl text-gray-800 leading-tight">
+        {{ $formTitle ?? null }}
+    </h2>
+</x-slot>
+<div class="py-12">
+    <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+        <div class="bg-white overflow-hidden shadow-xl sm:rounded-lg p-12">
+            @include('tall-forms::form')
         </div>
     </div>
-    <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
-            <div class="bg-white overflow-hidden shadow-xl sm:rounded-lg">
-                @include('tall-forms::form')
-            </div>
-        </div>
-    </div>
-</x-guest-layout>
-```
-
-This is for the `app` layout - **requires login**
-```blade
-<x-app-layout>
-    <x-slot name="header">
-        <h2 class="font-semibold text-xl text-gray-800 leading-tight">
-            {{ $formTitle ?? null }}
-        </h2>
-    </x-slot>
-    <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
-            <div class="bg-white overflow-hidden shadow-xl sm:rounded-lg">
-                @include('tall-forms::form')
-            </div>
-        </div>
-    </div>
-</x-app-layout>
+</div>
 ```
 ### Example wrapper view for Laravel 7
 ```blade
-@extends('layouts.app')
-@section('body')
 <h2 class="font-semibold text-xl text-gray-800 leading-tight">
     {{ $formTitle ?? null }}
 </h2>
@@ -87,7 +63,6 @@ This is for the `app` layout - **requires login**
         </div>
     </div>
 </div>
-@endsection
 ```
 
 ## 2. Set your default wrapper view in config
