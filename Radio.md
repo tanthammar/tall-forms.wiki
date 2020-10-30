@@ -9,11 +9,6 @@
 * OBSERVE: if you use a callable, it will be executed on EVERY re-render of the component! Maybe you should consider setting the $options in mount() instead?
 * You can use a component method that returns an array; ->options($this->someMethod())
 
-### ->callableOptions(callable $callable)
- * The callable should return a flat key => value array.
- * OBSERVE: that this call will be executed on EVERY re-render of the component!
- * Maybe you should consider using the options() method and set the property in mount() instead
-
 ### Examples
 ```php 
 /**

@@ -38,7 +38,7 @@
     * [Range](../wiki/Range)
     * [Repeater](../wiki/Repeater) (Array)
     * [Relations](../wiki/Relations)
-    * Search
+    * [Search](../wiki/Search)
     * [Select](../wiki/Select)
     * Multiselect
     * [SpatieTags](../wiki/SpatieTags)

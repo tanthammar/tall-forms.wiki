@@ -2,8 +2,15 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="28fcc156-c07b-4e65-b09f-93b6de8dd015" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/Search.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Search.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SearchList.gif" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wrapper-Layout.md" beforeDir="false" afterPath="$PROJECT_DIR$/Wrapper-Layout.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Checkboxes.md" beforeDir="false" afterPath="$PROJECT_DIR$/Checkboxes.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Date-Picker.md" beforeDir="false" afterPath="$PROJECT_DIR$/Date-Picker.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Radio.md" beforeDir="false" afterPath="$PROJECT_DIR$/Radio.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Select.md" beforeDir="false" afterPath="$PROJECT_DIR$/Select.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -62,7 +69,7 @@
       <workItem from="1602870553011" duration="800000" />
       <workItem from="1602968522232" duration="1024000" />
       <workItem from="1603107591200" duration="50105000" />
-      <workItem from="1604063367153" duration="2537000" />
+      <workItem from="1604063367153" duration="7244000" />
     </task>
     <servers />
   </component>
@@ -81,17 +88,17 @@
       <screen x="0" y="23" width="1680" height="1027" />
     </state>
     <state width="500" height="445" key="SwitcherDM/0.23.1680.1027@0.23.1680.1027" timestamp="1603290115414" />
-    <state x="541" y="293" width="888" height="631" key="find.popup" timestamp="1603817762276">
+    <state x="541" y="293" width="888" height="631" key="find.popup" timestamp="1604073818609">
       <screen x="0" y="23" width="1680" height="1027" />
     </state>
     <state x="390" y="212" width="828" height="486" key="find.popup/-1228.117.1228.898/0.23.1680.1027@0.23.1680.1027" timestamp="1603807277769" />
     <state x="390" y="212" width="828" height="486" key="find.popup/-1360.118.1360.745/0.23.1680.1027@0.23.1680.1027" timestamp="1603659126029" />
-    <state x="541" y="293" width="888" height="631" key="find.popup/0.23.1680.1027@0.23.1680.1027" timestamp="1603817762276" />
-    <state x="504" y="250" width="670" height="676" key="search.everywhere.popup" timestamp="1604064622252">
+    <state x="541" y="293" width="888" height="631" key="find.popup/0.23.1680.1027@0.23.1680.1027" timestamp="1604073818609" />
+    <state x="504" y="250" width="670" height="676" key="search.everywhere.popup" timestamp="1604073763448">
       <screen x="0" y="23" width="1680" height="1027" />
     </state>
     <state x="504" y="250" width="670" height="676" key="search.everywhere.popup/-1228.117.1228.898/0.23.1680.1027@0.23.1680.1027" timestamp="1603912128445" />
     <state x="504" y="250" width="670" height="676" key="search.everywhere.popup/-1360.118.1360.745/0.23.1680.1027@0.23.1680.1027" timestamp="1603659870185" />
-    <state x="504" y="250" width="670" height="676" key="search.everywhere.popup/0.23.1680.1027@0.23.1680.1027" timestamp="1604064622252" />
+    <state x="504" y="250" width="670" height="676" key="search.everywhere.popup/0.23.1680.1027@0.23.1680.1027" timestamp="1604073763448" />
   </component>
 </project>
