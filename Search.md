@@ -33,7 +33,8 @@ public array $parents = []; //search RESULT
 public string $parentSearch = "Parent five"; //search INPUT
 ```
 ### 2. Populate the properties in `mount()`
-It is required to set the initial/existing values, if you use `->default()` method on the field
+- It is required to set the initial/existing values, if you use `->default()` method on the field
+- [Read more examples on how to populate the $options on the Relations wiki page](../wiki/Relations)
 ```php 
 public function mount()
 {
