@@ -69,7 +69,7 @@ public function updatedParentSearch($value)
 ```php 
 Search::make('Parent', 'parent_id')
     ->fieldWidth('w-full sm:max-w-sm')
-    ->listWidth('max-w-xs')
+    ->listWidth('w-full sm:w-2/3')
     ->options($this->parents) //search RESULT property
     ->searchKey('parentSearch')//search INPUT property name as string
     ->default(5) //the $key for existing value, Example: $this->model->parent_id
