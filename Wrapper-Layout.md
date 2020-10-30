@@ -31,11 +31,12 @@ public function mount()
 
 # Setup example
 
-### 1. Create a wrapper view
+## 1. Create a wrapper view
 - Example path: `resources/views/tall-form-wrapper-layout.blade.php`
 - the view **_must_** contain `@include('tall-forms::form')`
 
-##### Example Laravel 8 with Jetstream
+### Example wrapper view for Laravel 8 with Jetstream
+This is for the `guest` layout - **no login**
 ```blade
 <x-guest-layout>
     <div class="bg-white shadow">
@@ -55,7 +56,24 @@ public function mount()
 </x-guest-layout>
 ```
 
-##### Example Laravel 7
+This is for the `app` layout - **requires login**
+```blade
+<x-app-layout>
+    <x-slot name="header">
+        <h2 class="font-semibold text-xl text-gray-800 leading-tight">
+            {{ $formTitle ?? null }}
+        </h2>
+    </x-slot>
+    <div class="py-12">
+        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+            <div class="bg-white overflow-hidden shadow-xl sm:rounded-lg">
+                @include('tall-forms::form')
+            </div>
+        </div>
+    </div>
+</x-app-layout>
+```
+### Example wrapper view for Laravel 7
 ```blade
 @extends('layouts.app')
 @section('body')
@@ -72,13 +90,13 @@ public function mount()
 @endsection
 ```
 
-### 2. Set your default wrapper view in config
+## 2. Set your default wrapper view in config
 Set your default view in the `config/tall-forms.php` file.
 ```
 'wrap-view-path' => 'tall-form-wrapper-layout', //path.name-to-your-blade-view
 ```
 
-### Livewire routes – Full-Page components [v2 docs->](https://laravel-livewire.com/docs/2.x/rendering-components#page-components)
+## Livewire routes – Full-Page components [v2 docs->](https://laravel-livewire.com/docs/2.x/rendering-components#page-components)
 The wrapper layout is extremely useful if you want to use routes to load a Livewire full-page component.
 Example
 ```php

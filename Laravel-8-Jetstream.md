@@ -15,4 +15,4 @@
 ```
 
 ### 3. Register & Login
-With the default installation of Laravel Jetstream you can't access any page without being logged in.
+With the default installation of Laravel Jetstream you can't use the `app.blade.php` without being logged in.
