@@ -30,7 +30,7 @@ public function select()
         ->custom() //optional: save the data with saveFoo() event hook, see custom data page
         ->multiple()
         ->placeholder('Please select one or multiple options')
-        ->rules(['nullable', Rule::in(array_values($options))]);
+        ->rules('nullable|array');
 }
 ```
 
