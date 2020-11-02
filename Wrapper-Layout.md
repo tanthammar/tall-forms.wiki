@@ -1,16 +1,5 @@
-# Wrap your forms with a layout
-- You can create a default view to wrap your forms with. 
-- The layout can be placed anywhere in your project. 
-- You define your default layout in the config file, or dynamically in your forms `mount()` method.
-- _**IMPORTANT: Your view must contain `@include('tall-forms::form')`**_
-
-### Form component parameters
-- bool `$wrapWithView`
-    - **default** = `true`
-- string `$wrapViewPath`
-    - **default** = `config('tall-forms.wrap-view-path')`
-    - used as `@include($wrapViewPath)`
-    
+# Wrapper views are optional!
+You don't have to create a wrapper view, **set `$wrapWithView` to `false` in the `mount()` method** to disable this option.
 ### Disable wrapper view
 ```php
 public function mount()
@@ -18,6 +7,46 @@ public function mount()
     $this->wrapWithView = false;
 }
 ```
+
+# Wrap your forms with a view
+- You can create a default view to wrap your forms with. 
+- The wrapper view can be placed anywhere in your project. 
+- You define your default wrapper view in the config file, or dynamically in your forms `mount()` method.
+- _**IMPORTANT: Your view must contain `@include('tall-forms::form')`**_
+
+# Wrapper != Layout!
+There is a difference between a wrapper view described on this page, and a layout file.
+Most Laravel projects have an `app.blade.php` in `resources/layouts` that either `@yields('content')` or has a `{{ $slot }}`.
+
+Livewire looks for the `app.blade.php` by default. 
+When defining a `Route::get()` that points to a Form component, the form will automatically be rendered in the `{{ $slot }}` of the layout.
+
+If you combine this with a wrapper view the form will be wrapped with the view and then placed in the layout.
+```
+|-layout
+    |-wrapper-view
+       |-form
+```
+
+If want to tell Livewire to use a different layout than `app.blade.php`,  
+set the form component `$layout` property in the `mount()` method. 
+**Observe** that you do **_NOT_** have to define a `render()` method in your component.
+```
+public function mount()
+{
+    $this->layout = 'layouts/base'; // 'path/file-name'
+}
+```
+
+### Form component parameters
+- bool `$wrapWithView`
+    - **default** = `true`
+- string `$wrapViewPath`
+    - **default** = `config('tall-forms.wrap-view-path')`
+    - used as `@include($wrapViewPath)`
+- string `$layout`
+    - **default** = null (Livewire looks for the app.blade.php layout.)
+    - used as `return view()->layout($layout)`
 
 ### Override your default view
 You can override your default wrapper on individual form components via the `mount()` method

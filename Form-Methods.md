@@ -114,6 +114,14 @@ Example on how to override the method:
 ### `render()`, not needed
 
 This method renders the form component view. If you have to **override** it, make sure to **`return $this->formView()`**.
+**OBSERVE:** you do not have to override the render method if you're only looking to pass a `layout`.
+Use the form component `$layout` property in the `mount()` method instead. Read more on the [Wrapper wiki page](../wiki/Wrapper-Layout)
+```
+public function mount()
+{
+    $this->layout = 'layouts/base';
+}
+```
 
 Example:
 

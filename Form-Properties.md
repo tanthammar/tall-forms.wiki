@@ -39,6 +39,7 @@
 // see Wrapper Layout
     public bool $wrapWithView = true;
     public string $wrapViewPath;
+    public string $layout;
 ```
 
 ### bool `$showSave`

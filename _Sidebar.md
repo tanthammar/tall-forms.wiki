@@ -40,7 +40,7 @@
     * [Relations](../wiki/Relations)
     * [Search](../wiki/Search)
     * [Select](../wiki/Select)
-    * Multiselect
+    * [Multiselect](../wiki/Multiselect)
     * [SpatieTags](../wiki/SpatieTags)
     * [Textarea](../wiki/Textarea)
     * [Trix](../wiki/Trix)
