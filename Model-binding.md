@@ -54,7 +54,7 @@ public function mount(User $user) {
 Using Livewire route, [full-page components](https://laravel-livewire.com/docs/2.x/rendering-components#page-components)
 web.php
 ```php
-Route::get('/user/{user}', UserForm::class);
+Route::get('/user/{user?}', UserForm::class);
 ```
 component
 ```php
