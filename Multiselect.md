@@ -1,4 +1,8 @@
 ![Select](../wiki/select.png)
+
+# Requirements
+- Tall-forms minimum: v5.2.2
+
 # Extends [BaseField](../wiki/BaseField) and [Select](../wiki/Select)
 
 # See [Select](../wiki/Select) field for additional methods
@@ -26,11 +30,13 @@ public function select()
 {
     $options = ['Wifi' => 'wf', 'Bluetooth' => 'bl', 'Ethernet' => 'eth'];
     return Select::make('Select')
-        ->options($options) //see Select wiki page on how to define options
+        ->options($options) //see Select or Relations wiki page on how to define options
         ->custom() //optional: save the data with saveFoo() event hook, see custom data page
         ->multiple()
+        ->fieldWidth('w-full sm:max-w-sm')
+        ->wire('wire:model.defer')// if you don't want a network request on every click in the select
         ->placeholder('Please select one or multiple options')
-        ->rules('nullable|array');
+        ->rules(['nullable', Rule::in(collect($options)->values()->implode(','))]);
 }
 ```
 
