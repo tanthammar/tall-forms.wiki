@@ -1,3 +1,25 @@
+# Understand the basics
+This package is just a Trait for a Livewire component. It behaves like a standard Livewire component.
+
+1. you can put it in a view and pass it a variable (Livewire `inline` component)
+2. you can create a route that points directly to the component (Livewire `full-page` component)
+3. apart from that, this package offers a way to wrap your components with a view and/or dynamically define a layout
+
+**_It is important that you understand the Livewire basics_** on how to 
+render `inline` and `full-page `components 
+_**before using the techniques described on this page.**_
+(https://laravel-livewire.com/docs/2.x/rendering-components)
+
+# Form component parameters
+- `bool` `$wrapWithView`
+    - **default** = `true`
+- `string` `$wrapViewPath`
+    - **default** = `config('tall-forms.wrap-view-path')`
+    - used as `@include($wrapViewPath)`
+- `string` `$layout`
+    - **default** = null (Livewire looks for the app.blade.php layout.)
+    - used as `return view()->layout($layout)`
+
 # Wrapper views are optional!
 You don't have to create a wrapper view, **set `$wrapWithView` to `false` in the `mount()` method** to disable this option.
 ### Disable wrapper view
@@ -28,9 +50,10 @@ If you combine this with a wrapper view the form will be wrapped with the view a
        |-form
 ```
 
-If want to tell Livewire to use a different layout than `app.blade.php`,  
+If you want to tell Livewire to use a different layout than `app.blade.php`,  
 set the form component `$layout` property in the `mount()` method. 
-**Observe** that you do **_NOT_** have to define a `render()` method in your component.
+**Observe** that you do **_NOT_** need a `render()` method in your component.
+### Override the default `layout`
 ```
 public function mount()
 {
@@ -38,17 +61,7 @@ public function mount()
 }
 ```
 
-### Form component parameters
-- bool `$wrapWithView`
-    - **default** = `true`
-- string `$wrapViewPath`
-    - **default** = `config('tall-forms.wrap-view-path')`
-    - used as `@include($wrapViewPath)`
-- string `$layout`
-    - **default** = null (Livewire looks for the app.blade.php layout.)
-    - used as `return view()->layout($layout)`
-
-### Override your default view
+### Override your default `wrapper` view
 You can override your default wrapper on individual form components via the `mount()` method
 ```php
 public function mount()
