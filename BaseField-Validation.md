@@ -22,9 +22,12 @@ Add a custom error message displayed on field validation error
 
 ### ->realtimeValidationOff()
 Wait with field validation until the form is submitted.
+- The methods use case is for conditional validation on the `updatedFoo()` event hook. 
+See "Dynamic realtime validation" below.
+- Consider using `->wire('wire:model.defer')` instead. 
 
 ### ->errorMsg(string $message)
-- Set a custom text to be displayed instead of the default message on validation errors. 
+Set a custom text to be displayed instead of the default message on validation errors. 
 - **`$message`** = The custom validation message.
 ```php
 Input::make('City')
