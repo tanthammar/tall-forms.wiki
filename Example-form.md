@@ -178,7 +178,7 @@ class createUser extends Component
             ->step(7)
             ->min('2020-09-15')
             ->max('2021-12-31')
-            ->default(now()->format('Y-m-d\TH:i'))
+            ->default(now()->toDateTimeLocalString('minute')) //or now()->format('Y-m-d\TH:i')
             ->rules('required');
     }
 
