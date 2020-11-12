@@ -36,6 +36,7 @@ It covers things like `h-(screen-1.5)`
             './app/**/*.php',
             './config/tall-forms.php', //your config for this package
             './vendor/tanthammar/tall-forms/**/*.php', //this package files
+            './vendor/tanthammar/tall-forms-sponsors/**/*.php', //tall-forms sponsor fields
             './resources/**/*.html',
             './resources/**/*.js',
             './resources/**/*.jsx',
