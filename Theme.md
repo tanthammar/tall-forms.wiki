@@ -7,7 +7,7 @@ The package provides a theme file. You can easily create your own themes by copy
 **If you create a new theme, PLEASE SHARE it.** Create a pull request or an issue and it will be added to the package.
 
 
-### 2. Publish the default theme
+### 1. Publish the default theme
 #### Laravel 8 = css
 The theme will be published to `resources/css/`
 ```
@@ -21,7 +21,7 @@ php artisan vendor:publish --tag=tall-form-theme-sass
 ```
 
 
-### 3. Import the theme to `app.css` or `app.scss`
+### 2. Import the theme to `app.css` or `app.scss`
 Add `@import 'tall-theme';` after `@import 'tailwindcss/components';`.
 
 ```js
@@ -32,7 +32,7 @@ Add `@import 'tall-theme';` after `@import 'tailwindcss/components';`.
 @import 'tailwindcss/utilities';
 ```
 
-### 5. Don't forget to compile your css
+### 3. Don't forget to compile your css
 ```
 npm run dev
 ```
