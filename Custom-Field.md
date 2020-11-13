@@ -29,7 +29,7 @@ class MyField extends BaseField
 ```
 
 ### 2. Create a corresponding **Blade component class**, with the **same name**
-* Minimum requirements is to pass the `$field` and the `$temp_key`
+* Minimum requirements is to pass the `$field`
 ```php
 use Illuminate\View\View;
 use Illuminate\View\Component;
@@ -41,12 +41,10 @@ class MyField extends Component
     use Helpers;
 
     public Field $field;
-    public string $temp_key;
 
-    public function __construct(Field $field, string $tempKey)
+    public function __construct(Field $field)
     {
         $this->field = $field;
-        $this->temp_key = $tempKey;
     }
 
     public function render(): View
@@ -63,9 +61,9 @@ If you want to share your field, it is required that you use the same method nam
     {
         $custom = $this->field->getAttr('input');
         $default = [
-            $this->field->wire => $this->temp_key,
+            $this->field->wire => $this->field->key,
             'type' => 'text', //example when using an input field
-            'name' => $this->temp_key,
+            'name' => $this->field->key,
             'class' => $this->class()
         ];
         return array_merge($default, $custom);
@@ -92,9 +90,9 @@ Example using an input field based on `MyField` blade component class:
 ```blade
 <div>{{ $field->specialProp }}</div>
 <input
-    value="{{ old($temp_key) }}"
+    value="{{ old($field->key) }}"
     @foreach($options() as $key => $value) {{$key}}="{{$value}}" @endforeach
-    {{ $attributes->merge(['class' => $errors->has($temp_key) ? $error() : $class() ]) }} />
+    {{ $attributes->merge(['class' => $errors->has($field->key) ? $error() : $class() ]) }} />
 ```
 
 
@@ -102,7 +100,7 @@ Example using an input field based on `MyField` blade component class:
 * `resources/views/vendor/tall-forms/fields/my-field.blade.php`. _**Name the view the same as the field `$type`**_.
 * use the blade component you just created
 ```
-<x-my-component :field="$field" :temp-key="$temp_key" />
+<x-my-component :field="$field" />
 ```
 
 ### Troubleshooting

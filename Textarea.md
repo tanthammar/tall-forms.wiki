@@ -23,9 +23,7 @@ Textarea::make('Textarea')
 
 ### Blade component
 ```blade
-<x-tall-textarea 
-    :field="$field" 
-    :temp-key="$temp_key"/>
+<x-tall-textarea :field="$field" />
 ```
 
 ### Styling

@@ -12,7 +12,6 @@
 // see form Data
     public Model $model;
     public array $form_data;
-    public array $custom_data = [];
 
 
 // see form Slots

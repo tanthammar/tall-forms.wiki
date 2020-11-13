@@ -147,7 +147,7 @@ Example,  `<input type="number" step="2" min="5" max="10" />`
 
 ### Blade component
 ```blade
-<x-tall-input :field="$field" :temp-key="$temp_key"/>
+<x-tall-input :field="$field" />
 ```
 
 ### Styling

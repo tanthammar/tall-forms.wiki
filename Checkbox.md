@@ -18,7 +18,6 @@ Checkbox::make('Checkbox') //cast to boolean on model
 ```blade
 <x-tall-checkbox
     :field="$field"
-    :temp-key="$temp_key"
 />
 ```
 
