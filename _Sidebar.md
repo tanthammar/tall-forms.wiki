@@ -6,9 +6,9 @@
         * [Artisan Install](../wiki/Artisan-Install)
     * Manual installation
         * [TALL-forms](../wiki/Installation)
+        * [Laravel Mix](../wiki/Laravel-Mix)
         * [Tailwind Config](../wiki/Tailwind-Config)
         * [Theme](../wiki/Theme)
-        * [Laravel Mix](../wiki/Laravel-Mix)
         * [Wrapper Layout](../wiki/Wrapper-Layout)
         * [Laravel 8 Jetstream](../wiki/Laravel-8-Jetstream)
     * Optional

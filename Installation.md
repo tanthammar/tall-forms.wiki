@@ -13,9 +13,9 @@ composer require tanthammar/tall-forms
 # Manual installation (existing projects)
 Follow all these steps in order (see the sidebar):
 * [TALL-forms](../wiki/Installation)
+* [Laravel Mix](../wiki/Laravel-Mix)
 * [Tailwind Config](../wiki/Tailwind-Config)
 * [Theme](../wiki/Theme)
-* [Laravel Mix](../wiki/Laravel-Mix)
 * [Wrapper Layout](../wiki/Wrapper-Layout)
 
 
