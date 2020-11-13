@@ -33,6 +33,24 @@ Input::make('Name')->required()
 Input::make('Department')->placeholder('Example: Sales, Marketing, Finance')
 ```
 
+### `->step()` `->min()` `->max()` //applicable to some field types
+These methods apply the equivalent attribute to the input field, but have no effect on incompatible field types.
+```php
+->step(float|string $step)
+->min(float|string $min)
+->max(float|string $max)
+```
+Example,  `<input type="number" step="2" min="5" max="10" />`
+```php
+ Input::make('Number')
+    ->type('number')
+    ->prefix('#')
+    ->step(2)
+    ->min(5)
+    ->max(10)
+    ->rules('required|integer')
+```
+
 # Icons
 - Display an icon in front of the field on a grey background. 
 - The icon is placed before the prefix, if both are applied.
@@ -61,25 +79,6 @@ Input::make('Url')->type('url')->tallIcon('path.blade-view');
 ```php
 Input::make('Url')->type('url')->htmlIcon('<i class="fas fa-globe-americas"></i>');
 ```
-
-### `->step()` `->min()` `->max()` //applicable to some field types
-These methods apply the equivalent attribute to the input field, but have no effect on incompatible field types.
-```php
-->step(float|string $step)
-->min(float|string $min)
-->max(float|string $max)
-```
-Example,  `<input type="number" step="2" min="5" max="10" />`
-```php
- Input::make('Number')
-    ->type('number')
-    ->prefix('#')
-    ->step(2)
-    ->min(5)
-    ->max(10)
-    ->rules('required|integer')
-```
-
 
 ### Examples
 ```php 
