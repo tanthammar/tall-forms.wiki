@@ -6,22 +6,6 @@
 The package provides a theme file. You can easily create your own themes by copying that file.
 **If you create a new theme, PLEASE SHARE it.** Create a pull request or an issue and it will be added to the package.
 
-### 1. Support `@apply` with complex classes for Tailwind v1.x
-If you are on Tailwind 1.x you need to add support for `@apply` with complex classes, 
-including responsive and pseudo-class variants. 
-
-This will be available under a feature flag in Tailwind 1.x until it becomes 
-the **_default in Tailwind 2.0_**. [src](https://github.com/tailwindlabs/tailwindcss/pull/2159)
-
-Adding this to `tailwind.config.js` means that you can use complex classes like `:hover`, :`sm` and `:focus` with `@apply`
-```js 
-// tailwind.config.js
-module.exports = {
-  experimental: {
-    applyComplexClasses: true,
-  },
-}
-```
 
 ### 2. Publish the default theme
 #### Laravel 8 = css
@@ -43,8 +27,8 @@ Add `@import 'tall-theme';` after `@import 'tailwindcss/components';`.
 ```js
 @import 'tailwindcss/base';
 @import 'tailwindcss/components'; //after components
-@import 'custom';
-@import 'tall-theme';
+@import 'custom.css'; //omit .css if using sass
+@import 'tall-theme.css'; //omit .css if using sass
 @import 'tailwindcss/utilities';
 ```
 

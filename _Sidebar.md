@@ -1,12 +1,18 @@
 * Installation
     * [Requirements](../wiki/Requirements)
-    * [TALL-forms](../wiki/Installation)
-    * [Tailwind Config](../wiki/Tailwind-Config)
-    * [Theme](../wiki/Theme)
-    * [Icons](../wiki/Icons)
-    * [Laravel 8 Jetstream](../wiki/Laravel-8-Jetstream)
-    * [Wrapper Layout](../wiki/Wrapper-Layout)
     * [v5 Upgrade Guide](../wiki/v5-upgrade-guide)
+    * [v6 Upgrade Guide](../wiki/v6-upgrade-guide)
+    * Quickstart
+        * [Artisan Install](../wiki/Artisan-Install)
+    * Manual installation
+        * [TALL-forms](../wiki/Installation)
+        * [Tailwind Config](../wiki/Tailwind-Config)
+        * [Theme](../wiki/Theme)
+        * [Laravel Mix](../wiki/Laravel-Mix)
+        * [Wrapper Layout](../wiki/Wrapper-Layout)
+        * [Laravel 8 Jetstream](../wiki/Laravel-8-Jetstream)
+    * Optional
+        * [Icons](../wiki/Icons)
 * Form component
     * [Create Form](../wiki/Create-Form)
     * [Model binding](../wiki/Model-binding)

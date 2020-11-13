@@ -3,34 +3,29 @@
 Make sure you installed Livewire >=v2 correctly.
 
 Installing this package via composer:
-
-    composer require tanthammar/tall-forms
-    
-
-You'll need to add `@stack('scripts')` and `@stack('styles')`, blade directives to your `resources/views/layouts/app.blade.php` file:
-```blade
-<head>
-    <!-- Styles -->
-    <link href="{{ asset('css/app.css') }}" rel="stylesheet">
-    @livewireStyles
-    {{-- Positioning the styles directive, is based on weather you want to override app.css and/or livewireStyles --}}
-    @stack('styles')
-</head>
-    
-<body>
-    <!-- Scripts -->
-    <script src="{{ asset('js/app.js') }}"></script>
-    @livewireScripts
-    {{-- stack scripts AFTER livewireScripts --}}
-    @stack('scripts')
-</body>
+```
+composer require tanthammar/tall-forms
 ```
 
-# Publishing the config file (Recommended):
+# Easy installation
+- See the [Artisan Install](../wiki/Artisan-Install) wiki page
+
+# Manual installation (existing projects)
+Follow all these steps in order (see the sidebar):
+* [TALL-forms](../wiki/Installation)
+* [Tailwind Config](../wiki/Tailwind-Config)
+* [Theme](../wiki/Theme)
+* [Laravel Mix](../wiki/Laravel-Mix)
+* [Wrapper Layout](../wiki/Wrapper-Layout)
+
+
+-------------------
+
+### (Optional) Publishing the config file:
 ```
 php artisan vendor:publish --tag=tall-form-config
 ```
-# Publishing the form view files (NOT Recommended):
+### (NOT Recommended!) Publishing the form view files:
 If you publish the views you are on your own, 
 and it will be hard to maintain them to match this package frequent updates.
 
