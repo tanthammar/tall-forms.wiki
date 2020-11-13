@@ -32,12 +32,34 @@ Input::make('Name')->required()
 ```php
 Input::make('Department')->placeholder('Example: Sales, Marketing, Finance')
 ```
-### ->icon(string $icon) [see Icons page->](../wiki/Icons)
-- `$icon` = "path/file-name".
-- Display an icon in front of the field on a gray background. 
+
+# Icons
+- Display an icon in front of the field on a grey background. 
 - The icon is placed before the prefix, if both are applied.
+- The package provides three different ways to declare icons
+
+### `->icon(string $blade_ui_icon_path)` (Blade UI Kit Icons)
+- **REQUIREMENTS**: Install and setup Blade UI Kit Icons
+- `$icon` = "path/file-name". Depending on your Blade-ui-kit-icons config.
+- Applied using the Blade-ui-kit @svg() directive
 ```php
 Input::make('Url')->type('url')->icon('light/globe')
+```
+
+### `->tallIcon(string $blade_file_path)` [see Icons page->](../wiki/Icons)
+- **REQUIREMENTS**: Create a blade view that represents the icon.
+- `$blade_file_path` = "path.blade-view".
+- Applied using this package blade icon component 
+    - `<x-tall-svg :path="path.blade-view" class="..." />`
+```php
+Input::make('Url')->type('url')->tallIcon('path.blade-view');
+```
+
+### `->htmlIcon(string $html)`
+- `$html` = "< ... >".
+- Applied using the `{!! $html !!}` blade directive
+```php
+Input::make('Url')->type('url')->htmlIcon('<i class="fas fa-globe-americas"></i>');
 ```
 
 ### `->step()` `->min()` `->max()` //applicable to some field types
