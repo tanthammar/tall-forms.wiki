@@ -1,11 +1,11 @@
-# Making Form Components
-Using the `make` command:
+# Various ways to create Form Components
+### 1. Using the Artisan `make` command:
 
     php artisan make:tall-form createUser --model=User --path=Forms --action=create
 
 That command would create a new form component in `app/Http/Livewire/Forms` folder.
 
-## Make command options:
+#### Make command options:
 
     protected $signature = 'make:tall-form {name} {--model=Model} {--path=Forms} {--modelspath=Models\} {--action=create}';
 
@@ -13,6 +13,28 @@ That command would create a new form component in `app/Http/Livewire/Forms` fold
 * **modelspath**: defaults to `App/Models/`
 * **action**: create or update
 
+### 2. Add the `TallForm` trait
+The Artisan make command adds the `TallForm` trait to your Livewire Component.
+```php 
+use Tanthammar\TallForms\TallForm;
+use Livewire\Component;
+
+class SomeComponent extends Component
+{
+  use TallForm;
+}
+```
+
+### 3. Extend the `TallFormComponent`
+For use cases where you want to avoid `Trait` method naming, collisions
+```php
+use Tanthammar\TallForms\TallFormComponent;
+
+class SomeComponent extends TallFormComponent
+{
+    //
+}
+```
 
 # Set your actions
 

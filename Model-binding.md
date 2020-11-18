@@ -1,18 +1,4 @@
-# Requirements
-### 1. Add the trait
-All forms requires you to add the `TallForm` trait to the Livewire Component.
-```
-use Tanthammar\TallForms\TallForm;
-use Livewire\Component;
-
-class SomeComponent extends Component
-{
-    use TallForm;
-}
-```
-
-### 2. Bind a model
-The form component expects an **eloquent** model instance via the `mount_form($model)` method. 
+#### The form component expects an `Eloquent Model` instance via the `mount_form($model)` method. 
 <br>It can either be a `new Model` instance or an existing one.
 
 ```php
