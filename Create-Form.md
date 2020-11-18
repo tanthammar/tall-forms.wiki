@@ -13,6 +13,13 @@ That command would create a new form component in `app/Http/Livewire/Forms` fold
 * **modelspath**: defaults to `App/Models/`
 * **action**: create or update
 
+#### Stubs
+- There are two stubs. One for `create` forms and one for `update` forms. 
+- Make sure to pass the `--action` parameter in the make command.
+- The `--action=create` stub is suitable for forms with **optional** route model binding.
+
+Read more about [route model binding ->](../wiki/Model-binding)
+
 ### 2. Add the `TallForm` trait
 The Artisan make command adds the `TallForm` trait to your Livewire Component.
 ```php 
@@ -91,9 +98,9 @@ You don't have to use the `render()` method in your form component or worry abou
 The model you pass in the `mount_form($model)` method is accessed as `$this->model`
 
 
-# Rendering form Components
-
-You declare form components in views just like any other Livewire component. 
+# Two ways to render form components
+### 1. In a blade view
+You use form components in views just like any other Livewire component. 
 Don't forget to prefix the component name with the `--path` you defined 
 in the artisan `make:tall-form` command. 
 With the default `path` set to `App/Http/Livewire/Forms`, it would look like this:
@@ -102,12 +109,8 @@ With the default `path` set to `App/Http/Livewire/Forms`, it would look like thi
 <livewire:forms.create-user :user="$user"/>
 ```
 
-# Stubs
-There are two stubs. One for `create` forms and one for `update` forms. 
-Make sure to pass the `--action` parameter in the make command.
-
-The `--action=create` stub is suitable for forms with optional route model binding, example:
+### 2. Livewire Route,  full page component
+See the [Model binding](../wiki/Model-binding) wiki page
 ```php
 Route::get('/user/{user?}', CreateUser::class);
 ```
-Read more about [route model binding ->](../wiki/Model-binding)
