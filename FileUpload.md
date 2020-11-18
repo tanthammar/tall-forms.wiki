@@ -161,8 +161,41 @@ Or you can make it a custom field with a custom view. Read the example in the `R
 You can handle the update of the file list in either the `updatedFoo()` or the `saveFoo()` method. Depending on if you want to save the files in realtime or when the form is submitted.
 
 
-### Bugs waiting to be solved:
-The FileUpload field has workarounds to compensate for these issues. You can safely use it.
-- https://github.com/livewire/livewire/issues/1402
-- https://github.com/livewire/livewire/issues/1401
-- https://github.com/livewire/livewire/issues/1653
+### Theme
+```css
+ /* File upload */
+    input.tf-file-upload {
+        @apply flex-1 block w-full sm:text-sm rounded-none rounded-r;
+    }
+    .tf-file-upload-input-wrapper {
+        @apply flex rounded w-full relative;
+    }
+    .tf-file-upload-spinner-wrapper {
+        @apply inline-flex items-center rounded-l px-3 border border-r-0 text-gray-600 sm:text-sm;
+        @apply border-gray-300 bg-gray-100;
+    }
+    .tf-file-upload-ul {
+        @apply space-y-2 my-2;
+    }
+    .tf-file-upload-li {
+        @apply w-full flex items-center px-2 py-1 border rounded;
+    }
+    .tf-file-upload-thumb-wrapper {
+        @apply border h-8 w-8 rounded-full;
+    }
+    .tf-file-upload-thumb-img {
+        @apply h-8 w-full object-cover rounded-full;
+    }
+    svg.tf-file-upload-icon {
+        @apply h-4 w-4 text-gray-600;
+    }
+    .tf-file-upload-icon-wrapper {
+        @apply border h-8 w-8 rounded-full flex items-center justify-around;
+    }
+    .tf-file-upload-delete-btn {
+        @apply tf-text-danger;
+    }
+    .tf-file-upload-btn-size {
+        @apply h-6 w-6;
+    }
+```

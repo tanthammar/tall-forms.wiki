@@ -48,3 +48,18 @@ Extend Blade component (or override in config file)
 ```php 
 Tanthammar\TallForms\Components\Radio::class
 ```
+
+Theme
+```css
+    /* Radio */
+    /* If you want to change the color, see tailwind custom form documentation */
+    .tf-radio {
+        @apply mt-1 h-4 w-4;
+    }
+    .tf-radio-label {
+        @apply text-sm text-gray-900;
+    }
+    .tf-radio-label-spacing {
+        @apply ml-2 block;
+    }
+```

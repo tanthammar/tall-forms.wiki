@@ -30,6 +30,13 @@ Available options:
 * warning
 * `null` Omitting the property uses the `default` color from the config file.
 
+### Theme
+```css
+    /* Notification */
+    .tf-notify-bg-default {
+        @apply bg-teal-400;
+    }
+```
 
 # AlpineJS
 You can use this trait in both php or in frontend js. You can either set a LiveWire property that calls the notify method or you can call the notify method directly.

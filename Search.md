@@ -98,3 +98,39 @@ Extend Blade component (or override in config file)
 ```
 Tanthammar\TallForms\Components\Search::class
 ```
+
+Theme
+```css 
+ /* Search */
+    .tf-search-dropdown {
+        /* $field->listWidth will be appended */
+        @apply z-50 absolute mt-1 rounded-md bg-white shadow-lg;
+    }
+    .tf-search-dropdown-width {
+        @apply max-w-xs w-full;
+    }
+    .tf-search-ul {
+        @apply rounded-md py-1 text-base leading-6 shadow-xs overflow-auto focus:outline-none sm:text-sm sm:leading-5;
+        max-height: 15rem;
+    }
+    .tf-search-li {
+        @apply text-gray-900 cursor-default select-none relative py-2 pl-3;
+        padding-right: 2.25rem;
+    }
+    .tf-search-selected {
+        @apply text-white tf-bg-primary;
+    }
+    .tf-search-unselected {
+        @apply text-gray-900;
+    }
+    .tf-search-icon {
+        @apply absolute inset-y-0 right-0 flex items-center pr-4;
+    }
+    .tf-search-icon-selected {
+        @apply text-white;
+    }
+    .tf-search-icon-unselected {
+        @apply text-indigo-600;
+    }
+
+```

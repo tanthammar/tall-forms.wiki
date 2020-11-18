@@ -42,16 +42,46 @@ Makes the array sortable. Show buttons to change the order of the array items. (
 There is no blade component for the Repeater field, it is a plain blade view that wraps each field.
 
 ### Styling
-Apart from dynamic styling mentioned above, these options in the config file relates to the Repeater field.
-```
-config('tall-forms.field-attributes.repeater-wrapper')
-config('tall-forms.field-attributes.repeater-wrapper-grid')
+Apart from dynamic styling mentioned above, you can alter the styling in the theme.
+
+```css 
+/* Repeater */
+    .tf-repeater-root {
+        @apply w-full my-2;
+    }
+    .tf-repeater-wrapper {
+        @apply flex flex-col divide-y mb-2 rounded border;
+    }
+    .tf-repeater-wrapper-outer {
+        @apply flex flex-col sm:flex-row px-2 sm:space-x-3 items-center py-2;
+    }
+    .tf-repeater-wrapper-grid {
+        @apply flex-1 sm:grid sm:grid-cols-12 gap-x-2;
+    }
+    .tf-repeater-btns-wrapper {
+        @apply my-4 sm:my-0 flex-shrink space-x-1 items-center justify-end;
+    }
+    .tf-repeater-btn-size {
+        @apply h-8 w-8;
+    }
+    .tf-repeater-sorter-color {
+        @apply text-gray-400;
+    }
+    .tf-repeater-delete-btn {
+        @apply tf-text-danger;
+    }
+    .tf-repeater-add-button {
+        @apply rounded shadow text-white tf-bg-primary;
+    }
+    .tf-repeater-add-button-size {
+        @apply h-5 w-5 m-2;
+    }
 ```
 
-You can also set the icons for the buttons in the config file.
+You can also change the default blade views for the icons in the config file.
 ```
 //icons
-'arrow-up-icon' => 'light/arrow-up', //used as @svg('light/arrow-up', 'classes')
-'arrow-down-icon' => 'light/arrow-down',
-'trash-icon' => 'light/trash-alt',
+    'arrow-up-icon' => 'icons.cheveron-outline-up',
+    'arrow-down-icon' => 'icons.cheveron-outline-down',
+    'trash-icon' => 'icons.close-outline',
 ```

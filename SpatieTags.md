@@ -95,5 +95,16 @@ SpatieTags::make('English Categories', 'tags-en')
     ->help('Press SPACE to create a new tag, or SELECT an existing tag by CLICKING on it.'),
 ```
 
+### Theme
+```css 
+    /* Tags */
+    .tf-tags-color {
+        @apply tf-bg-primary text-white;
+    }
+    .tf-tags-x-color {
+        @apply text-gray-200;
+    }
+```
+
 # SimpleTags field
 - I am planning to make a simpleTags field, with tag styling that returns a comma-separated string value.

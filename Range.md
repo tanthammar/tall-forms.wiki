@@ -30,3 +30,17 @@ Extend Blade component (or override in config file)
 ```
 Tanthammar\TallForms\Components\Range::class
 ```
+
+Theme
+```css
+    /* Range */
+    .tf-range-value {
+        @apply rounded border px-2 font-bold;
+    }
+    .tf-range-labels {
+        @apply text-gray-600;
+    }
+    .tf-range-wrapper {
+        @apply flex space-x-2 py-2;
+    }
+```

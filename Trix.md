@@ -57,3 +57,24 @@ extend it, or override in config file.
 ```
 Tanthammar\TallForms\Components\Trix::class
 ```
+
+Theme
+```css 
+ /* Trix input body */
+    trix-editor > ul > li, .trix > ul > li {
+        @apply list-disc list-outside ml-4;
+    }
+
+    trix-editor > h1, .trix > h1 {
+        @apply text-2xl font-bold;
+    }
+
+    trix-editor > blockquote, .trix > blockquote {
+        @apply ml-4 p-4 my-4 bg-gray-200 border-l-4 text-lg;
+    }
+
+    trix-editor > ol > li, .trix > ol > li {
+        @apply list-decimal list-outside ml-4;
+    }
+
+```

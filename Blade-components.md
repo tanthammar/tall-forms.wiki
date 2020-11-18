@@ -20,7 +20,8 @@ Config file
     'select' => Components\Select::class,
     'search' => Components\Search::class,
     'trix' => Components\Trix::class,
-]
+    'svg' => Components\Svg::class,
+],
 ```
 
 This package also includes some tall-stack form components that you can use anywhere in your project (without making a form).
@@ -48,6 +49,58 @@ properties with default values and options
 'text' => null, //string
 'color' => 'indigo', //options: white, indigo, blue, green, yellow, red, gray, orange, teal
 ])
+```
+Theme
+```css
+/* buttons */
+    .tf-btn {
+        @apply inline-flex items-center border font-semibold uppercase tracking-wider rounded focus:outline-none;
+    }
+    .tf-btn-info {
+        @apply text-gray-100 tf-bg-info hover:bg-blue-600 hover:text-white focus:border-blue-700;
+    }
+    .tf-btn-success {
+        @apply text-gray-100 tf-bg-success hover:bg-green-600 hover:text-white focus:border-green-700;
+    }
+    .tf-btn-danger {
+        @apply text-gray-100 tf-bg-danger hover:bg-red-700 hover:text-white focus:border-red-700 focus:shadow;
+    }
+    .tf-btn-warning {
+        @apply text-gray-100 tf-bg-warning hover:bg-orange-500 hover:text-white focus:border-orange-700 focus:shadow;
+    }
+    .tf-btn-primary {
+        @apply text-gray-100 tf-bg-primary hover:bg-blue-800 hover:text-white focus:border-blue-800 focus:shadow;
+    }
+    .tf-btn-secondary {
+        @apply text-gray-100 tf-bg-secondary hover:bg-blue-800 hover:text-white focus:border-blue-800 focus:shadow;
+    }
+    .tf-btn-white {
+        @apply border-gray-300 bg-white text-gray-700 hover:text-gray-500 focus:border-blue-300 focus:shadow;
+    }
+    .tf-btn-indigo {
+        @apply text-indigo-100 bg-indigo-500 hover:bg-indigo-600 focus:border-indigo-700 focus:shadow;
+    }
+    .tf-btn-blue {
+        @apply text-blue-100 bg-blue-500 hover:bg-blue-600 focus:border-blue-700 focus:shadow;
+    }
+    .tf-btn-green {
+        @apply text-green-100 bg-green-500 hover:bg-green-600 focus:border-green-700 focus:shadow;
+    }
+    .tf-btn-yellow {
+        @apply text-yellow-100 bg-yellow-500 hover:bg-yellow-600 focus:border-yellow-700 focus:shadow;
+    }
+    .tf-btn-red {
+        @apply text-red-100 bg-red-500 hover:bg-red-600 focus:border-red-700 focus:shadow;
+    }
+    .tf-btn-gray {
+        @apply text-gray-100 bg-gray-500 hover:bg-gray-600 focus:border-gray-700 focus:shadow;
+    }
+    .tf-btn-orange {
+        @apply text-orange-100 bg-orange-500 hover:bg-orange-600 focus:border-orange-700 focus:shadow;
+    }
+    .tf-btn-teal {
+        @apply text-teal-100 bg-teal-500 hover:bg-teal-600 focus:border-teal-700 focus:shadow;
+    }
 ```
 
 ### Notification component

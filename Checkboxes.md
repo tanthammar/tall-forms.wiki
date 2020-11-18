@@ -56,3 +56,5 @@ Extend Blade component (or override in config file)
 ```
 Tanthammar\TallForms\Components\Checkboxes::class
 ```
+
+Theme, css classes are the same as Checkbox.

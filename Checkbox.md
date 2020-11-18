@@ -26,3 +26,17 @@ Extend Blade component (or override in config file)
 ```
 Tanthammar\TallForms\Components\Checkbox::class
 ```
+Theme
+```css 
+    /* Checkbox */
+    /* If you want to change the color, see tailwind custom form documentation */
+    .tf-checkbox {
+        @apply mt-1;
+    }
+    .tf-checkbox-label {
+        @apply text-sm text-gray-900;
+    }
+    .tf-checkbox-label-spacing {
+        @apply ml-2 block;
+    }
+```

@@ -31,7 +31,8 @@ Most styling can be customized in the theme css file.
 
 # The config file
 ```
-php artisan vendor:publish --tag=tall-form-config
+
+
 ```
 
 # Override configs on individual fields
@@ -87,3 +88,72 @@ Input::make('Name')
 ### ->`afterLabelAttr(array $attributes, bool $merge = true)`
 - Override `field-attribute['after-label']` in the config file
 
+# Theme
+```css
+/* Labels */
+    .tf-label {
+        @apply my-1 block uppercase tracking-wide text-gray-600 text-xs font-bold;
+    }
+    .tf-label-suffix {
+        @apply italic text-black text-opacity-25 text-xs;
+    }
+    .tf-after-label {
+        @apply -mt-1 block text-sm leading-4 text-gray-500;
+    }
+    .tf-inline-label-alignment {
+        @apply sm:pr-4 text-left;
+    }
+    .tf-stacked-label-alignment {
+        @apply text-left;
+    }
+    .tf-label-width { /* for inline form layout */
+        @apply sm:w-1/3 md:w-1/5;
+    }
+    .tf-label-field-wrapper-inline {
+        @apply sm:flex;
+    }
+    .tf-label-field-wrapper-stacked {
+        @apply w-full;
+    }
+
+    /* All Fields */
+    .tf-fields-wrapper {
+        @apply max-w-screen-lg mx-auto divide-gray-200 divide-y sm:grid sm:grid-cols-12;
+    }
+    .tf-field-width { /* for inline form layout */
+        @apply w-full sm:w-2/3 md:w-4/5;
+    }
+    .tf-fields-root {
+        /* do not add py-, my- or col-span-x here, see FieldRoot component. */
+        @apply w-full;
+    }
+    .tf-fields-root-py-inarray {
+        /* only vertical space here, see FieldRoot component */
+        @apply py-0;
+    }
+    .tf-fields-root-py-not-inarray {
+        /* only vertical space here, see FieldRoot component */
+        @apply py-6 sm:py-5;
+    }
+    .tf-fields-before {
+        @apply my-4 w-full border border-gray-200;
+    }
+    .tf-fields-before-text {
+        @apply block text-sm leading-5 text-gray-700 p-2;
+    }
+    .tf-fields-above {
+        @apply leading-4 text-gray-500 text-sm sm:pt-1;
+    }
+    .tf-fields-below {
+        @apply leading-tight text-gray-500 text-sm;
+    }
+    .tf-fields-below-wrapper {
+        /* null */
+    }
+    .tf-fields-after {
+        @apply my-4 w-full border border-gray-200;
+    }
+    .tf-fields-after-text {
+        @apply block text-sm leading-5 text-gray-700 p-2;
+    }
+```

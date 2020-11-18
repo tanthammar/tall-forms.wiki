@@ -31,3 +31,17 @@ DatePicker::make('Birthday')
     ->includeExternalScripts() //only included once, if multiple DatePicker fields
     ->rules('required|date_format:"Y-m-d"')
 ```
+
+### Theme
+```css 
+    /* DatePicker */
+    .tf-date-picker-clear-btn {
+        @apply w-6 h-6 text-gray-400;
+    }
+    .tf-date-picker-clear-btn-size {
+        @apply w-6 h-6;
+    }
+    .tf-date-picker-calendar-icon {
+        @apply w-6 h-6 text-gray-600;
+    }
+```

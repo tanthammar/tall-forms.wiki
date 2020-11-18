@@ -57,8 +57,16 @@ KeyVal::make('Thing')->fields([
 There is no blade component for the KeyVal field, it is a plain blade view that wraps each field.
 
 ### Styling
-Apart from dynamic styling mentioned above, these options in the config file relates to the KeyVal field.
-```
-config('tall-forms.field-attributes.keyval-wrapper')
-config('tall-forms.field-attributes.keyval-wrapper-grid')
+Apart from dynamic styling mentioned above, you can alter the styling in the theme.
+```css 
+    /* KeyVal */
+    .tf-keyval-root {
+        @apply w-full;
+    }
+    .tf-keyval-wrapper {
+        @apply flex flex-col;
+    }
+    .tf-keyval-wrapper-grid {
+        @apply sm:flex sm:grid sm:grid-cols-12 sm:gap-x-2 sm:gap-y-4;
+    }
 ```

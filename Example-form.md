@@ -249,7 +249,7 @@ class createUser extends Component
     {
         return Input::make('Text')
             ->help('Some help text')
-            ->icon('light/file-user')
+            ->icon('file-user')//requires blade ui kit icons
             ->rules('required|string');
     }
 

@@ -8,7 +8,7 @@ Input::make('Label')
     ->above('Above')
     ->below('Below')
     ->help('Some help text')
-    ->icon('light/file-user'),
+    ->icon('file-user'), //requires blade ui kit icons
 ```
 ### ->before(string $text)
 ### ->after(string $text)

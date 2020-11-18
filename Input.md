@@ -61,7 +61,7 @@ Example,  `<input type="number" step="2" min="5" max="10" />`
 - `$icon` = "path/file-name". Depending on your Blade-ui-kit-icons config.
 - Applied using the Blade-ui-kit @svg() directive
 ```php
-Input::make('Url')->type('url')->icon('light/globe')
+Input::make('Url')->type('url')->icon('globe') //requires blade ui kit icons
 ```
 
 ### `->tallIcon(string $blade_file_path)` [see Icons page->](../wiki/Icons)
@@ -105,7 +105,7 @@ Input::make('Url')->type('url')->htmlIcon('<i class="fas fa-globe-americas"></i>
     public function text()
     {
         return Input::make('Text')
-            ->icon('light/file-user')
+            ->icon('file-user')//requires blade ui kit icons
             ->rules('required|string');
     }
 
@@ -175,4 +175,12 @@ Input::make('Url')->type('url')->htmlIcon('<i class="fas fa-globe-americas"></i>
 Extend Blade component (or override in config file)
 ```
 Tanthammar\TallForms\Components\Input::class
+```
+
+Theme
+```css 
+    /* Input */
+    .tf-input-wrapper {
+        @apply my-1 flex rounded w-full relative;
+    }
 ```
