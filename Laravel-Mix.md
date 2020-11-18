@@ -18,9 +18,10 @@ const cssNesting = require('postcss-nesting'); //add this
 mix.js('resources/js/app.js', 'public/js')
     .postCss('resources/css/app.css', 'public/css', [
         require('postcss-import'),
-        cssNesting(),//and this
+        cssNesting(), //and this
         require('tailwindcss'),
-    ]);
+    ])
+    .webpackConfig(require('./webpack.config'));
 ```
 
 ### webpack.mix.js for **Laravel 7 (sass)**
