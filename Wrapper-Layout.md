@@ -74,7 +74,7 @@ public function mount()
 # Setup example
 
 ## 1. Create a wrapper view
-- Example path: `resources/views/tall-form-wrapper-layout.blade.php`
+- Example path: `resources/views/layouts/tall-form-wrapper-layout.blade.php`
 - the view **_must_** contain `@include('tall-forms::form')`
 
 ### Example wrapper view for Laravel 8 with Jetstream
@@ -110,7 +110,7 @@ public function mount()
 ## 2. Set your default wrapper view in config
 Set your default view in the `config/tall-forms.php` file.
 ```
-'wrap-view-path' => 'tall-form-wrapper-layout', //path.name-to-your-blade-view
+'wrap-view-path' => 'layouts.tall-form-wrapper-layout', //path.name-to-your-blade-view
 ```
 
 ## Livewire routes – Full-Page components [v2 docs->](https://laravel-livewire.com/docs/2.x/rendering-components#page-components)
