@@ -75,7 +75,7 @@ use Tanthammar\TallForms\Select;
 use Tanthammar\TallForms\Textarea;
 use Tanthammar\TallForms\Traits\UploadsFiles;
 
-class createUser extends Component
+class CreateUser extends Component
 {
     use TallForm, WithFileUploads, UploadsFiles;
 

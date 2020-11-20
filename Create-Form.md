@@ -1,7 +1,7 @@
 # Various ways to create Form Components
 ### 1. Using the Artisan `make` command:
 
-    php artisan make:tall-form createUser --model=User --path=Forms --action=create
+    php artisan make:tall-form CreateUser --model=User --path=Forms --action=create
 
 That command would create a new form component in `app/Http/Livewire/Forms` folder.
 
@@ -54,7 +54,7 @@ use Livewire\Component;
 use Tanthammar\TallForms\Input;
 use Tanthammar\TallForms\TallForm;
 
-class createUser extends Component
+class CreateUser extends Component
 {
     use TallForm;
 
