@@ -97,6 +97,7 @@ class CreateUser extends Component
 
 You don't have to use the `render()` method in your form component or worry about a component view, because the package handles that automatically.
 
+**Protip: you can add the `FillsColumns` trait to your model for automatic `$fillable`s via database column names.**
 
 ### Model
 The model you pass in the `mount_form($model)` method is accessed as `$this->model`
