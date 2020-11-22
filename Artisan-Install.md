@@ -34,3 +34,5 @@ When installation is complete, compile your css/js
 ```
 npm run dev
 ```
+
+### Next step -> [Create Form](../wiki/Create-Form)

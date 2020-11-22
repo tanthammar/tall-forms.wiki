@@ -1,5 +1,9 @@
 # Various ways to create Form Components
-### 1. Using the Artisan `make` command:
+- Easy: the artisan command
+- Manual: add the trait **OR** extend the component
+
+# Easy
+### Using the Artisan `make` command:
 
     php artisan make:tall-form CreateUser --model=User --path=Forms --action=create
 
@@ -20,7 +24,8 @@ That command would create a new form component in `app/Http/Livewire/Forms` fold
 
 Read more about [route model binding ->](../wiki/Model-binding)
 
-### 2. Add the `TallForm` trait
+# Manual
+### Add the `TallForm` trait
 The Artisan make command adds the `TallForm` trait to your Livewire Component.
 ```php 
 use Tanthammar\TallForms\TallForm;
@@ -32,7 +37,7 @@ class SomeComponent extends Component
 }
 ```
 
-### 3. Extend the `TallFormComponent`
+### Or extend the `TallFormComponent`
 For use cases where you want to avoid `Trait` method naming, collisions
 ```php
 use Tanthammar\TallForms\TallFormComponent;
@@ -92,7 +97,6 @@ class CreateUser extends Component
 
 You don't have to use the `render()` method in your form component or worry about a component view, because the package handles that automatically.
 
-**Protip: you can add the `FillsColumns` trait to your model for automatic `$fillable`s via database column names.**
 
 ### Model
 The model you pass in the `mount_form($model)` method is accessed as `$this->model`
