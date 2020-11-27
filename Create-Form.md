@@ -4,14 +4,16 @@
 
 # Easy
 ### Using the Artisan `make` command:
-
-    php artisan make:tall-form CreateUser --model=User
-
-That command would create a new form component in `app/Http/Livewire/Forms` folder.
+This command will create a new form component in `app/Http/Livewire/Forms` folder.
+```
+php artisan make:tall-form CreateUser --model=User
+```
 
 #### Make command options:
+```
+php artisan {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create}
+```
 
-    php artisan {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create}
 
 * **--path**: defaults to `App/Http/Livewire/Forms` folder
 * **--modelspath**: defaults to `App/Models/`
