@@ -9,8 +9,8 @@ A simple way to try to keep bots from posting forms is to add a honeypot to your
 Input::make('Street') //name the field to something that a bot has a high likelihood to auto populate
     ->type('hidden')
     ->autocomplete('srteet') //deliberately misspelled autocomplete to avoid browser autofilling value in the honeypot
-    ->custom() //just add custom to ignore this field when saving the model
-    ->class('nosy') //see the installation tutorial
+    ->custom() //make the field custom, to ignore it when saving the model
+    ->class('nosy') //this class exists in the theme.css, makes the field hidden
     ->default('hidden value')
     ->rules('regex:/^$/i'), //the honeypot should be empty
 ```
