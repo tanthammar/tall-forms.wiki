@@ -15,7 +15,7 @@ Input::make('Street') //name the field to something that a bot has a high likeli
     ->rules('regex:/^$/i'), //the honeypot should be empty
 ```
 
-### Add the `nosy` class to your `app.css` file:
+### The `.nosy` class _exists_ in the `theme.css` file:
 ```css
 
 /* honeypot field class */
@@ -23,9 +23,4 @@ Input::make('Street') //name the field to something that a bot has a high likeli
     position: absolute;
     opacity: 0;
 }
-```
-
-After editing the tailwind configs, don't forget to compile your css.
-```
-npm run dev
 ```
