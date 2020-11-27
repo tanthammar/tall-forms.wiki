@@ -3,7 +3,7 @@ A simple way to try to keep bots from posting forms is to add a honeypot to your
 - Add a `validation` rule that the field should be empty using regex
 - Add `autocomplete()` to prevent validation errors from browsers autocomplete  when the user tries to save the form.
 - Make it `type('hidden')`
-- Add the `class('nosy')` to prevent it from taking up space (see the installation tutorial for the nosy class)
+- Add the `class('nosy')` to prevent it from taking up space (the `.nosy` class exists in the theme.css)
 
 ```php
 Input::make('Street') //name the field to something that a bot has a high likelihood to auto populate
