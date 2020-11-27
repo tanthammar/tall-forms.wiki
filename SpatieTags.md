@@ -106,5 +106,11 @@ SpatieTags::make('English Categories', 'tags-en')
     }
 ```
 
+### Options in config
+```php
+//Spatie tags, search input error translation, applied as trans(...) or @lang(...)
+'spatie-tags-search-error' => 'fields.tag_search_error',
+```
+
 # SimpleTags field
 - I am planning to make a simpleTags field, with tag styling that returns a comma-separated string value.

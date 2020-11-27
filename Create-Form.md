@@ -5,24 +5,35 @@
 # Easy
 ### Using the Artisan `make` command:
 
-    php artisan make:tall-form CreateUser --model=User --path=Forms --action=create
+    php artisan make:tall-form CreateUser --model=User
 
 That command would create a new form component in `app/Http/Livewire/Forms` folder.
 
 #### Make command options:
 
-    protected $signature = 'make:tall-form {name} {--model=Model} {--path=Forms} {--modelspath=Models\} {--action=create}';
+    php artisan {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create}';
 
-* **path**: defaults to `App/Http/Livewire/Forms` folder
-* **modelspath**: defaults to `App/Models/`
-* **action**: create or update
+* **--path**: defaults to `App/Http/Livewire/Forms` folder
+* **--modelspath**: defaults to `App/Models/`
+* **--action**: create or update
 
 #### Stubs
 - There are two stubs. One for `create` forms and one for `update` forms. 
-- Make sure to pass the `--action` parameter in the make command.
+- Use the `--action` parameter in the make command.
 - The `--action=create` stub is suitable for forms with **optional** route model binding.
 
 Read more about [route model binding ->](../wiki/Model-binding)
+
+#### Examples
+Create a component in the Controllers directory
+```
+php artisan make:tall-form TestCommand --model=User --path=Http/Controllers/Livewire/Forms
+```
+
+Use a model in the App directory, example: `use App\User;`
+```
+php artisan make:tall-form TestCommand --model=User --modelspath=""
+```
 
 # Manual
 ### Add the `TallForm` trait

@@ -99,6 +99,12 @@ Extend Blade component (or override in config file)
 Tanthammar\TallForms\Components\Search::class
 ```
 
+### Config options
+```php 
+//Select placeholders and help, applied as trans(...) or @lang(...)
+'search-placeholder' => 'global.search_placeholder', //'Search ...' //used for both Search and SearchList fields
+```
+
 Theme
 ```css 
  /* Search */

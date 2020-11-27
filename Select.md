@@ -54,3 +54,9 @@ Extend Blade component (or override in config file)
 ```
 Tanthammar\TallForms\Components\Select::class
 ```
+
+### Config options
+```php 
+//Select placeholders and help, applied as trans(...) or @lang(...)
+'select-placeholder' => 'global.select_placeholder', //'Please select an option...'
+```
