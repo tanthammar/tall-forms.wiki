@@ -11,7 +11,7 @@ That command would create a new form component in `app/Http/Livewire/Forms` fold
 
 #### Make command options:
 
-    php artisan {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create}';
+    php artisan {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create}
 
 * **--path**: defaults to `App/Http/Livewire/Forms` folder
 * **--modelspath**: defaults to `App/Models/`
