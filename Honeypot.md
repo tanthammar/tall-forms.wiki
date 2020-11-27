@@ -11,8 +11,8 @@ Input::make('Street') //name the field to something that a bot has a high likeli
     ->autocomplete('srteet') //deliberately misspelled autocomplete to avoid browser autofilling value in the honeypot
     ->custom() //make the field custom, to ignore it when saving the model
     ->class('nosy') //this class exists in the theme.css, makes the field hidden
-    ->default('hidden value')
-    ->rules('regex:/^$/i'), //the honeypot should be empty
+    ->default('') //the honeypot should be empty
+    ->rules('nullable|regex:/^$/i') //the form will not be saved if the field has a value
 ```
 
 ### The `.nosy` class _exists_ in the `theme.css` file:
