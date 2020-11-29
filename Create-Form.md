@@ -11,13 +11,14 @@ php artisan make:tall-form CreateUser --model=User
 
 #### Make command options:
 ```
-php artisan make:tall-form {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create}
+php artisan make:tall-form {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create} {--overwrite=false}
 ```
 
 
 * **--path**: defaults to `App/Http/Livewire/Forms` folder
 * **--modelspath**: defaults to `App/Models/`
-* **--action**: create or update
+* **--action**: `create` or `update`
+* **--overwrite**: `true` or `false`. Default = false. Overwrite existing files?
 
 #### Stubs
 - There are two stubs. One for `create` forms and one for `update` forms. 
