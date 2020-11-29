@@ -11,7 +11,7 @@ php artisan make:tall-form CreateUser --model=User
 
 #### Make command options:
 ```
-php artisan {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create}
+php artisan make:tall-form {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create}
 ```
 
 
