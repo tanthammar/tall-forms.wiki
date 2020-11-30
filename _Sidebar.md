@@ -18,7 +18,7 @@
     * [Model binding](../wiki/Model-binding)
     * [Form Data](../wiki/Form-Data)
         * [Custom Data](../wiki/Custom-Data)
-    * [Properties](../wiki/Form-Properties)
+    * [Properties & Buttons](../wiki/Form-Properties-and-Buttons)
     * [Methods](../wiki/Form-Methods)
     * [Lifecycle Hooks](../wiki/Lifecycle-Hooks)
     * [Slots](../wiki/Form-Slots)

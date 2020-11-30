@@ -68,7 +68,7 @@ Executes after form_data is set. Example:
 
 
 ### `delete()`
-- [See `$showDelete` property](../wiki/Form-Properties#bool-showreset)
+- [See `$showDelete` property](../wiki/Form-Properties-and-Buttons#bool-showreset)
 - Add your own `delete()` method to your component or use the default, provided by this package
 
 This is the default `delete()` method:
@@ -98,7 +98,7 @@ Example:
     
 ### `saveAndGoBackResponse()`
 
-- [Also read $showGoBack property](../wiki/Form-Properties#bool-showgoback)
+- [Also read $showGoBack property](../wiki/Form-Properties-and-Buttons#bool-showgoback)
 - This method defines the response after successful submission via the `Save & Go Back` button. 
 - By default it returns `redirect()->back()`.
 

@@ -4,6 +4,8 @@
     public bool $showDelete = true;
     public bool $showReset = true;
     public bool $showGoBack = true;
+    public string $saveStayBtnTxt;
+    public string $saveBackBtnTxt;
     public string $onKeyDownEnter;
 
 // see Field/Base Field/Validation
@@ -40,6 +42,11 @@
     public string $wrapViewPath;
     public string $layout;
 ```
+### string `saveStayBtnTxt`
+Override config, set the text for the `Save and Stay` button.
+
+### string `saveBackBtnTxt`
+Override config, set the text for the `Save and Go Back` button.
 
 ### bool `$showSave`
 Show the forms **save** button. 
@@ -62,10 +69,18 @@ Redirects the user to the previous page after the form is successfully submitted
 * Applied to `wire:submit.prevent`
 * Adds a component **method name** to the `<form>` tag that is executed when the user hits the enter key.
 
-Example:
-```php 
-public function mount(Model $model)
-{
-    $this->onKeyDownEnter = 'saveAndStay', //or any other component method, wire:submit.prevent
-}
+Example
+```php
+    public function mount(?SomeModel $model)
+    {
+        $this->fill([
+            'onKeyDownEnter' => 'saveAndStay', //or any other component method, remove the line if you don't want any action at all
+            'showGoBack' => true,
+            'showReset' => true,
+            'showDelete' => false,
+            'saveStayBtnTxt' => 'Next >>',
+            'saveBackBtnTxt' => '<< Previous',
+        ]);
+        $this->mount_form($model);
+    }
 ```

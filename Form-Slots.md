@@ -24,7 +24,7 @@
 * `$headView = 'path/your-blade-view-name'` `@include` a blade view in the `$headView` form slot, above the form. Disregards `$wrapWithView`.
 * `$formTitle`, displayed above the form if `!$headView` or `!$wrapWithView`
 * `$formSubtitle`, displayed above the form, below the `$formTitle`, if `!$headView` or `!$wrapWithView`
-* `$wrapWithView`, see [Form Properties](../wiki/Form-Properties) page
+* `$wrapWithView`, see [Form Properties](../wiki/Form-Properties-and-Buttons) page
 * **Styling** in the config file
     * form-head
     * form-title
