@@ -14,7 +14,7 @@ Auto-generate responsive Laravel Livewire (TALL-stack) form components with real
 [![Latest Unstable Version](https://poser.pugx.org/tanthammar/tall-forms/v/unstable)](//packagist.org/packages/tanthammar/tall-forms) 
 [![License](https://poser.pugx.org/tanthammar/tall-forms/license)](//packagist.org/packages/tanthammar/tall-forms)
 
-- [Support](https://github.com/tanthammar/tall-forms/issues)
+- [Support](../wiki/Support)
 - [Contributions](https://github.com/tanthammar/tall-forms/pulls)
 
 # Features
@@ -26,6 +26,12 @@ Auto-generate responsive Laravel Livewire (TALL-stack) form components with real
 # Status
 The package is actively maintained and being used in live projects without issues, but please test thoroughly in your project.
 
-# Help wanted
+# 🙋 Help wanted
 - If you like this package, please help me with the documentation and tests. Send me a PM.
 - **Pull Requests** I appreciate any input that improves the functionality and usability of this package. **Please contribute!**
+
+# 💬 Questions/Chat - Discord
+Discuss with other tall-form users on the official Livewire Discord channel. 
+You'll find me in the "partners/tall-forms" channel.
+
+🔗 https://discord.gg/livewire
