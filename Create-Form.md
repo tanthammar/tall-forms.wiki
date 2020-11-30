@@ -1,5 +1,6 @@
 # Various ways to create Form Components
-- Easy: the artisan command
+- Easy: the artisan command, generate form
+- Blazing fast: sponsor artisan command, auto generate forms, for all models, WITH fields
 - Manual: add the trait **OR** extend the component
 
 # Easy
@@ -38,6 +39,11 @@ Use a model in the App directory, example: `use App\User;`
 ```
 php artisan make:tall-form TestCommand --model=User --modelspath=""
 ```
+
+# Blazing fast
+Auto generate forms, for all Eloquent models in your project, with fields for all db columns - using a single artisan command.<br>
+Please 💗 [sponsor this package 🔗](https://github.com/sponsors/tanthammar) to get access to this command.
+<br>Watch the demo on YouTube: https://www.youtube.com/watch?v=i4dVmFubXFs
 
 # Manual
 ### Add the `TallForm` trait
