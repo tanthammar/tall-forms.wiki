@@ -11,18 +11,19 @@ php artisan make:tall-form CreateUser --model=User
 
 #### Make command options:
 ```
-php artisan make:tall-form {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create} {--overwrite=false}
+php artisan make:tall-form {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create} {--overwrite=false} {--skipexisting=true}
 ```
 
 
-* **--path**: defaults to `App/Http/Livewire/Forms` folder
-* **--modelspath**: defaults to `App/Models/`
-* **--action**: `create` or `update`
-* **--overwrite**: `true` or `false`. Default = false. Overwrite existing files?
+- **--path**: defaults to `App/Http/Livewire/Forms` folder
+- **--modelspath**: defaults to `App/Models/`, see example below
+- **--action**: `create` or `update`, controls which stub to be used
+- **--overwrite**: `true` or `false`. Default = `false`.  **WARNING:** Overwrites _ALL_ existing files, without prompts.
+- **--skipexisting**: `true` or `false`. Default = `true`. If true, you'll be prompted to confirm overwriting _EACH_ existing file.
 
 #### Stubs
 - There are two stubs. One for `create` forms and one for `update` forms. 
-- Use the `--action` parameter in the make command.
+- Defined by the `--action` parameter in the make command.
 - The `--action=create` stub is suitable for forms with **optional** route model binding.
 
 Read more about [route model binding ->](../wiki/Model-binding)
