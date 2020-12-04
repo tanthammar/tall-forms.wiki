@@ -8,7 +8,11 @@
 # Additional methods
 
 ### ->fields($fields = [ ])
-You can use all field types except: `'array', 'keyval', 'repeater', 'checkboxes', 'multiselect'` and `'spatie-tags'` in the KeyVal field.
+You can use almost any field type, an error will be thrown if you use an invalid field.
+
+### ->labelEachRow()
+- Show all field slots (labels and more) on every iteration. 
+- Without this, the label will only be displayed above the first row.
 
 ### ->sortable()
 Makes the array sortable. Show buttons to change the order of the array items. (See the image)

@@ -8,7 +8,8 @@
 # Additional methods
 
 ### ->fields($fields = [ ])
-You can use all field types except: `'array', 'keyval', 'repeater', 'checkboxes', 'multiselect'` and `'spatie-tags'` in the KeyVal field.
+- **Nested KeyVal fields are supported** in multiple levels.
+- You can use almost any field type, an error will be thrown if you use an invalid field.
 
 
 ### ->wrapperClass(string $classes)
