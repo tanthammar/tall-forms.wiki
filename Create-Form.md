@@ -12,12 +12,12 @@ php artisan make:tall-form CreateUser --model=User
 
 #### Make command options:
 ```
-php artisan make:tall-form {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models/} {--action=create} {--overwrite=false} {--skipexisting=false}
+php artisan make:tall-form {name} {--model=Model} {--path=Http/Livewire/Forms} {--modelspath=Models} {--action=create} {--overwrite=false} {--skipexisting=false}
 ```
 
 Options, and their default values.
 - **--path** = `App/Http/Livewire/Forms` Output path.
-- **--modelspath** = `App/Models/`. See example below. 
+- **--modelspath** = `Models`. You can set this to `App` or `Any\\Path\\With\\Backslash`  `/Or/Slash`. 
 - **--action** = `create`. Options: `create` or `edit`. Controls which stub to be used
 - **--overwrite** = `false`.  **WARNING:** Overwrites _ALL_ existing forms, without prompts.
 - **--skipexisting** = `false`. `If false && overwrite=false`, you'll be prompted to confirm overwriting _EACH_ existing file.
@@ -35,9 +35,9 @@ Create a component in the Controllers directory
 php artisan make:tall-form TestCommand --model=User --path=Http/Controllers/Livewire/Forms
 ```
 
-Use a model in the App directory, example: `use App\User;`
+Use a model in the `App` directory, example: `use App\User;`
 ```
-php artisan make:tall-form TestCommand --model=User --modelspath=""
+php artisan make:tall-form TestCommand --model=User --modelspath="App"
 ```
 
 # Blazing fast
