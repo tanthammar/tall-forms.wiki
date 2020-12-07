@@ -113,8 +113,10 @@ Set your default view in the `config/tall-forms.php` file.
 'wrap-view-path' => 'layouts.tall-form-wrapper-layout', //path.name-to-your-blade-view
 ```
 
-## Livewire routes – Full-Page components [v2 docs->](https://laravel-livewire.com/docs/2.x/rendering-components#page-components)
-The wrapper layout is extremely useful if you want to use routes to load a Livewire full-page component.
+## Livewire (routes) = full-page components
+The wrapper layout is extremely useful if you want to use routes to load a Livewire full-page component. 
+[Read more in the Livewire docs->](https://laravel-livewire.com/docs/2.x/rendering-components#page-components)
+
 Example
 ```php
 Route::get('/user/{user?}', UserForm::class);

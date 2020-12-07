@@ -1,5 +1,6 @@
-### 1. Make sure to read the [Tailwind Config](../wiki/Tailwind-Config) page
-### 2. To avoid some issues, add `null` to `$header` and `$slot` in `app.blade.php`
+# Layout fixes for Laravel 8 Breeze and Jetstream.
+### 1. Read the "Tailwind Config" page.
+### 2. Add `null` to `$header` in `app.blade.php`
 ```blade
 <!-- Page Heading -->
 <header class="bg-white shadow">
@@ -10,9 +11,9 @@
 
 <!-- Page Content -->
 <main>
-    {{ $slot ?? null }}
+    {{ $slot }}
 </main>
 ```
 
 ### 3. Register & Login
-With the default installation of Laravel Jetstream you can't use the `app.blade.php` without being logged in.
+With the default installation of Laravel Jetstream & Breeze you can't use the `app.blade.php` without being logged in.
