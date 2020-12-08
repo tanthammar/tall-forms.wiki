@@ -52,4 +52,12 @@ It covers things like `h-(screen-1.5)`
     },
 ```
 
+### Deprecated classes in Tailwind 2.0
+Some classnames that are used by this package were removed in Tailwind 2.0. They are added to the 2.x theme for backward compatibility. you can continue using them just as in Tailwind 1.0
+
+The 2.x tall-theme.css contains: 
+* `form-*` classes from the former tailwind `custom-forms` plugin.
+* all the `Teal` colors from Tailwind 1.x
+* `shadow-xs` class from Tailwind 1.x
+
 ## Next step -> [setup Laravel Mix](../wiki/Laravel-Mix)
