@@ -13,7 +13,7 @@ Input::make('Search')->wire('wire:model.debounce.750ms')
 
 ### ->inputAttr(array $attributes)
 - **Do NOT set** any `wire:model...`, use `->wire()` instead. Otherwise, it will be applied twice.
-- Override `field-attribute['input']` in the config file
+- Overrides the `field-attribute['input']` in the config file
 - A very powerful feature because you can apply anything here.
 - Some custom fields does not have this method, like `SpatieTags`, `FileUpload` and `Trix`, 
 as it could break their functionality.
