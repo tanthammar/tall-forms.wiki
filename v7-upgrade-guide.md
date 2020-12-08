@@ -15,7 +15,7 @@ You don't have to publish the new theme. There are two publish commands, use the
 * Tailwind 2.0 tall-theme.css
 * New `vendor:publish` commands have been added for Tailwind 1.0 and 2.0 stubs.
 * The `make:tall-forms-installation` has been updated to support Tailwind 2.0, + tested on Laravel 8 with/without Jetstream and Breeze
-* Tailwind 1.0 "Orange" color is added to the new Tailwind 2.0 theme for backward compatibility.
+* Tailwind 1.0 `"Teal"` color is added to the new Tailwind 2.0 theme for backward compatibility.
 * Tailwind custom-forms plugin classes (form-input, form-select...) are added to the Tailwind 2.0 theme for backward compatibility.
 * The new theme has some modifications regarding the styling of inputs. (see, tall-theme.css)
 * Watch the screen casts on the [TallForms Youtube channel](https://youtu.be/Id9YNcP-UYM), for a detailed walk-through.
