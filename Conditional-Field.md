@@ -7,7 +7,7 @@
     public function fields()
     {
         return [
-           filled($this->someBoolean) ? Input::make('Conditional Field 1')->required() : Input::make('Conditional Field 2')->required(),
+           $this->someBoolean ? Input::make('Conditional Field 1')->required() : Input::make('Conditional Field 2')->required(),
         ];
    }
 ```
