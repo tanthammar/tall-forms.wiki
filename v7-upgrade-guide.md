@@ -2,7 +2,7 @@
 You don't have to publish the new theme. There are two publish commands, use the one that matches your Tailwind version.
 
 # Breaking changes
-* There are no breaking changes, except that the default `vendor:publish` commands publishes <br>Tailwind 2.0 stubs instead of Tailwind 1.0. (There are separate publish commands for both versions)
+* There are no breaking changes, except that the default `vendor:publish` command publishes <br>Tailwind 2.0 stubs instead of Tailwind 1.0. (There are separate publish commands for both versions)
 * **_IMPORTANT_** **_Using the new theme, doesn't make the rest of your app compatible with Tailwind 2.0_**. Follow the instructions in [the official Tailwind upgrade guide](https://tailwindcss.com/docs/upgrading-to-v2) to upgrade the rest of your app.
 
 # Upgrade instructions
