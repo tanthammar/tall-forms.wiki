@@ -32,6 +32,14 @@ Tailwind v1.x
 php artisan vendor:publish --tag=tall-form-theme-tw1x-sass
 ```
 
+### Deprecated classes in the 2.x theme
+Some classnames that are used by this package were removed in Tailwind 2.0. They are added to the 2.x theme for backward compatibility. you can continue using them just as in Tailwind 1.0
+
+The 2.x tall-theme.css contains: 
+    * `form-*` classes from the former tailwind `custom-forms` plugin.
+    *  all the `Teal` colors from Tailwind 1.x
+    * `shadow-xs` class from Tailwind 1.x
+
 
 ### 2. Import the theme to `app.css` or `app.scss`
 Add `@import 'tall-theme';` after `@import 'tailwindcss/components';`.
