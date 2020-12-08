@@ -20,7 +20,7 @@ You don't have to publish the new theme. There are two publish commands, use the
 * The new theme has some modifications regarding the styling of inputs. (see, tall-theme.css)
 * Watch the screen casts on the [TallForms Youtube channel](https://youtu.be/Id9YNcP-UYM), for a detailed walk-through.
 * The 2.0 theme contains: 
-    * all the deprecated `form-*`classes.
+    * deprecated `form-*`classes.
     * all the `Teal` colors from Tailwind 1.x
     * `shadow-xs` class
     * you can continue using them just as in Tailwind 1.0
