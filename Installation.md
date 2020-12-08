@@ -11,10 +11,9 @@ composer require tanthammar/tall-forms
 - See the [Artisan Install](../wiki/Artisan-Install) wiki page
 
 # Manual installation (existing projects)
-Follow all these steps in order (see the sidebar):
-* [TALL-forms](../wiki/Installation)
+Go through the pages in the following order (see the sidebar):
+* Tailwind Config for [v2x](../wiki/Tailwind-Config-2x) or [v1x](../wiki/Tailwind-Config) (+ Laravel Mix) - see sidebar
 * [Laravel Mix](../wiki/Laravel-Mix)
-* [Tailwind Config](../wiki/Tailwind-Config)
 * [Theme](../wiki/Theme)
 * [Wrapper Layout](../wiki/Wrapper-Layout)
 

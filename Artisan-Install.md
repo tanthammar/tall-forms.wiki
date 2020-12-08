@@ -1,15 +1,18 @@
 ### Easy preset installation, both Laravel 7 & 8
 * The package has an artisan command for easy installation in a fresh project.
 * It covers all the steps in a "Manual installation" (see sidebar). 
-* It works for both Laravel 7 and 8 (with and without Jetstream).
+* It works for both Laravel 7 and 8 (tested w Jetstream & Breeze).
 
 
 
-### Requirements
+# Preparations
+* Install Laravel
+* Install Laravel Livewire 2.3.5 and AlpineJS
+* Add `@stack('styles')` after `@livewireStyles` and `@stack('scripts')` after `@livewireScripts`, 
+to your `resources/views/layouts/app.blade.php` file.
 * Backup your project before running this command.
-* If you use git, it will `exec()` a `git commit` before and after installation.
-* The command assumes that you already installed Laravel and Livewire and did `npm install`.
-* Make sure you installed Livewire >=v2 correctly.
+* If you use git, it will `exec()` a `git commi^t` before and after installation.
+
 
 ### Installing this package via composer:
 ```

@@ -6,13 +6,14 @@
     * Quickstart
         * [Artisan Install](../wiki/Artisan-Install)
     * Manual installation
-        * [TALL-forms](../wiki/Installation)
+        * [Install Tall-forms](../wiki/Installation)
+        * [Tailwind 2.x Config](../wiki/Tailwind-Config-2x)
+        * [Tailwind 1.x Config](../wiki/Tailwind-Config)
         * [Laravel Mix](../wiki/Laravel-Mix)
-        * [Tailwind Config](../wiki/Tailwind-Config)
         * [Theme](../wiki/Theme)
         * [Wrapper Layout](../wiki/Wrapper-Layout)
-        * [Laravel 8 Jetstream](../wiki/Laravel-8-Jetstream)
     * Optional
+        * [Breeze & Jetstream](../wiki/Laravel-8-Jetstream)
         * [Icons](../wiki/Icons)
 * Form component
     * [Create Form](../wiki/Create-Form)

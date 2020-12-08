@@ -1,29 +1,31 @@
 --------------
-# CSS, add support for nested css
-If you don't use Sass (Laravel 8), you must add support for nested css.
-Otherwise, you won't be able to use the form theme.
+# CSS (Laravel 8)
+### Add support for nested css
+You must add support for nested css, 
+if you used the Artisan command to install Tall-forms, or if you installed the `custom.css`
+Otherwise, you won't be able to compile your css.
 ```
-npm install postcss-nesting
+npm install postcss-import autoprefixer@9 postcss-nesting alpinejs
 ```
-
+or if you are using PostCSS 8
 ```
-npm install postcss-import
+npm install postcss@latest autoprefixer@latest postcss-nesting alpinejs
 ```
 
 ### webpack.mix.js for **Laravel 8 (css)**
 ```js
 const mix = require('laravel-mix');
-const cssNesting = require('postcss-nesting'); //add this
+const cssNesting = require('postcss-nesting'); //<-- ADD THIS -->
 
 mix.js('resources/js/app.js', 'public/js')
     .postCss('resources/css/app.css', 'public/css', [
         require('postcss-import'),
-        cssNesting(), //and this
+        cssNesting(), //<-- AND THIS -->
         require('tailwindcss'),
-    ])
-    .webpackConfig(require('./webpack.config'));
+        require('autoprefixer') //if you're on tailwind 2
+    .webpackConfig(require('./webpack.config')); //if you're on Jetstream v1.x
 ```
-
+# Sass (Laravel 7)
 ### webpack.mix.js for **Laravel 7 (sass)**
 ```js
 const mix = require('laravel-mix');
