@@ -1,5 +1,5 @@
 # You can use this version with both Tailwind 1.0 and 2.0
-You don't have to publish the new theme. There are two theme publish commands, use the one that matches your Tailwind version.
+You don't have to publish the new theme. There are two publish commands, use the one that matches your Tailwind version.
 
 # Breaking changes
 * There are no breaking changes, except that the default `vendor:publish` commands publishes <br>Tailwind 2.0 stubs instead of Tailwind 1.0. (There are separate publish commands for both versions)
