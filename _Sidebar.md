@@ -2,6 +2,7 @@
     * [Requirements](../wiki/Requirements)
     * [v5 Upgrade Guide](../wiki/v5-upgrade-guide)
     * [v6 Upgrade Guide](../wiki/v6-upgrade-guide)
+    * [v7 Upgrade Guide](../wiki/v7-upgrade-guide)
     * [Support](../wiki/Support)
     * Quickstart
         * [Artisan Install](../wiki/Artisan-Install)
