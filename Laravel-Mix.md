@@ -39,4 +39,4 @@ mix.js('resources/js/app.js', 'public/js')
     });
 
 ```
-# [Next -> install the theme](../wiki/Theme)
+## Next step -> [install the theme](../wiki/Theme)

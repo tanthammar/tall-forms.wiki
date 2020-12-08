@@ -82,4 +82,4 @@ module.exports = {
     purge: { ...
 ```
 
-# [Next -> setup Laravel Mix](../wiki/Laravel-Mix)
+## Next step -> [setup Laravel Mix](../wiki/Laravel-Mix)

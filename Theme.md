@@ -93,3 +93,4 @@ Add `@import 'custom.css';` after `@import 'tailwindcss/components';`.
 ```
 npm run dev
 ```
+## Next step -> [Wrapper Layout](../wiki/Wrapper-Layout)
