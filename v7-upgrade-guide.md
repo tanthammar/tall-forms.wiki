@@ -1,4 +1,4 @@
-# You can use this version with both Tailwind 1.0 and Tailwind 2.0
+# You can use this version with both Tailwind 1.0 and 2.0
 You don't have to publish the new theme. There are two theme publish commands, use the one that matches your Tailwind version.
 
 # Breaking changes
