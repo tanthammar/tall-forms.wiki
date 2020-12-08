@@ -52,4 +52,4 @@ It covers things like `h-(screen-1.5)`
     },
 ```
 
-# [Next -> install the form theme](../wiki/Theme)
+# [Next -> setup Laravel Mix](../wiki/Laravel-Mix)

@@ -122,3 +122,5 @@ Example
 Route::get('/user/{user?}', UserForm::class);
 ```
 
+### Next step -> [Create Form](../wiki/Create-Form)
+

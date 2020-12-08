@@ -39,3 +39,5 @@ If you still decide to publish the views it would be a good idea to watch this p
 ```
 php artisan vendor:publish --tag=tall-form-views
 ```
+
+# Next Tailwind [2.x](../wiki/Tailwind-Config-2x) or [1.x](../wiki/Tailwind-Config) config

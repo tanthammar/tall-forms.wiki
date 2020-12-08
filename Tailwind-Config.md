@@ -82,4 +82,4 @@ module.exports = {
     purge: { ...
 ```
 
-# [Next -> install the form theme](../wiki/Theme)
+# [Next -> setup Laravel Mix](../wiki/Laravel-Mix)
