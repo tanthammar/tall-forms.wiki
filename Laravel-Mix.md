@@ -5,11 +5,11 @@ You must add support for nested css,
 if you used the Artisan command to install Tall-forms, or if you installed the `custom.css`
 Otherwise, you won't be able to compile your css.
 ```
-npm install postcss-import autoprefixer@9 postcss-nesting alpinejs
+npm install postcss-import autoprefixer@9 postcss-nesting alpinejs --save-dev
 ```
 or if you are using PostCSS 8
 ```
-npm install postcss@latest autoprefixer@latest postcss-nesting alpinejs
+npm install postcss@latest autoprefixer@latest postcss-nesting alpinejs --save-dev
 ```
 
 ### webpack.mix.js for **Laravel 8 (css)**
