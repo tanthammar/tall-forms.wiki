@@ -49,7 +49,7 @@ class MyField extends Component
 
     public function render(): View
     {
-        return view('tall-forms::components.my-field'); //observe the file name
+        return view('components.my-field'); //observe the file name
     }
 ```
 
@@ -104,14 +104,11 @@ Example using an input field based on `MyField` blade component class:
 ```
 
 ### Troubleshooting
-There are a few unresolved issues with Livewire (v2), loosing `$this` context. 
 If you run into errors where you get a message that the **property or method does not exist** in `Livewire\LivewireViewCompilerEngine`, you are probably trying to access <br>`{{$this->someComponentMethod()}}` or `{{$this->someComponentProperty}}` or `{{$someComponentProperty}}`. 
-<br>To get around it, you have to pass the property from the field blade view to the blade component. 
+<br>To get around it, you have to pass the property from the field blade `view` to the blade `component`. 
 
-##### Avoid `@entangle`
-`@entangle`is at the time of writing (2020-09-27), somewhat unstable. 
-I would currently not recommend creating any fields that rely on it.
-* [Current `@entangle` issues](https://github.com/livewire/livewire/issues?q=entangle)
+##### `@entangle` issues
+If you are having trouble with `@entangle` I recommend reviewing [existing `@entangle` issues](https://github.com/livewire/livewire/issues?q=entangle)
 
 # Please share your field!
 If you make a new field. Please share it! Make a PR or paste the code in an issue, and I'll add it to the package.
