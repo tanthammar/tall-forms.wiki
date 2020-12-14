@@ -1,4 +1,6 @@
-# Wrapper view and Layout.
+# Creating a wrapper view is mandatory, using it is optional!
+- You have to **create** a wrapper view, _otherwise you'll get an error_ when you `run php artisan view:cache`). 
+- If you don't want to use it, **set `$wrapWithView` to `false` in the `mount()` method** to disable this option.
 
 # Quick setup
 This setup matches the default `config/tall-forms.php` for `'wrap-view-path' => 'tall-forms::wrapper-layout'`
@@ -43,10 +45,7 @@ _**before using the techniques described on this page.**_
     - **default** = null (Livewire looks for the app.blade.php layout.)
     - used as `return view()->layout($layout)`
 
-# Creating a wrapper view is mandatory, using it is optional!
-- You have to **create** a wrapper view, otherwise you'll get an error when you `run php artisan view:cache`). 
-- If you don't want to use it, **set `$wrapWithView` to `false` in the `mount()` method** to disable this option.
-### Disable wrapper view
+# Disable wrapper view
 ```php
 public function mount()
 {
