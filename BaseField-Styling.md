@@ -29,12 +29,6 @@ The docs for each field type also states the name of the corresponding Blade cla
 Most styling can be customized in the theme css file.
 
 
-# The config file
-```
-
-
-```
-
 # Override configs on individual fields
 With these methods you _**merge OR override**_ the `field-attribute` values set in the config file.
 
@@ -64,28 +58,28 @@ Input::make('Name')
 ------------
 #### **IMPORTANT!**: Do NOT set any `wire:model...` with these methods, use `wire()` instead, otherwise, it will be applied twice.
 
-### ->`rootAttr(array $attributes, bool $merge = true)`
+### ->`rootAttr(array $attributes, bool $mergeClasses = true)`
 - Override `field-attribute['root']` in the config file
 
-### ->`beforeAttr(array $attributes, bool $merge = true)`
+### ->`beforeAttr(array $attributes, bool $mergeClasses = true)`
 - Override `field-attribute['before']` in the config file
 
-### ->`beforeTextAttr(array $attributes, bool $merge = true)`
+### ->`beforeTextAttr(array $attributes, bool $mergeClasses = true)`
 - Override `field-attribute['before-text']` in the config file
 
-### ->`aboveAttr(array $attributes, bool $merge = true)`
+### ->`aboveAttr(array $attributes, bool $mergeClasses = true)`
 - Override `field-attribute['above']` in the config file
 
-### ->`belowAttr(array $attributes, bool $merge = true)`
+### ->`belowAttr(array $attributes, bool $mergeClasses = true)`
 - Override `field-attribute['below']` in the config file
 
-### ->`belowWrapperAttr(array $attributes, bool $merge = true)`
+### ->`belowWrapperAttr(array $attributes, bool $mergeClasses = true)`
 - Override `field-attribute['below-wrapper']` in the config file
 
-### ->`afterTextAttr(array $attributes, bool $merge = true)`
+### ->`afterTextAttr(array $attributes, bool $mergeClasses = true)`
 - Override `field-attribute['after-text']` in the config file
 
-### ->`afterLabelAttr(array $attributes, bool $merge = true)`
+### ->`afterLabelAttr(array $attributes, bool $mergeClasses = true)`
 - Override `field-attribute['after-label']` in the config file
 
 # Theme
