@@ -51,6 +51,7 @@
     * [Select](../wiki/Select)
     * [Multiselect](../wiki/Multiselect)
     * [SpatieTags](../wiki/SpatieTags)
+    * [Tabs](../wiki/Tabs)
     * [Textarea](../wiki/Textarea)
     * [Trix](../wiki/Trix)
     * [Custom Field](../wiki/Custom-Field)
