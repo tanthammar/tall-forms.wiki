@@ -10,6 +10,7 @@ public function onCreateModel($validated_data): void
 public function delete(): Application|RedirectResponse|Redirector
 public function saveAndStayResponse(): void
 public function saveAndGoBackResponse(): Application|RedirectResponse|Redirector
+public function resetFormData(): void
 public function render(): Application|Factory|View|Mixed
 public function autoSelectSingleArrayValue(string $arrayName, string $field): void
 ```
@@ -109,6 +110,20 @@ Example on how to override the method:
         return redirect()->route('users.index');
     }
     
+### `resetFormData()` = Reset button
+* If you want to override the default reset form method
+* You can call this method to reset the form, in any another method
+```php
+    $this->resetFormData();
+```
+Default:
+```php
+    public function resetFormData()
+    {
+        $this->resetErrorBag();
+        $this->setFormProperties();
+    }
+```
 
 
 ### `render()`, not needed
