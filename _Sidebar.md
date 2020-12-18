@@ -43,6 +43,7 @@
     * [ImageCropper](../wiki/Image-Cropper)
     * [Input](../wiki/Input)
     * [KeyVal](../wiki/KeyVal) (Array)
+    * [Panels](../wiki/Panel)
     * [Radio](../wiki/Radio)
     * [Range](../wiki/Range)
     * [Repeater](../wiki/Repeater) (Array)
