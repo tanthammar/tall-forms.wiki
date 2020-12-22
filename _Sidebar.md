@@ -37,6 +37,7 @@
 * Field types
     * [Checkbox](../wiki/Checkbox)
     * [Checkboxes](../wiki/Checkboxes)
+    * [CKEditor](../wiki/CKEditor)
     * [DatePicker](../wiki/Date-Picker)
     * [FileUpload](../wiki/FileUpload)
     * [Honeypot](../wiki/Honeypot)

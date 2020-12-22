@@ -20,15 +20,20 @@
  * Defines the css grid for the KeyVal field group
  * Default: `'sm:flex sm:grid sm:grid-cols-12 sm:gap-x-2 sm:gap-y-4'`
 
+### ->childColspan(int $cols)
+* Overrides nested `$field->colspan()`
+* Default 12 of 12 columns
+* If you set it on the `Panel` you do not have to set it on each nested field.
+
 
 ### Example
 ```php 
  KeyVal::make('Bio')->fields([
-    Input::make('Profession')->colspan(6)->help('Field help')->rules('required'),
-    Input::make('Spouse')->colspan(6)->rules('required'),
-    Input::make('Pet')->colspan(6)->help('Field help')->rules('required'),
-    Input::make('Children')->colspan(6)->rules('required'),
-])
+    Input::make('Profession')->help('Field help')->rules('required'),
+    Input::make('Spouse')->rules('required'),
+    Input::make('Pet')->help('Field help')->rules('required'),
+    Input::make('Children')->rules('required'),
+])->childColspan(6)
 ```
 
 ### Nested KeyVal Example

@@ -25,20 +25,24 @@ Makes the array sortable. Show buttons to change the order of the array items. (
  * Defines the css grid for the Repeater field group
  * Default: `'flex-1 sm:grid sm:grid-cols-12 gap-x-2'`
 
+### ->childColspan(int $cols)
+* Overrides nested `$field->colspan()`
+* Default 12 of 12 columns
+* If you set it on the `Panel` you do not have to set it on each nested field.
+
 
 ### Example
 ```php 
  Repeater::make('Friends')->fields([
      Input::make('First name')
          ->afterLabel('After Label slot')
-         ->rules('required')
-         ->colspan(6),
+         ->rules('required'),
      Input::make('Last name')
          ->afterLabel('Best slot to display field help')
-         ->colspan(6)
          ->rules('required'),
  ])->sortable()
- ->help('Click plus to add a friend'),
+ ->help('Click plus to add a friend')
+ ->childColspan(6),
 ])
 ```
 
