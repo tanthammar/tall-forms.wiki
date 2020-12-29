@@ -1,4 +1,5 @@
 # Requirements
+* This guide assumes you're using css (not sass)
 * Existing project with tall-forms already installed.
 * Tailwind 2.x installed.
 * Laravel mix 5.x installed
