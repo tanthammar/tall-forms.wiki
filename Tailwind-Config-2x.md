@@ -2,9 +2,11 @@
 The default styling is based on Tailwindcss, TailwindUI is not required, 
 but I urge you to get a license to support Adam for maintaining Tailwind. 
 [Read more on tailwindcss.com ->](https://tailwindcss.com/docs/installation)
+
 ### Install required plugins
 I am using the PostCSS 7 compatible version of Tailwind as long as 
 Laravel Breeze and Jetstream uses it in its preset. [Read more in TailWind docs ->](https://tailwindcss.com/docs/installation#post-css-7-compatibility-build)
+
 ```
 npm install tailwindcss@npm:@tailwindcss/postcss7-compat @tailwindcss/forms @tailwindcss/typography @tailwindcss/aspect-ratio --save-dev
 ```
@@ -83,5 +85,8 @@ The 2.x tall-theme.css contains:
 * `form-*` classes from the former tailwind `custom-forms` plugin.
 * all the `Teal` colors from Tailwind 1.x
 * `shadow-xs` class from Tailwind 1.x
+
+### If you want to use Laravel Mix 6 and postCSS 7 version of Tailwind
+see [Laravel Mix 6 + TW2 Upgrade](../wiki/Laravel-Mix-6-Tailwind-2-Upgrade-guide) AFTER doing everything mentioned on this page.
 
 ## Next step -> [setup Laravel Mix](../wiki/Laravel-Mix)

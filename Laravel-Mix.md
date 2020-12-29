@@ -39,4 +39,8 @@ mix.js('resources/js/app.js', 'public/js')
     });
 
 ```
+
+### If you want to use Laravel Mix 6
+see [Laravel Mix 6 + TW2 Upgrade](../wiki/Laravel-Mix-6-Tailwind-2-Upgrade-guide).
+
 ## Next step -> [install the theme](../wiki/Theme)

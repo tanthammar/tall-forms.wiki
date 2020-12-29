@@ -38,6 +38,7 @@ When installation is complete, compile your css/js
 npm install && npm run dev
 ```
 
-If you want to use Laravel Mix 6 and 
+### If you want to use Laravel Mix 6 
+see [Laravel Mix 6 + TW2 Upgrade](../wiki/Laravel-Mix-6-Tailwind-2-Upgrade-guide) AFTER doing everything mentioned on this page.
 
 ### Next step -> [Create Form](../wiki/Create-Form)
