@@ -8,7 +8,7 @@ Laravel Breeze and Jetstream uses it in its preset. [Read more in TailWind docs 
 ```
 npm install tailwindcss@npm:@tailwindcss/postcss7-compat @tailwindcss/forms @tailwindcss/typography @tailwindcss/aspect-ratio --save-dev
 ```
-Add it to your `tailwind.config.js` file:
+Add the plugins to your `tailwind.config.js` file:
 ```js
 // tailwind.config.js
 module.exports = {
@@ -24,6 +24,7 @@ module.exports = {
 ### Modify the **purge-css** options in `tailwind.config.js`
 - **purge, `content`:** Add this package path, and your own config file to make sure the classes aren't removed when purging the css.
 - **purge, `options`:** This is a slightly extended version of the default purge-css settings. 
+- **color**, the `Teal` colors from Tailwind 1.x
 It covers things like `h-(screen-1.5)`
 ```js
     purge: {
@@ -48,7 +49,30 @@ It covers things like `h-(screen-1.5)`
             './resources/**/*.php',
             './resources/**/*.vue',
             './resources/**/*.twig',
-        ]
+        ], 
+        options: {
+            defaultExtractor: (content) => content.match(/[^<>"'`\s]*[^<>"'`\s:]/g) || [],
+            safeList: [/-active$/, /-enter$/, /-leave-to$/, /show$/],
+        },
+    },
+    theme: {
+        extend: {
+            colors: {
+                //missing TWv1x colors
+                teal: {
+                    100: '#e6fffa',
+                        200: '#b2f5ea',
+                        300: '#81e6d9',
+                        400: '#4fd1c5',
+                        500: '#38b2ac',
+                        DEFAULT: '#38b2ac',
+                        600: '#319795',
+                        700: '#2c7a7b',
+                        800: '#285e61',
+                        900: '#234e52',
+                },
+            },
+        },
     },
 ```
 

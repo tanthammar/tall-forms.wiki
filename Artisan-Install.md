@@ -35,7 +35,9 @@ php artisan make:tall-forms-installation
 
 When installation is complete, compile your css/js
 ```
-npm run dev
+npm install && npm run dev
 ```
+
+If you want to use Laravel Mix 6 and 
 
 ### Next step -> [Create Form](../wiki/Create-Form)

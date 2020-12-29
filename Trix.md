@@ -29,7 +29,7 @@ Trix::make('Trix')
 ```
 
 ### Tip
-Add the `custom()` option if you need to format the trix-input (html) before saving to database.
+Add the `->custom()` option if you need to format the trix-input (html) before saving to database.
 [Read more about custom data ->](https://github.com/tanthammar/tall-forms/wiki/Custom-Data)
 
 

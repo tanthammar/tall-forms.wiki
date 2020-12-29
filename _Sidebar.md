@@ -16,6 +16,7 @@
     * Optional
         * [Breeze & Jetstream](../wiki/Laravel-8-Jetstream)
         * [Icons](../wiki/Icons)
+        * [Laravel Mix 6 + TW2 Upgrade](../wiki/Laravel-Mix-6-Tailwind-2-Upgrade-guide)
 * Form component
     * [Create Form](../wiki/Create-Form)
     * [Model binding](../wiki/Model-binding)
