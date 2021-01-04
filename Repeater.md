@@ -30,6 +30,12 @@ Makes the array sortable. Show buttons to change the order of the array items. (
 * Default 12 of 12 columns
 * If you set it on the `Panel` you do not have to set it on each nested field.
 
+### ->childStacked()
+* Apply `$field->stacked()` to all nested fields, can be overridden in each field.
+
+### ->childInline()
+* Apply `$field->inline()` to all nested fields, can be overridden in each field.
+
 
 ### Example
 ```php 

@@ -15,6 +15,12 @@ You can use normal fields and panels in the same form
 Set nested field colspan
 ![Panels](../wiki/PanelSetChildrenColspan.png)
 
+### ->childStacked()
+* Apply `$field->stacked()` to all nested fields, can be overridden in each field.
+
+### ->childInline()
+* Apply `$field->inline()` to all nested fields, can be overridden in each field.
+
 ## Icons
 * Same as `Input` field. `->icon()`, `->tallIcon()`, `->htmlIcon()`.
 * [Read more on the `Input` page ->](https://github.com/tanthammar/tall-forms/wiki/Input#-iconstring-blade_ui_icon_path-blade-ui-kit-icons)
