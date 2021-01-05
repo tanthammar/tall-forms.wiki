@@ -41,6 +41,7 @@
     * [CKEditor](../wiki/CKEditor)
     * [DatePicker](../wiki/Date-Picker)
     * [FileUpload](../wiki/FileUpload)
+    * [Heading](../wiki/Heading)
     * [Honeypot](../wiki/Honeypot)
     * [ImageCropper](../wiki/Image-Cropper)
     * [Input](../wiki/Input)
