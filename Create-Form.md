@@ -143,6 +143,3 @@ See the [Model binding](../wiki/Model-binding) wiki page
 ```php
 Route::get('/user/{user?}', CreateUser::class);
 ```
-
-# Warning!!!!!!
-If you get this error: `Using $this when not in object context`, try changing the order of the fields in the form.
