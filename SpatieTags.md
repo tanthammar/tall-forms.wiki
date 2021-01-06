@@ -19,6 +19,9 @@
 - rule = 'string|between:3,50'
 - :attribute = 'tag'
 
+# Warning!!!!!!
+If you get this error: `Using $this when not in object context`, try putting the `SpatieTags` field last in your form.
+
 
 # Example
 ```php 

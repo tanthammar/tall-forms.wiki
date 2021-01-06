@@ -40,10 +40,13 @@ Use a model in the `App` directory, example: `use App\User;`
 php artisan make:tall-form TestCommand --model=User --modelspath="App"
 ```
 
-# Blazing fast
+# Auto generate forms for all Models
 Auto generate forms, for all Eloquent models in your project, with fields for all db columns - using a single artisan command.<br>
 Please 💗 [sponsor this package 🔗](https://github.com/sponsors/tanthammar) to get access to this command.
 <br>Watch the demo on YouTube: https://www.youtube.com/watch?v=i4dVmFubXFs
+```
+php artisan make:tall-forms-for-all-models
+```
 
 # Manual
 ### Add the `TallForm` trait
@@ -140,3 +143,6 @@ See the [Model binding](../wiki/Model-binding) wiki page
 ```php
 Route::get('/user/{user?}', CreateUser::class);
 ```
+
+# Warning!!!!!!
+If you get this error: `Using $this when not in object context`, try changing the order of the fields in the form.
