@@ -11,8 +11,11 @@
 
 # Requirements
 - Requires Spatie Laravel Tags
-- Tested with "spatie/laravel-tags": "^2.7.2"
-- Tested with "spatie/laravel-translatable": "^4.5.0"
+  
+# Tested with:
+- "spatie/laravel-tags": "^2.7.2|^3.0.2"
+- "spatie/laravel-translatable": "^4.5.0|^4.6.0"
+- php@7.4 and php@8.0
 
 # Default settings
 - placeholder = "Add tag ..."
@@ -20,7 +23,7 @@
 - :attribute = 'tag'
 
 # Warning!!!!!!
-If you get this error: `Using $this when not in object context`, try putting the `SpatieTags` field last in your form.
+If you get this error: `Using $this when not in object context`, put this `SpatieTags` field last in your form. Livewire looses `$this` context when a child component is inserted in the middle of the form.
 
 
 # Example
