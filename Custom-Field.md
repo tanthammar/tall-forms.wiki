@@ -115,6 +115,9 @@ Example using an input field based on `MyField` blade component class:
 MyField::make(...)
 ```
 
+### 7. Optional theme css
+If you are going to share your field with the community. Please move (applicable) classes to `tall-theme.css` in order for other users to easily be able to redesign the field. At the moment there are two theme files, tailwind 1.x/2.x. Please consider compatibility with both versions. This will change in the future when this package only supports TW2.x.
+
 ### Troubleshooting
 If you run into errors where you get a message that the **property or method does not exist** in `Livewire\LivewireViewCompilerEngine`, you are probably trying to access <br>`{{$this->someComponentMethod()}}` or `{{$this->someComponentProperty}}` or `{{$someComponentProperty}}`. 
 <br>To get around it, you have to pass the property from the field blade `view` to the blade `component`. 
