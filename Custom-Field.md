@@ -16,7 +16,6 @@ namespace YourNameSpace;
 
 class MyField extends BaseField
 {
-    public $type = 'my-field'; //required property!
     public $specialProp; //example adding your own properties
 
     //now your field has access to all BaseField methods, you can override them or add more
@@ -24,6 +23,12 @@ class MyField extends BaseField
     {
         $this->specialProp = $prop;
         return $this;
+    }
+
+    // to avoid IDE errors, all properties that exists in BaseField or its traits should be set in the overrides() method.
+    public function overrides(): self
+    {
+       $this->type = 'my-field'; //required property!
     }
 }
 ```
