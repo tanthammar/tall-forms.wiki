@@ -23,6 +23,7 @@ class MyField extends BaseField
     public function overrides(): self
     {
        $this->type = 'my-field'; //required property!
+       return $this;
     }
 
     //now your field has access to all BaseField methods, you can override them or add more
