@@ -2,7 +2,7 @@
 - php ^7.4|^8.0
 - [Laravel Framework 7|8](https://laravel.com/docs/)
 - [Laravel Livewire >= v2.3.5](https://laravel-livewire.com/docs/installation/).
-- [Tailwind CSS ^1.8|^1.9|^2.x](https://tailwindcss.com/) + [Form plugin (TW1/2 only](https://tailwindcss-custom-forms.netlify.app/) or [Tailwind UI](https://tailwindui.com/).
+- [Tailwind CSS ^1.8|^1.9|^2.x](https://tailwindcss.com/) + [Form plugin (if TW 1x|2x)](https://tailwindcss-custom-forms.netlify.app/) or [Tailwind UI](https://tailwindui.com/).
 
 
 You'll need to add `@stack('scripts')` and `@stack('styles')`, blade directives to your `resources/views/layouts/app.blade.php` file:
