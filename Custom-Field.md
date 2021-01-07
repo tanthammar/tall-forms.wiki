@@ -18,17 +18,18 @@ class MyField extends BaseField
 {
     public $specialProp; //example adding your own properties
 
+    // to avoid IDE errors, all properties that exists in BaseField or its traits should be set in the overrides() method.
+    // please put this method first, for code readability
+    public function overrides(): self
+    {
+       $this->type = 'my-field'; //required property!
+    }
+
     //now your field has access to all BaseField methods, you can override them or add more
     public function specialProp($prop): self
     {
         $this->specialProp = $prop;
         return $this;
-    }
-
-    // to avoid IDE errors, all properties that exists in BaseField or its traits should be set in the overrides() method.
-    public function overrides(): self
-    {
-       $this->type = 'my-field'; //required property!
     }
 }
 ```
