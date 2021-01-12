@@ -36,6 +36,8 @@ Makes the array sortable. Show buttons to change the order of the array items. (
 ### ->childInline()
 * Apply `$field->inline()` to all nested fields, can be overridden in each field.
 
+### ->wire(string $wire_model_declaration)
+- Override nested fields `wire:model` attribute.
 
 ### Example
 ```php 
