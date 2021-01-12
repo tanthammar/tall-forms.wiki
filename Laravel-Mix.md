@@ -23,6 +23,7 @@ mix.js('resources/js/app.js', 'public/js')
         cssNesting(), //<-- AND THIS -->
         require('tailwindcss'),
         require('autoprefixer') //if you're on tailwind 2
+    ])
     .webpackConfig(require('./webpack.config')); //if you're on Jetstream v1.x
 ```
 # Sass (Laravel 7)
