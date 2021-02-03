@@ -23,6 +23,12 @@ Sets a prefix text displayed in front of the field, with a gray background.
 Input::make('Url')->type('url')->prefix('https://')
 ```
 
+### ->suffix(string $suffix)
+Sets a suffix text displayed after the field, with a gray background.
+```php
+Input::make('Url')->type('url')->prefix('https://')->suffix('.com')
+```
+
 ### ->required()
 Adds the required attribute to the input field
 ```php
@@ -51,33 +57,43 @@ Example,  `<input type="number" step="2" min="5" max="10" />`
     ->rules('required|integer')
 ```
 
+![Input](../wiki/PrefixSuffix.png)
+
 # Icons
-- Display an icon in front of the field on a grey background. 
-- The icon is placed before the prefix, if both are applied.
+- Display an icon in front of the field on a grey background.
+- Display an icon after the field on a grey background.
+- The icon is placed before the prefix/suffix, if both are applied.
 - The package provides three different ways to declare icons
 
 ### `->icon(string $blade_ui_icon_path)` (Blade UI Kit Icons)
+### `->suffixIcon(string $blade_ui_icon_path)` (Blade UI Kit Icons)
 - **REQUIREMENTS**: Install and setup Blade UI Kit Icons
 - `$icon` = "path/file-name". Depending on your Blade-ui-kit-icons config.
 - Applied using the Blade-ui-kit @svg() directive
 ```php
-Input::make('Url')->type('url')->icon('globe') //requires blade ui kit icons
+//requires Blade UI kit icons
+Input::make('Url')->type('url')->icon('globe'); //before the input
+Input::make('Url')->type('url')->suffixIcon('globe'); //after the input
 ```
 
 ### `->tallIcon(string $blade_file_path)` [see Icons page->](../wiki/Icons)
+### `->suffixTallIcon(string $blade_file_path)` [see Icons page->](../wiki/Icons)
 - **REQUIREMENTS**: Create a blade view that represents the icon.
 - `$blade_file_path` = "path.blade-view".
 - Applied using this package blade icon component 
     - `<x-tall-svg :path="path.blade-view" class="..." />`
 ```php
-Input::make('Url')->type('url')->tallIcon('path.blade-view');
+Input::make('Url')->type('url')->tallIcon('path.blade-view'); //before the input
+Input::make('Url')->type('url')->suffixTallIcon('path.blade-view'); //after the input
 ```
 
 ### `->htmlIcon(string $html)`
+### `->suffixHtmlIcon(string $html)`
 - `$html` = "< ... >".
 - Applied using the `{!! $html !!}` blade directive
 ```php
-Input::make('Url')->type('url')->htmlIcon('<i class="fas fa-globe-americas"></i>');
+Input::make('Url')->type('url')->htmlIcon('<i class="fas fa-globe-americas"></i>'); //before the input
+Input::make('Url')->type('url')->suffixHtmlIcon('<i class="fas fa-globe-americas"></i>'); //after the input
 ```
 
 ### Examples
