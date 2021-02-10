@@ -7,7 +7,7 @@ public function afterFormProperties(): void
 public function fields(): array
 public function onUpdateModel($validated_data): void 
 public function onCreateModel($validated_data): void 
-public function delete(): Application|RedirectResponse|Redirector
+public function onDeleteModel(): Application|RedirectResponse|Redirector
 public function saveAndStayResponse(): void
 public function saveAndGoBackResponse(): Application|RedirectResponse|Redirector
 public function resetFormData(): void
@@ -68,22 +68,10 @@ Executes after form_data is set. Example:
 ```
 
 
-### `delete()`
+### `onDeleteModel()`
 - [See `$showDelete` property](../wiki/Form-Properties-and-Buttons#bool-showreset)
-- Add your own `delete()` method to your component or use the default, provided by this package
+- Add your own `onDeleteModel()` method to your component or use the default, provided by this package
 
-This is the default `delete()` method:
-```php 
-    public function delete()
-    {
-        if (optional($this->model)->exists) {
-            $this->model->delete();
-            session()->flash('success', 'The object was deleted');
-            return redirect(urldecode($this->previous));
-        }
-        return null;
-    }
-```
     
 ### `saveAndStayResponse()`
 

@@ -13,10 +13,10 @@ This is not working with the form-component because the field is accessed via th
 
 Example from above, the `form_data.price` field would become
 ```php
-    public function updatedPrice($validated_value)
-    {
-        $this->form_data['price'] = round($validated_value, 2);
-    }
+public function updatedPrice($validated_value)
+{
+    $this->form_data['price'] = round($validated_value, 2);
+}
 ```
 
 
@@ -25,10 +25,10 @@ Example from above, the `form_data.price` field would become
 - **Executes AFTER field validation, intended to CREATE a model**
 - The `$validated_data` contains all fields **except** `custom` fields and `relational` fields
 ```php 
-    public function onCreateModel($validated_data)
-    {
-        $this->model = User::create($validated_data);
-    }
+public function onCreateModel($validated_data)
+{
+    $this->model = User::create($validated_data);
+}
 ```
 
 ## `onUpdateModel($validated_data)` 
@@ -38,10 +38,24 @@ Example from above, the `form_data.price` field would become
 
 This is the default method supplied by the `TallForm` trait
 ```php 
-    public function onUpdateModel($validated_data)
-    {
-        $this->model->update($validated_data);
-    }
+public function onUpdateModel($validated_data)
+{
+    $this->model->update($validated_data);
+}
+```
+
+## `onDeleteModel()`
+- **Optional method**, the `TallForm` trait has a default method
+- **Executes when clicking the forms Delete button** 
+  Set component property `$showDelete` to true, to show the delete button.
+- The hook is invoked **if model exists**
+
+This is the default method supplied by the `TallForm` trait
+```php 
+$className = $this->model->getClassName();
+$this->model->delete();
+session()->flash('success', "The {$className} was deleted");
+return redirect(urldecode($this->previous));    
 ```
 
 ## `saveFoo($validated_value)` //manually saving data
