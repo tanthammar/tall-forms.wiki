@@ -70,6 +70,7 @@ Executes after form_data is set. Example:
 
 ### `onDeleteModel()`
 - [See `$showDelete` property](../wiki/Form-Properties-and-Buttons#bool-showreset)
+- [See `onDeleteModel()` on the Lifecycle Hooks page](../wiki/Lifecycle-Hooks)
 - Add your own `onDeleteModel()` method to your component or use the default, provided by this package
 
     
