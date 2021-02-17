@@ -1,5 +1,5 @@
 # Creating a wrapper view is mandatory, using it, is optional!
-- You have to **create** a wrapper view, _otherwise you'll get an error_ when you `run php artisan view:cache`). 
+- You have to **create** a wrapper view, _otherwise you'll get an error_ when you `run php artisan view:cache`. 
 - If you don't want to use it, **set `$wrapWithView` to `false` in the `mount()` method** to disable this option.
 
 # Quick setup
