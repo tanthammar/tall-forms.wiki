@@ -6,11 +6,8 @@
 # Extends [BaseField](../wiki/BaseField) and [Select](../wiki/Select)
 
 # See [Select](../wiki/Select) field for additional methods
-This field uses the Select field and all methods are the same. 
-Just add `multiple()` to activate it.
-
-### ->multiple()
-Allow the user to select multiple options. Will return an array with selected values.
+* This field uses the Select field and all methods are the same.
+* The field value is an array
 
 ### ->custom()
 Define the field as `custom()` to manipulate the field value and manually save the data. 
@@ -29,10 +26,9 @@ public function saveFoo($validated_value)
 public function select()
 {
     $options = ['Wifi' => 'wf', 'Bluetooth' => 'bl', 'Ethernet' => 'eth'];
-    return Select::make('Select')
+    return MultiSelect::make('Select')
         ->options($options) //see Select or Relations wiki page on how to define options
         ->custom() //optional: save the data with saveFoo() event hook, see custom data page
-        ->multiple()
         ->fieldWidth('w-full sm:max-w-sm')
         ->wire('wire:model.defer')// if you don't want a network request on every click in the select
         ->placeholder('Please select one or multiple options')
