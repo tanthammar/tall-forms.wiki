@@ -39,6 +39,12 @@ Makes the array sortable. Show buttons to change the order of the array items. (
 ### ->wire(string $wire_model_declaration)
 - Override nested fields `wire:model` attribute.
 
+### ->confirmDelete(string $message = '')
+* Show an alert to confirm item deletion. 
+* Custom message
+* Default message = config translation string `'are-u-sure'`
+
+
 ### Example
 ```php 
  Repeater::make('Friends')->fields([
@@ -50,6 +56,7 @@ Makes the array sortable. Show buttons to change the order of the array items. (
          ->rules('required'),
  ])->sortable()
  ->help('Click plus to add a friend')
+ ->confirmDelete()
  ->childColspan(6),
 ])
 ```
