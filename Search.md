@@ -30,7 +30,7 @@ Please 💗 [sponsor this package 🔗](https://github.com/sponsors/tanthammar) 
 - **_IMPORTANT_: use unique property names** if adding multiple search fields to the same component
 ```php 
 public array $parents = []; //search RESULT
-public ?string $parentSearch; //search INPUT
+public string $parentSearch = ''; //search INPUT
 ```
 ### 2. Populate the properties in `mount()`
 - It is required to set the initial/existing values, if you use `->default()` method on the field
