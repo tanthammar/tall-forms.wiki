@@ -95,11 +95,13 @@ If you want to share your field, it is required that you use the same method nam
     
 Example using an input field based on `MyField` blade component class:
 ```blade
+<div>
 <div>{{ $field->specialProp }}</div>
 <input
     value="{{ old($field->key) }}"
     @foreach($options() as $key => $value) {{$key}}="{{$value}}" @endforeach
     {{ $attributes->merge(['class' => $errors->has($field->key) ? $error() : $class() ]) }} />
+</div>
 ```
 
 
