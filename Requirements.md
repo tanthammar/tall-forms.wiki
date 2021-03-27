@@ -2,6 +2,7 @@
 - php ^7.4|^8.0
 - [Laravel Framework 7|8](https://laravel.com/docs/)
 - [Laravel Livewire >= v2.3.5](https://laravel-livewire.com/docs/installation/).
+- [Alpine.js >= v2.8.2](https://github.com/alpinejs/alpine).
 - [Tailwind CSS ^1.8|^1.9|^2.x](https://tailwindcss.com/) + [Form plugin (if TW 1.*)](https://tailwindcss-custom-forms.netlify.app/) or [Tailwind UI](https://tailwindui.com/).
 
 
