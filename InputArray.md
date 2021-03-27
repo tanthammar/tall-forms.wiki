@@ -5,8 +5,12 @@
 * Add items `onKeyDown` `enter`
 * Delete items `onKeyDown` `backspace`
 * Animated `shake` notifies the user if they try to break required `min`/`max` array items
+* The value returned by the field is an array `[...]`
 
 ![InputArray](../wiki/InputArrayMaxMin.gif)
+
+# Requirements
+* Don't forget to `$cast` the field to `array` on the Model
 
 # Options
 
