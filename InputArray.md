@@ -1,5 +1,4 @@
 ![InputArray](../wiki/InputArray.gif)
-# Extends [BaseField](../wiki/BaseField)
 
 # Features
 * Add items `onKeyDown` `enter`
@@ -13,6 +12,7 @@
 * Don't forget to `$cast` the field to `array` on the Model
 
 # Options
+### Extends [BaseField](../wiki/BaseField)
 
 ### ->type(string $type)
 * Use any HTML5 input type except `search` and `range`.
