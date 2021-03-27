@@ -45,6 +45,7 @@
     * [Honeypot](../wiki/Honeypot)
     * [ImageCropper](../wiki/Image-Cropper)
     * [Input](../wiki/Input)
+    * [InputArray](../wiki/InputArray)
     * [KeyVal](../wiki/KeyVal) (Array)
     * [Panels](../wiki/Panel)
     * [Radio](../wiki/Radio)
