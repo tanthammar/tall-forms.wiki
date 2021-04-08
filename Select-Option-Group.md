@@ -1,8 +1,8 @@
 ![SelectOptGroup](../wiki/select-optgroup.png)
 
-#### Sponsors only field, for included Html 5 Date input - see Field Input wiki page.
-Please 💗 [sponsor this package 🔗](https://github.com/sponsors/tanthammar) in order to get access to this field. The **documentation** is available in the sponsor repository.
-
+#### Sponsors only
+Please 💗 [sponsor this package 🔗](https://github.com/sponsors/tanthammar) in order to get access to this field.
+The **documentation** is available in the sponsor repository.
 
 The `$options` is typically an `Eloquent->groupBy()` query, `callable()`, `Collection` or `Array` 
 that returns the following structure
