@@ -1,4 +1,4 @@
-[SelectOptGroup](../wiki/select-optgroup.png)
+![SelectOptGroup](../wiki/select-optgroup.png)
 
 #### Sponsors only field, for included Html 5 Date input - see Field Input wiki page.
 Please 💗 [sponsor this package 🔗](https://github.com/sponsors/tanthammar) in order to get access to this field. The **documentation** is available in the sponsor repository.
