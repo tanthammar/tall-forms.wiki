@@ -29,6 +29,7 @@ public function select()
     return MultiSelect::make('Select')
         ->options($options) //see Select or Relations wiki page on how to define options
         ->custom() //optional: save the data with saveFoo() event hook, see custom data page
+        ->default(['wf'])
         ->fieldWidth('w-full sm:max-w-sm')
         ->wire('wire:model.defer')// if you don't want a network request on every click in the select
         ->placeholder('Please select one or multiple options')

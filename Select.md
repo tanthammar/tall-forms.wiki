@@ -39,6 +39,7 @@ public function selectAssociative()
     $options = ['Wifi' => 'wf', 'Bluetooth' => 'bl', 'Ethernet' => 'eth'];
     return Select::make('Select')
         ->options($options)
+        ->default('wf')
         ->placeholder('Please select an option')
         ->rules(['nullable', Rule::in(array_values($options))]);
 }

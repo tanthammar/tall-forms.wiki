@@ -54,6 +54,7 @@
     * [Relations](../wiki/Relations)
     * [Search](../wiki/Search)
     * [Select](../wiki/Select)
+    * [SelectOptGroup](../wiki/Select-Option-Group)
     * [Multiselect](../wiki/Multiselect)
     * [SpatieTags](../wiki/SpatieTags)
     * [Tabs](../wiki/Tabs)
