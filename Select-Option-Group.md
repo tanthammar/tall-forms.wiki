@@ -4,7 +4,7 @@
 Please 💗 [sponsor this package 🔗](https://github.com/sponsors/tanthammar) in order to get access to this field.
 The **documentation** is available in the sponsor repository.
 
-The `$options` is typically an `Eloquent->groupBy()` query, `callable()`, `Collection` or `Array` 
+The `$options` are typically an `Eloquent->groupBy()` query, `callable()`, `Collection` or `Array` 
 that returns the following structure
 
 
