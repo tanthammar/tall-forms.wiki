@@ -17,9 +17,6 @@ $this->$labelsAsAttributes = false;
 ### ->keyAsAttribute()
 Use the field `$key`, as attribute for validation messages. This overrides the component `$labelsAsAttributes` setting.
 
-### ->errorMsg(string $string)
-Add a custom error message displayed on field validation error
-
 ### ->realtimeValidationOff()
 Wait with field validation until the form is submitted.
 - The methods use case is for conditional validation on the `updatedFoo()` event hook. 
