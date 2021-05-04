@@ -27,7 +27,6 @@ Auto-generate responsive Laravel Livewire (TALL-stack) form components with real
 The package is actively maintained and being used in live projects without issues, but please test thoroughly in your project.
 
 # 🙋 Help wanted
-- If you like this package, please help me with the documentation and tests. Send me a PM.
 - **Pull Requests** I appreciate any input that improves the functionality and usability of this package. **Please contribute!**
 
 # 💬 Questions/Chat - Discord
