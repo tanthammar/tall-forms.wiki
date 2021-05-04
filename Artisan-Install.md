@@ -1,15 +1,14 @@
-### Easy preset installation, both Laravel 7 & 8
+### Easy preset installation for 8.x and Tailwind 2.x
 * The package has an artisan command for easy installation in a fresh project.
 * It covers all the steps in a "Manual installation" (see sidebar). 
-* It works for both Laravel 7 and 8 (tested w Jetstream & Breeze).
+* It works for a plain Laravel 8, Jetstream or Breeze project.
+* The command will install/upgrade Livewire, Tailwind and Alpine
+* Tailwind JIT mode will be activated, you can disable it in `tailwind.config.js` after the installation
 
 
 
 # Preparations
-* Install Laravel
-* Install Laravel Livewire 2.3.5 and AlpineJS
-* Add `@stack('styles')` after `@livewireStyles` and `@stack('scripts')` after `@livewireScripts`, 
-to your `resources/views/layouts/app.blade.php` file.
+* Install a fresh Laravel 8 project (Jetstream or Breeze is optional)
 * Backup your project before running this command.
 * If you use git, it will `exec()` a `git commi^t` before and after installation.
 
@@ -18,17 +17,7 @@ to your `resources/views/layouts/app.blade.php` file.
 ```
 composer require tanthammar/tall-forms
 ```
-
-### The artisan command alters the following files:
-* tailwind.config.js
-* webpack.mix.js
-* custom.css/scss
-* app.css/scss
-* views/components/pages/default.blade.php
-
--------------
-
-Run this command and **answer the questions** in the terminal window.
+Run the installation command.
 ```
 php artisan make:tall-forms-installation
 ```
@@ -38,7 +27,14 @@ When installation is complete, compile your css/js
 npm install && npm run dev
 ```
 
-### If you want to use Laravel Mix 6 
-see [Laravel Mix 6 + TW2 Upgrade](../wiki/Laravel-Mix-6-Tailwind-2-Upgrade-guide) AFTER doing everything mentioned on this page.
+### The artisan command alters the following files:
+* app.blade.php
+* tailwind.config.js
+* webpack.mix.js
+* custom.css/scss
+* app.css/scss
+* views/components/pages/default.blade.php
+
+-------------
 
 ### Next step -> [Create Form](../wiki/Create-Form)

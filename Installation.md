@@ -12,7 +12,7 @@ composer require tanthammar/tall-forms
 
 # Manual installation (existing projects)
 Go through the pages in the following order (see the sidebar):
-* Tailwind Config for [v2x](../wiki/Tailwind-Config-2x) or [v1x](../wiki/Tailwind-Config) (+ Laravel Mix) - see sidebar
+* [Tailwind Config](../wiki/Tailwind-Config-2x)
 * [Laravel Mix](../wiki/Laravel-Mix)
 * [Theme](../wiki/Theme)
 * [Wrapper Layout](../wiki/Wrapper-Layout)
@@ -40,4 +40,4 @@ If you still decide to publish the views it would be a good idea to watch this p
 php artisan vendor:publish --tag=tall-form-views
 ```
 
-## Next step -> [Tailwind 2.x](../wiki/Tailwind-Config-2x) or [Tailwind 1.x](../wiki/Tailwind-Config) config
+## Next step -> [Tailwind config](../wiki/Tailwind-Config-2x)

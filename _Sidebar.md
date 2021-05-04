@@ -8,15 +8,13 @@
         * [Artisan Install](../wiki/Artisan-Install)
     * Manual installation
         * [Install Tall-forms](../wiki/Installation)
-        * [Tailwind 2.x Config](../wiki/Tailwind-Config-2x)
-        * [Tailwind 1.x Config](../wiki/Tailwind-Config)
+        * [Tailwind Config](../wiki/Tailwind-Config-2x)
         * [Laravel Mix](../wiki/Laravel-Mix)
         * [Theme](../wiki/Theme)
         * [Wrapper Layout](../wiki/Wrapper-Layout)
     * Optional
         * [Breeze & Jetstream](../wiki/Laravel-8-Jetstream)
         * [Icons](../wiki/Icons)
-        * [Laravel Mix 6 + TW2 Upgrade](../wiki/Laravel-Mix-6-Tailwind-2-Upgrade-guide)
 * Form component
     * [Create Form](../wiki/Create-Form)
     * [Model binding](../wiki/Model-binding)
