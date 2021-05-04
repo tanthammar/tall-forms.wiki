@@ -51,6 +51,21 @@ ImageCropper::make('Single Image Cropper', 'single_base64')
 - You must save the uploaded image your self. Read more about how to save ["Custom Data" ->](../wiki/Custom-Data#savefoo---save-the-data).
 - The ImageCropper generates a base64 png
 
+# updatedFoo() - update existing images
+- The hook is emitted when an existing image is deleted.
+```php
+public function updatedFoo($value)
+{
+    if(filled($value)) {
+        // $value = png base64 image
+        // a new image was added, save it
+    }
+    if(blank($value)) {
+        // an existing image was deleted, remove it from the model and storage
+    }
+}
+```
+
 Based on the example above, where the field key = `single_base64`
 ```php
 public function saveSingleBase64($base64png) {
