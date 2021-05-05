@@ -141,5 +141,5 @@ With the default `path` set to `App/Http/Livewire/Forms`, it would look like thi
 ### 2. Livewire Route,  full page component
 See the [Model binding](../wiki/Model-binding) wiki page
 ```php
-Route::get('/user/{user?}', CreateUser::class);
+Route::get('/user/{user?}', \App\Http\Livewire\Forms\CreateUser::class);
 ```
