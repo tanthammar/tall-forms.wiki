@@ -55,7 +55,7 @@ A form with almost every field
 ```php
 <?php
 
-namespace App\Http\Livewire\Form;
+namespace App\Http\Livewire\Forms;
 
 use App\Models\User;
 use Illuminate\Validation\Rule;
