@@ -52,13 +52,13 @@ public function onUpdateModel($validated_data)
 
 This is the default method supplied by the `TallForm` trait
 ```php 
-public function onDeleteModel()
-{
-    $className = $this->model->getClassName();
-    $this->model->delete();
-    session()->flash('success', "The {$className} was deleted");
-    return redirect(urldecode($this->previous));
-}
+    public function onDeleteModel()
+    {
+        $className = is_object($this->model) ? get_class($this->model) : "item";
+        $this->model->delete();
+        session()->flash('success', "The {$className} was deleted");
+        return redirect(urldecode($this->previous));
+    }
 ```
 
 ## `saveFoo($validated_value)` //manually saving data
