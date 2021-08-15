@@ -22,9 +22,6 @@
 - rule = 'string|between:3,50'
 - :attribute = 'tag'
 
-# Warning!!!!!!
-If you get this error: `Using $this when not in object context`, put this `SpatieTags` field last in your form. Livewire looses `$this` context when a child component is inserted in the middle of the form.
-
 
 # Example
 ```php 
