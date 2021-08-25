@@ -57,8 +57,7 @@ Makes the array sortable. Show buttons to change the order of the array items. (
  ])->sortable()
  ->help('Click plus to add a friend')
  ->confirmDelete()
- ->childColspan(6),
-])
+ ->childColspan(6)
 ```
 
 ### Blade component
