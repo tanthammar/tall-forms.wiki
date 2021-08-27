@@ -87,7 +87,7 @@ class CreateUser extends Component
         //Gate::authorize()
         $this->fill([
             'formTitle' => 'Create User',
-            'onKeyDownEnter' => 'saveAndStay', //or any other component method, remove the line if you don't want any action at all. Used for wire:submit
+            'onKeyDownEnter' => 'saveAndStay', //this is the default submit function, you can change it to any other component method Used for wire:submit
             'wrapWithView' => true,
             'showGoBack' => true,
             'inline' => true,
