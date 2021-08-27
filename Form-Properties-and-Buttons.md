@@ -64,10 +64,11 @@ the form fields to the **models initial value** or **each fields default value**
 Show the forms **save and go back** button.
 Redirects the user to the previous page after the form is successfully submitted.
 
-### bool `$onKeyDownEnter`
-* Default: no action is set as default
-* Applied to `wire:submit.prevent`
-* Adds a component **method name** to the `<form>` tag that is executed when the user hits the enter key.
+### string `$onKeyDownEnter`
+* Default: 'saveAndStay'
+* Used for `wire:submit.prevent` on the `<form>` tag, 
+* Executes when the user hits the enter key, or clicks the submit button.
+* Swap it to any other method you want to run when the form is submitted
 
 Example
 ```php
