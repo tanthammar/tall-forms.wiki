@@ -16,7 +16,7 @@ If you also want to show a notification when a form is saved **OR** if you want 
 use Tanthammar\TallForms\Traits\Notify;
 
 //call this in any Livewire component method
-$this->notify($color, $message);
+$this->notify($type, $message, $icon, $iconcolor);
 
 // Via browser event
 $this->notify('success', 'Record updated');
